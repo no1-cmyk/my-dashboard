@@ -2259,7 +2259,7 @@ async function todoInit(){
   if(!hasToken()){
     todoState.doc = null;
     todoRender();
-    todoSetStatus(TOKEN_HELP, false, false);
+    todoSetStatus("", false, false);
     return;
   }
   const local = todoNormalizeDoc(readJSON(TODO_KEY, null));
@@ -2480,7 +2480,7 @@ function scrapRender(){
     const count0 = $("#scrapCount");
     if(count0) count0.textContent = "";
     const store0 = $("#scrapStore");
-    if(store0) store0.textContent = TOKEN_HELP;
+    if(store0) store0.textContent = "";
     const dot0 = $("#scrapDot");
     if(dot0) dot0.className = "dot";
     return;
@@ -2710,7 +2710,7 @@ async function scrapInit(){
   if(!scrapSyncEnabled()){
     scrapState.doc = null;
     scrapRender();
-    scrapSetStatus(TOKEN_HELP, false, false);
+    scrapSetStatus("", false, false);
     return;
   }
   scrapSetStatus("불러오는 중…", false, true);
@@ -2902,7 +2902,7 @@ function boardRender(){
     const count0 = $("#boardCount");
     if(count0) count0.textContent = "";
     const store0 = $("#boardStore");
-    if(store0) store0.textContent = TOKEN_HELP;
+    if(store0) store0.textContent = "";
     const dot0 = $("#boardDot");
     if(dot0) dot0.className = "dot";
     return;
