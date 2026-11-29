@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T10:25:05+00:00",
- "generatedAtKst": "2026-11-29T19:25:05+09:00",
+ "generatedAt": "2026-11-29T11:21:33+00:00",
+ "generatedAtKst": "2026-11-29T20:21:33+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -618,7 +618,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.94,
+   "dayHigh": 36.95,
    "dayLow": 32.02,
    "spark": [
     107.35,
@@ -691,10 +691,10 @@
    "published": "2026-11-27T03:09:15+00:00"
   },
   {
-   "title": "[하우머니] 월가의 시계가 바뀐다! 미국 주식 23시간 거래 시대, 한국 투자자의 기회와 위험은?",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMUEZIQ2ZpMDV6dVhYZGxJOUNmT09OaVdLYUZrajBNSnlaRGo2NVhlTUZpVVRYTXVxbkV1d1ZlZm9hZmpEMWJweHVuazZlRnBhV09V0gFYQVVfeXFMUFVvQmwzWTFubUdIYVh2TWdvdS1ZN0tad2toV1NQalhQd3NyOU1EeVY5UWRPWk9ZWUdWM2hzVGtSQXlRby16LWx5S1dsT0djSVQ3aWNHX09fZw?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-11-15T22:48:00+00:00"
+   "title": "미국 증시 급락에 헤지펀드도 10여년만에 최대 포지션 축소",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bWpLV1IzLTFRNko0T1FxUmRoQklWMEhXNHg2TVN5V09Bb0FkbkFmQm9oWFBwU2VrN2lsZkl1bi02aUtTVGwwSm1sSV9BQ1BrazBPcE5QdUdma0U?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-11-07T08:00:00+00:00"
   }
  ]
 }
