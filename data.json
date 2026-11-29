@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T18:44:17+00:00",
- "generatedAtKst": "2026-11-30T03:44:17+09:00",
+ "generatedAt": "2026-11-29T19:50:33+00:00",
+ "generatedAtKst": "2026-11-30T04:50:33+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -200,13 +200,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1333.0,
+   "price": 1332.98,
    "prevClose": 1343.53,
-   "change": -10.53,
-   "changePercent": -0.784,
-   "marketTime": 1795963696,
+   "change": -10.55,
+   "changePercent": -0.785,
+   "marketTime": 1795980543,
    "dayHigh": 1333.9,
-   "dayLow": 1333.0,
+   "dayLow": 1332.98,
    "spark": [
     1326.8101,
     1340.34,
@@ -231,7 +231,7 @@
     1342.65,
     1342.97,
     1343.53,
-    1333.0
+    1332.98
    ],
    "provider": "yahoo"
   },
@@ -618,7 +618,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.94,
+   "dayHigh": 36.95,
    "dayLow": 32.02,
    "spark": [
     107.35,
