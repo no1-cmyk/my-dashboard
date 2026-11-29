@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T03:23:34+00:00",
- "generatedAtKst": "2026-11-29T12:23:34+09:00",
+ "generatedAt": "2026-11-29T04:34:24+00:00",
+ "generatedAtKst": "2026-11-29T13:34:24+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -204,7 +204,7 @@
    "prevClose": 1343.53,
    "change": -9.63,
    "changePercent": -0.717,
-   "marketTime": 1795836631,
+   "marketTime": 1795923051,
    "dayHigh": 1333.9,
    "dayLow": 1333.9,
    "spark": [
@@ -661,8 +661,8 @@
    "published": "2026-11-28T23:01:00+00:00"
   },
   {
-   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUtIBYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUg?oc=5",
+   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
    "source": "연합뉴스",
    "published": "2026-11-28T21:00:03+00:00"
   },
@@ -691,10 +691,10 @@
    "published": "2026-11-27T03:09:15+00:00"
   },
   {
-   "title": "미국 증시 급락에 헤지펀드도 10여년만에 최대 포지션 축소",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bWpLV1IzLTFRNko0T1FxUmRoQklWMEhXNHg2TVN5V09Bb0FkbkFmQm9oWFBwU2VrN2lsZkl1bi02aUtTVGwwSm1sSV9BQ1BrazBPcE5QdUdma0U?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-11-07T08:00:00+00:00"
+   "title": "[마켓뷰] 추가 변동성? 반등 시도? 코스피 향배 주목",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hcVpMMTdNRUFPcFdiME84bFBMWjYtcGVNMFJ1R0huWE9jckhRVmpZOEJJVjBfVzQzcVBEUE1lWno3SkFhY3hHdWJQU3IxckxnaFE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-11-25T22:58:25+00:00"
   }
  ]
 }
