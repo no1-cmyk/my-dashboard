@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T00:55:21+00:00",
- "generatedAtKst": "2026-11-29T09:55:21+09:00",
+ "generatedAt": "2026-11-29T02:09:23+00:00",
+ "generatedAtKst": "2026-11-29T11:09:23+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -649,10 +649,10 @@
  },
  "news": [
   {
-   "title": "\"집 살 돈까지 증시로\"…美 가계 금융자산 내 주식 비중 최고",
+   "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SWxTT1BlcjRNMlBlZGNSWWFXOFY0cVZFaENGcnBiRkk5blhJYzNPcFNJa0hMSUdVS2ZRN1JzbHBXd2ZqMjBpb3RKTGlqYW5FZzd3cUdrSEZYQQ?oc=5",
    "source": "한국경제",
-   "published": "2026-11-28T23:23:40+00:00"
+   "published": "2026-11-29T00:55:00+00:00"
   },
   {
    "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
@@ -662,8 +662,8 @@
   },
   {
    "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5scV9ZMHg4RFNmLW4zRXVLel9EZXl5LXVMbWYzQVljcVdxbnBPQ3Y0T1l4MElTREhQTmFFUzNtZ3ZheFh5ZHlsRDZ4MkZ5eHJzUGc?oc=5",
-   "source": "매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
+   "source": "연합뉴스",
    "published": "2026-11-28T21:00:03+00:00"
   },
   {
@@ -691,10 +691,10 @@
    "published": "2026-11-27T03:09:15+00:00"
   },
   {
-   "title": "[마켓뷰] 추가 변동성? 반등 시도? 코스피 향배 주목",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42UE5NZGhuT096bUJVWXo5a2FsRVdTbEx4cWF6RTJKQTFvQmNlZVgzck15YVc2eFdmRFdhLXlXUGJhT0p1cGhvZ1hGOS1RcjdXVmoxcE54ejFDSlNKeVRTZtIBYEFVX3lxTE42UE5NZGhuT096bUJVWXo5a2FsRVdTbEx4cWF6RTJKQTFvQmNlZVgzck15YVc2eFdmRFdhLXlXUGJhT0p1cGhvZ1hGOS1RcjdXVmoxcE54ejFDSlNKeVRTZg?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-11-25T22:58:25+00:00"
+   "title": "미국 증시 급락에 헤지펀드도 10여년만에 최대 포지션 축소",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bWpLV1IzLTFRNko0T1FxUmRoQklWMEhXNHg2TVN5V09Bb0FkbkFmQm9oWFBwU2VrN2lsZkl1bi02aUtTVGwwSm1sSV9BQ1BrazBPcE5QdUdma0U?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-11-07T08:00:00+00:00"
   }
  ]
 }
