@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="ko" data-theme="light" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5f6f8">
+<meta name="color-scheme" content="light dark">
+<title>게시판 · 나의 대시보드</title>
+<meta name="description" content="나의 대시보드 무료 게시판 — 글 목록, 글 내용, 글쓰기와 수정.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%233182f6'/%3E%3Cpath d='M50 22 62 46 88 50 68 68 74 92 50 79 26 92 32 68 12 50 38 46Z' fill='white'/%3E%3C/svg%3E">
+<script>
+/* 접속 잠금 — 아이디·비밀번호는 SHA-256 해시로만 비교합니다 (평문은 소스에 없음) */
+const AUTH_KEY     = "dash.auth.v1";
+const AUTH_ID_HASH = "1354f2a8034a52f722026b578aae9094c6cc5666273da34e308d82f7e0f5a1e1";
+const AUTH_PW_HASH = "72f204068421a268aec81f218b36aa3f1cbc349385b17980c52c4a9d7e708b3e";
+const AUTH_TOKEN   = "e80a172acdf005125edbec3801d418d577e8d24ca526256a7a8cb3a669114064";
+try{ document.documentElement.setAttribute("data-theme", localStorage.getItem("dash.theme") === "dark" ? "dark" : "light"); }catch(e){}
+try{
+  if(localStorage.getItem(AUTH_KEY) === AUTH_TOKEN || sessionStorage.getItem(AUTH_KEY) === AUTH_TOKEN){
+    document.documentElement.classList.remove("locked");
+  }
+}catch(e){}
+</script>
+<style>
+:root{
+  --bg:#f4f6f9; --bg2:#eef1f6; --card:#ffffff; --card2:#f8fafc;
+  --text:#111827; --text2:#374151; --muted:#6b7280; --line:#e6e9ee;
+  --accent:#3182f6; --accent-soft:#e8f1ff;
+  --good:#12b886; --warn:#f59f00; --bad:#e03131;
+  --shadow:0 1px 2px rgba(17,24,39,.04), 0 10px 30px rgba(17,24,39,.05);
+  --radius:18px;
+}
+[data-theme="dark"]{
+  --bg:#0d1016; --bg2:#0a0d12; --card:#161a22; --card2:#1c212b;
+  --text:#eceff4; --text2:#c8cdd6; --muted:#8b93a1; --line:#262c38;
+  --accent:#5b9dff; --accent-soft:#16243a;
+  --good:#20c997; --warn:#ffc078; --bad:#ff6b6b;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 12px 34px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1200px 600px at 85% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
+    radial-gradient(900px 500px at -10% 0%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+  min-height:100vh;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);
+  background:color-mix(in srgb, var(--bg) 82%, transparent);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:650;color:var(--text2);
+  padding:7px 11px;border-radius:11px;border:1px solid var(--line);background:var(--card);transition:.15s}
+.back:hover{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.crumb{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;letter-spacing:-.01em;min-width:0}
+.crumb .ico{font-size:16px;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;padding:8px 13px;font-size:13px;font-weight:600;transition:.15s;box-shadow:0 1px 1px rgba(0,0,0,.02)}
+.btn:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--accent)}
+.btn.icon{padding:8px 10px;font-size:15px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{filter:brightness(1.05);color:#fff}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 34%,var(--line))}
+.btn.danger:hover{color:var(--bad);border-color:var(--bad);background:color-mix(in srgb,var(--bad) 7%,var(--card))}
+.btn:disabled{opacity:.55;cursor:default}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* ---------- page ---------- */
+main{padding:26px 0 64px}
+.notice{margin:0 0 16px;padding:11px 14px;border-radius:13px;font-size:12.5px;line-height:1.55;
+  background:var(--card2);border:1px solid var(--line);color:var(--text2)}
+.notice.warn{background:color-mix(in srgb,var(--warn) 13%,var(--card));border-color:color-mix(in srgb,var(--warn) 38%,var(--line))}
+.notice[hidden]{display:none}
+
+/* ---------- post ---------- */
+.post{padding:28px 30px 30px}
+.post h1{margin:0;font-size:22px;line-height:1.35;letter-spacing:-.02em;overflow-wrap:anywhere}
+.post-meta{margin:10px 0 0;font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.post-meta .sep{color:var(--line)}
+.post-body{margin-top:20px;padding-top:20px;border-top:1px solid var(--line);font-size:15px;line-height:1.78;
+  color:var(--text);white-space:pre-wrap;overflow-wrap:anywhere}
+.post-actions{display:flex;align-items:center;gap:8px;margin-top:16px;flex-wrap:wrap}
+.post-actions .grow{flex:1 1 auto}
+
+/* ---------- form ---------- */
+.form{padding:24px}
+.form h1{margin:0 0 18px;font-size:18px;letter-spacing:-.01em}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:12px;font-weight:650;color:var(--text2);margin-bottom:6px}
+.fld input,.fld textarea{width:100%;border:1px solid var(--line);background:var(--card2);color:var(--text);
+  border-radius:12px;padding:11px 13px;font:inherit;font-size:14.5px;outline:none;transition:.15s}
+.fld input:focus,.fld textarea:focus{border-color:var(--accent);background:var(--card);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent)}
+.fld textarea{min-height:300px;resize:vertical;line-height:1.72}
+.fld .hint{font-size:11.5px;color:var(--muted);margin:6px 0 0}
+.form-note{margin:0 0 12px;font-size:12.5px;font-weight:650;color:var(--bad)}
+.form-note[hidden]{display:none}
+.form-actions{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.form-actions .grow{flex:1 1 auto}
+.save-hint{font-size:11.5px;color:var(--muted)}
+
+/* ---------- list mode ---------- */
+.list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.list-head h1{margin:0;font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.list-card{padding:4px 0;overflow:hidden}
+.board-list{list-style:none;margin:0;padding:0}
+.board-list li+li{border-top:1px solid var(--line)}
+.board-row{display:flex;align-items:center;gap:10px;padding:14px 20px;font-size:14.5px;font-weight:600;
+  color:var(--text);transition:.15s}
+.board-row:hover{background:var(--card2);color:var(--accent)}
+.board-row .bt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.board-row .chev{flex:none;color:var(--muted);font-size:18px;line-height:1;transition:.15s}
+.board-row:hover .chev{color:var(--accent);transform:translateX(2px)}
+.empty{color:var(--muted);font-size:13px;padding:24px 20px;margin:0}
+.empty b{color:var(--text2);font-weight:650}
+.empty[hidden]{display:none}
+
+/* ---------- 접속 잠금 ---------- */
+.lock{display:none;position:fixed;inset:0;z-index:80;place-items:center;padding:22px;overflow:auto;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
+    linear-gradient(var(--bg), var(--bg)),
+    var(--bg)}
+html.locked .lock{display:grid}
+html.locked main,html.locked .topbar{display:none}
+.lock-card{width:min(360px,100%);background:var(--card);border:1px solid var(--line);border-radius:20px;
+  box-shadow:0 20px 60px rgba(17,24,39,.14);padding:28px 24px}
+.lock-card .lg{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin:0 auto 14px;
+  background:linear-gradient(140deg,#4d9bff,#2b6fe0);color:#fff;font-size:20px;font-weight:800;
+  box-shadow:0 8px 20px rgba(49,130,246,.32)}
+.lock-card h1{margin:0;font-size:17px;text-align:center;letter-spacing:-.01em}
+.lock-card .sub{margin:5px 0 20px;font-size:12.5px;color:var(--muted);text-align:center}
+.lock-f{margin-bottom:11px}
+.lock-f label{display:block;font-size:11.5px;font-weight:650;color:var(--text2);margin-bottom:5px}
+.lock-f input{width:100%;height:42px;border:1px solid var(--line);background:var(--card2);color:var(--text);
+  border-radius:12px;padding:0 12px;font:inherit;font-size:14px;outline:none;transition:.15s}
+.lock-f input:focus{background:var(--card);border-color:var(--accent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+.lock-keep{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--text2);cursor:pointer;
+  margin:2px 0 14px;user-select:none}
+.lock-keep input{width:16px;height:16px;margin:0;accent-color:var(--accent);cursor:pointer}
+.lock-err{margin:0 0 12px;font-size:12px;font-weight:650;color:var(--bad)}
+.lock-err[hidden]{display:none}
+.lock-btn{width:100%;height:44px;font-size:14px;border-radius:13px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#111827;color:#fff;font-size:13px;font-weight:600;
+  padding:10px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:.25s;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+@media (max-width:560px){
+  .wrap{padding:0 15px}
+  .topbar-inner{height:56px}
+  main{padding:18px 0 48px}
+  .post{padding:20px 18px 22px}
+  .post h1{font-size:19px}
+  .post-body{font-size:14.5px}
+  .form{padding:18px}
+  .fld textarea{min-height:240px}
+  .board-row{padding:13px 15px;font-size:14px}
+  .crumb{font-size:13.5px}
+}
+</style>
+</head>
+<body>
+
+<!-- 접속 잠금 -->
+<div class="lock" id="lock" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+  <form class="lock-card" id="lockForm" autocomplete="off">
+    <div class="lg" aria-hidden="true">◈</div>
+    <h1 id="lockTitle">나의 대시보드</h1>
+    <p class="sub">아이디와 비밀번호를 입력해 주세요</p>
+    <div class="lock-f">
+      <label for="lockId">아이디</label>
+      <input id="lockId" type="text" name="dash-id" autocomplete="username" spellcheck="false" autocapitalize="off" required>
+    </div>
+    <div class="lock-f">
+      <label for="lockPw">비밀번호</label>
+      <input id="lockPw" type="password" name="dash-pw" autocomplete="current-password" required>
+    </div>
+    <label class="lock-keep"><input type="checkbox" id="lockKeep" checked> 로그인 유지</label>
+    <p class="lock-err" id="lockErr" role="alert" hidden>아이디 또는 비밀번호가 맞지 않습니다</p>
+    <button class="btn primary lock-btn" type="submit" id="lockSubmit">들어가기</button>
+  </form>
+</div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="back" href="index.html#board" id="backLink" title="대시보드로 돌아가기"><span aria-hidden="true">←</span> 대시보드</a>
+    <div class="crumb"><span class="ico" aria-hidden="true">📋</span> 게시판</div>
+    <button class="btn icon lockbtn" id="lockBtn" title="잠그기" aria-label="잠그기">🔒</button>
+    <button class="btn icon" id="themeBtn" title="다크 모드 전환" aria-label="다크 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="notice" id="notice" role="status" aria-live="polite" hidden></p>
+
+  <!-- VIEW -->
+  <section id="modeView" hidden>
+    <article class="card post">
+      <h1 id="vTitle"></h1>
+      <p class="post-meta" id="vMeta"></p>
+      <div class="post-body" id="vBody"></div>
+    </article>
+    <div class="post-actions">
+      <a class="btn" href="board.html">목록으로</a>
+      <span class="grow"></span>
+      <button class="btn" type="button" id="vEdit">수정</button>
+      <button class="btn danger" type="button" id="vDel">삭제</button>
+    </div>
+    <p class="save-hint" id="vStore" style="margin:12px 0 0"></p>
+  </section>
+
+  <!-- WRITE / EDIT -->
+  <section id="modeForm" hidden>
+    <form class="card form" id="postForm" autocomplete="off">
+      <h1 id="formHead">글쓰기</h1>
+      <div class="fld">
+        <label for="titleInput">제목</label>
+        <input id="titleInput" type="text" maxlength="120" placeholder="제목을 입력하세요" spellcheck="false" required>
+      </div>
+      <div class="fld">
+        <label for="bodyInput">내용</label>
+        <textarea id="bodyInput" maxlength="20000" placeholder="내용을 입력하세요" spellcheck="false"></textarea>
+        <p class="hint">줄바꿈은 그대로 보입니다.</p>
+      </div>
+      <p class="form-note" id="formNote" hidden></p>
+      <div class="form-actions">
+        <span class="grow"></span>
+        <a class="btn" href="board.html" id="cancelBtn">취소</a>
+        <button class="btn primary" type="submit" id="saveBtn">저장</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- LIST -->
+  <section id="modeList" hidden>
+    <div class="list-head">
+      <h1><span aria-hidden="true">📋</span> 글 목록</h1>
+      <a class="btn primary" href="board.html?new=1">✏️ 글쓰기</a>
+    </div>
+    <div class="card list-card">
+      <ul class="board-list" id="listRows"></ul>
+      <p class="empty" id="listEmpty">아직 글이 없습니다 · <b>글쓰기</b>로 첫 글을 남겨보세요</p>
+    </div>
+    <p class="save-hint" id="lStore" style="margin:12px 0 0"></p>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* =========================================================
+   0. 공통
+   ========================================================= */
+const $ = (s, r = document) => r.querySelector(s);
+const KST = "Asia/Seoul";
+const SYNC_KEY = "dash.sync.v1";
+
+function readJSON(key, fallback){
+  try{
+    const raw = localStorage.getItem(key);
+    return raw == null ? fallback : JSON.parse(raw);
+  }catch(e){ return fallback; }
+}
+function nowIso(){ return new Date().toISOString(); }
+function tsVal(s){ const t = Date.parse(s || ""); return isNaN(t) ? 0 : t; }
+function pad(n){ return String(n).padStart(2, "0"); }
+function kstDateKey(d = new Date()){
+  return new Intl.DateTimeFormat("en-CA", { timeZone: KST, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+}
+function fmtStamp(iso){
+  const t = tsVal(iso);
+  if(!t) return "—";
+  return new Intl.DateTimeFormat("ko-KR", { timeZone: KST, year: "numeric", month: "long", day: "numeric",
+    hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date(t));
+}
+function fmtShort(iso){
+  const t = tsVal(iso);
+  if(!t) return "—";
+  const d = new Date(t);
+  const sameDay = kstDateKey(d) === kstDateKey();
+  return new Intl.DateTimeFormat("ko-KR", sameDay
+    ? { timeZone: KST, hour: "2-digit", minute: "2-digit", hour12: false }
+    : { timeZone: KST, month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false }).format(d);
+}
+function toast(msg){
+  const el = $("#toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => el.classList.remove("show"), 2200);
+}
+
+/* ---------- 접속 잠금 (대시보드와 같은 인증 토큰) ---------- */
+const SHA_K = [
+  0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+];
+function sha256Sync(str){
+  const src = new TextEncoder().encode(str);
+  const len = src.length;
+  const padLen = (56 - ((len + 1) % 64) + 64) % 64;
+  const buf = new Uint8Array(len + 1 + padLen + 8);
+  buf.set(src);
+  buf[len] = 0x80;
+  const dv = new DataView(buf.buffer);
+  dv.setUint32(buf.length - 8, Math.floor(len / 536870912));
+  dv.setUint32(buf.length - 4, (len * 8) >>> 0);
+  const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const W = new Uint32Array(64);
+  for(let off = 0; off < buf.length; off += 64){
+    for(let i = 0; i < 16; i++) W[i] = dv.getUint32(off + i * 4);
+    for(let i = 16; i < 64; i++){
+      const x = W[i - 15], y = W[i - 2];
+      const s0 = ((x >>> 7) | (x << 25)) ^ ((x >>> 18) | (x << 14)) ^ (x >>> 3);
+      const s1 = ((y >>> 17) | (y << 15)) ^ ((y >>> 19) | (y << 13)) ^ (y >>> 10);
+      W[i] = (W[i - 16] + s0 + W[i - 7] + s1) | 0;
+    }
+    let a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+    for(let i = 0; i < 64; i++){
+      const S1 = ((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7));
+      const ch = (e & f) ^ (~e & g);
+      const t1 = (h + S1 + ch + SHA_K[i] + W[i]) | 0;
+      const S0 = ((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10));
+      const maj = (a & b) ^ (a & c) ^ (b & c);
+      const t2 = (S0 + maj) | 0;
+      h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+    }
+    H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0;
+    H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+  }
+  return H.map(x => (x >>> 0).toString(16).padStart(8, "0")).join("");
+}
+async function sha256Hex(str){
+  try{
+    if(window.crypto && crypto.subtle){
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf), b => b.toString(16).padStart(2, "0")).join("");
+    }
+  }catch(e){ /* 폴백으로 */ }
+  return sha256Sync(str);
+}
+function authStored(){
+  try{
+    if(localStorage.getItem(AUTH_KEY) === AUTH_TOKEN) return true;
+    if(sessionStorage.getItem(AUTH_KEY) === AUTH_TOKEN) return true;
+  }catch(e){ /* 저장소 불가 */ }
+  return false;
+}
+function authSet(keep){
+  try{
+    const on = keep ? localStorage : sessionStorage;
+    const off = keep ? sessionStorage : localStorage;
+    on.setItem(AUTH_KEY, AUTH_TOKEN);
+    off.removeItem(AUTH_KEY);
+  }catch(e){ /* 저장소 불가 */ }
+}
+function authLock(){
+  try{
+    localStorage.removeItem(AUTH_KEY);
+    sessionStorage.removeItem(AUTH_KEY);
+  }catch(e){ /* 저장소 불가 */ }
+  document.documentElement.classList.add("locked");
+  location.reload();
+}
+function lockErr(msg){
+  const el = $("#lockErr");
+  if(!msg){ el.hidden = true; el.textContent = ""; return; }
+  el.textContent = msg;
+  el.hidden = false;
+}
+async function lockSubmit(ev){
+  if(ev) ev.preventDefault();
+  const idEl2 = $("#lockId"), pwEl = $("#lockPw"), btn = $("#lockSubmit");
+  const id = idEl2.value.trim();
+  const pw = pwEl.value;
+  if(!id || !pw){ lockErr("아이디와 비밀번호를 모두 입력해 주세요"); (id ? pwEl : idEl2).focus(); return; }
+  btn.disabled = true;
+  btn.textContent = "확인 중…";
+  const pair = await Promise.all([sha256Hex(id), sha256Hex(pw)]);
+  btn.disabled = false;
+  btn.textContent = "들어가기";
+  if(pair[0] !== AUTH_ID_HASH || pair[1] !== AUTH_PW_HASH){
+    lockErr("아이디 또는 비밀번호가 맞지 않습니다");
+    pwEl.value = "";
+    pwEl.focus();
+    return;
+  }
+  authSet($("#lockKeep").checked);
+  lockErr("");
+  document.documentElement.classList.remove("locked");
+  location.reload();
+}
+function authGate(){
+  if(!document.documentElement.classList.contains("locked")) return true;
+  lockErr("");
+  const el = $("#lockId");
+  if(!el.value) setTimeout(() => el.focus(), 60);
+  return false;
+}
+$("#lockForm").addEventListener("submit", lockSubmit);
+$("#lockBtn").addEventListener("click", authLock);
+
+/* ---------- 테마 (대시보드와 같은 dash.theme) ---------- */
+(function themeInit(){
+  const saved = localStorage.getItem("dash.theme");
+  document.documentElement.setAttribute("data-theme", saved === "dark" ? "dark" : "light");
+  const btn = $("#themeBtn");
+  const sync = () => {
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    btn.textContent = dark ? "☀️" : "🌙";
+    btn.setAttribute("aria-pressed", String(dark));
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute("content", dark ? "#0d1016" : "#f4f6f9");
+  };
+  sync();
+  btn.addEventListener("click", () => {
+    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem("dash.theme", next);
+    sync();
+  });
+})();
+
+/* =========================================================
+   1. 저장소 (board.json · localStorage 폴백)
+   ========================================================= */
+const BOARD_KEY       = "dash.board.v1";
+const BOARD_DEL_KEY   = "dash.board.del.v1";
+const DATA_REPO       = "no1-cmyk/my-dashboard-data";
+const TOKEN_HELP      = "대시보드의 동기화 설정에서 GitHub 토큰(repo 권한)을 입력해 주세요 · 개인 글은 토큰이 있어야 표시됩니다";
+const BOARD_REPO      = DATA_REPO;
+const BOARD_PATH      = "board.json";
+const BOARD_BRANCH    = "main";
+const BOARD_TITLE_MAX = 120;
+const BOARD_BODY_MAX  = 20000;
+const BOARD_POSTS_MAX = 500;
+
+let syncCfg = readJSON(SYNC_KEY, null);
+if(!syncCfg || typeof syncCfg !== "object" || Array.isArray(syncCfg)) syncCfg = {};
+const hasPat = () => !!(syncCfg && syncCfg.pat);
+
+const boardState = { doc: { updatedAt: "", posts: [] }, error: false, sha: null };
+
+function boardNewId(){ return "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+function boardSortPosts(a, b){
+  return tsVal(b.createdAt) - tsVal(a.createdAt) || String(a.id).localeCompare(String(b.id));
+}
+function boardNormalize(raw){
+  if(!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const posts = [];
+  const src = Array.isArray(raw.posts) ? raw.posts : [];
+  for(const p of src){
+    if(!p || typeof p !== "object") continue;
+    const title = String(p.title == null ? "" : p.title).trim();
+    if(!title) continue;
+    const createdAt = p.createdAt || p.updatedAt || nowIso();
+    posts.push({
+      id: (typeof p.id === "string" && p.id) ? p.id : boardNewId(),
+      title: title,
+      body: String(p.body == null ? "" : p.body).replace(/\r\n?/g, "\n"),
+      createdAt: createdAt,
+      updatedAt: p.updatedAt || createdAt
+    });
+  }
+  return {
+    updatedAt: typeof raw.updatedAt === "string" ? raw.updatedAt : "",
+    posts: posts.sort(boardSortPosts)
+  };
+}
+function boardTombstones(){
+  const o = readJSON(BOARD_DEL_KEY, {});
+  return (o && typeof o === "object" && !Array.isArray(o)) ? o : {};
+}
+function boardWriteTombstones(o){
+  try{ localStorage.setItem(BOARD_DEL_KEY, JSON.stringify(o)); }catch(e){ /* 저장 불가 환경 */ }
+}
+function boardAddTomb(id, at){
+  const o = boardTombstones();
+  o[id] = at;
+  const cut = Date.now() - 90 * 86400000;
+  for(const k of Object.keys(o)) if(tsVal(o[k]) < cut) delete o[k];
+  boardWriteTombstones(o);
+}
+function boardClearTomb(id){
+  const o = boardTombstones();
+  if(o[id]){ delete o[id]; boardWriteTombstones(o); }
+}
+/* 로컬·배포본·API를 글 id별 updatedAt 최신 우선으로 합치고, 지운 글은 되살리지 않는다 */
+function boardMergeDocs(docs){
+  const map = new Map();
+  let updatedAt = "";
+  for(const d of docs){
+    if(!d) continue;
+    if(tsVal(d.updatedAt) > tsVal(updatedAt)) updatedAt = d.updatedAt;
+    for(const p of d.posts){
+      const cur = map.get(p.id);
+      if(!cur || tsVal(p.updatedAt) > tsVal(cur.updatedAt)) map.set(p.id, p);
+    }
+  }
+  const del = boardTombstones();
+  for(const id of Object.keys(del)){
+    const p = map.get(id);
+    if(p && tsVal(del[id]) >= tsVal(p.updatedAt)) map.delete(id);
+  }
+  return { updatedAt: updatedAt, posts: Array.from(map.values()).sort(boardSortPosts).slice(0, BOARD_POSTS_MAX) };
+}
+function boardSaveLocal(){
+  try{ localStorage.setItem(BOARD_KEY, JSON.stringify(boardState.doc)); }catch(e){ /* 저장 불가 환경 */ }
+}
+function boardFind(id){ return (boardState.doc.posts || []).find(p => p.id === id) || null; }
+
+/* ---------- GitHub Contents API ---------- */
+async function ghJson(path, init){
+  const opts = init || {};
+  const headers = {
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+    "Authorization": "Bearer " + (syncCfg.pat || "")
+  };
+  if(opts.body) headers["Content-Type"] = "application/json";
+  let res;
+  try{
+    res = await fetch("https://api.github.com" + path, {
+      method: opts.method || "GET", headers: headers, body: opts.body, cache: "no-store"
+    });
+  }catch(e){
+    const err = new Error("네트워크 오류 — 인터넷 연결을 확인하세요");
+    err.status = 0;
+    throw err;
+  }
+  let body = null;
+  try{ body = await res.json(); }catch(e){ body = null; }
+  if(!res.ok){
+    const err = new Error((body && body.message) ? body.message : ("HTTP " + res.status));
+    err.status = res.status;
+    throw err;
+  }
+  return body;
+}
+function b64Encode(str){
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for(const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin);
+}
+function b64Decode(b64){
+  const bin = atob(String(b64 || "").replace(/\s/g, ""));
+  const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+
+let pushBusy = false, pushQueued = false;
+function boardDocForFile(){
+  return {
+    updatedAt: boardState.doc.updatedAt || nowIso(),
+    posts: (boardState.doc.posts || []).map(p => ({
+      id: p.id, title: p.title, body: p.body, createdAt: p.createdAt, updatedAt: p.updatedAt
+    }))
+  };
+}
+/* board.json 커밋 — 쓰기 직전에 sha를 새로 받고, 그 사이 다른 기기가 쓴 글은 합쳐서 보존한다 */
+async function boardWriteFile(reason, refetch){
+  const q = "/repos/" + BOARD_REPO + "/contents/" + BOARD_PATH;
+  if(refetch || !boardState.sha){
+    let remoteDoc = null;
+    try{
+      const cur = await ghJson(q + "?ref=" + BOARD_BRANCH + "&_=" + Date.now());
+      boardState.sha = (cur && cur.sha) ? cur.sha : null;
+      if(cur && typeof cur.content === "string") remoteDoc = boardNormalize(JSON.parse(b64Decode(cur.content)));
+    }catch(e){
+      if(e.status !== 404) throw e;   /* 404 = 아직 파일이 없음 → 새로 만든다 */
+      boardState.sha = null;
+    }
+    if(remoteDoc){
+      const merged = boardMergeDocs([boardState.doc, remoteDoc]);
+      if(JSON.stringify(merged.posts) !== JSON.stringify(boardState.doc.posts)){
+        boardState.doc = merged;
+        boardSaveLocal();
+      }
+    }
+  }
+  const stamp = String(boardState.doc.updatedAt || nowIso()).slice(0, 16).replace("T", " ");
+  const body = {
+    message: "board: " + (reason || "update") + " (" + stamp + ")",
+    content: b64Encode(JSON.stringify(boardDocForFile(), null, 2) + "\n"),
+    branch: BOARD_BRANCH
+  };
+  if(boardState.sha) body.sha = boardState.sha;
+  const put = await ghJson(q, { method: "PUT", body: JSON.stringify(body) });
+  if(put && put.content && put.content.sha) boardState.sha = put.content.sha;
+}
+async function boardPush(reason){
+  if(!hasPat()) return { ok: false, reason: "nopat" };
+  if(pushBusy){ pushQueued = true; return { ok: false, reason: "busy" }; }
+  pushBusy = true;
+  try{
+    await boardWriteFile(reason, false);
+    boardState.error = false;
+    return { ok: true };
+  }catch(e){
+    if(e.status === 409){
+      try{
+        await boardWriteFile(reason, true);
+        boardState.error = false;
+        return { ok: true };
+      }catch(e2){ e = e2; }
+    }
+    boardState.error = true;
+    const msg = (e.status === 401) ? "토큰이 올바르지 않습니다"
+      : (e.status === 403 || e.status === 404) ? "토큰에 repo 권한이 필요합니다"
+      : (e.message || "알 수 없는 오류");
+    return { ok: false, reason: "error", message: msg };
+  }finally{
+    pushBusy = false;
+    if(pushQueued){ pushQueued = false; boardPush("다시 저장").catch(() => {}); }
+  }
+}
+
+/* 배포본 + (토큰이 있으면) 커밋된 최신 내용을 로컬과 합친다 */
+async function boardLoad(){
+  /* 개인 글은 비공개 저장소에서만 읽는다 */
+  if(!hasPat()){
+    boardState.doc = { updatedAt: "", posts: [] };
+    return;
+  }
+  const local = boardNormalize(readJSON(BOARD_KEY, null));
+  boardState.doc = local || { updatedAt: "", posts: [] };
+  let apiDoc = null;
+  try{
+    const j = await ghJson("/repos/" + BOARD_REPO + "/contents/" + BOARD_PATH + "?ref=" + BOARD_BRANCH + "&_=" + Date.now());
+    if(j && typeof j.content === "string"){
+      boardState.sha = j.sha || null;
+      apiDoc = boardNormalize(JSON.parse(b64Decode(j.content)));
+    }
+  }catch(e){
+    if(e.status === 401 || e.status === 403) boardState.error = true;
+    /* 404: board.json이 아직 없음 — 처음 저장할 때 만든다 */
+  }
+  const merged = boardMergeDocs([local, apiDoc]);
+  boardState.doc = merged;
+  boardSaveLocal();
+}
+function storeLabel(){
+  if(boardState.error) return "GitHub 연결 오류 · 비공개 저장소에서 불러오지 못했습니다";
+  if(hasPat()) return "비공개 저장소 board.json과 동기화됩니다";
+  return TOKEN_HELP;
+}
+function boardFlash(kind, text){
+  try{ sessionStorage.setItem("board.flash", JSON.stringify({ kind: kind, text: text })); }catch(e){ /* 무시 */ }
+}
+function boardTakeFlash(){
+  try{
+    const raw = sessionStorage.getItem("board.flash");
+    sessionStorage.removeItem("board.flash");
+    return raw ? JSON.parse(raw) : null;
+  }catch(e){ return null; }
+}
+function showNotice(kind, text){
+  const el = $("#notice");
+  if(!text){ el.hidden = true; el.textContent = ""; return; }
+  el.textContent = text;
+  el.className = "notice" + (kind === "warn" ? " warn" : "");
+  el.hidden = false;
+}
+
+/* =========================================================
+   2. 화면 (보기 · 쓰기/수정 · 목록)
+   ========================================================= */
+const params = new URLSearchParams(location.search);
+const viewId = params.get("id");
+const isNew = params.get("new") === "1";
+const editId = params.get("edit");
+let editing = null;      /* 수정 중인 글 */
+let current = null;      /* 보고 있는 글 */
+
+function showMode(name){
+  $("#modeView").hidden = name !== "view";
+  $("#modeForm").hidden = name !== "form";
+  $("#modeList").hidden = name !== "list";
+}
+
+function renderView(post){
+  current = post;
+  document.title = post.title + " · 게시판";
+  $("#vTitle").textContent = post.title;
+  const meta = $("#vMeta");
+  meta.innerHTML = "";
+  const addSpan = (cls, text) => {
+    const s = document.createElement("span");
+    if(cls) s.className = cls;
+    s.textContent = text;
+    meta.appendChild(s);
+  };
+  addSpan("", "작성 " + fmtStamp(post.createdAt));
+  if(tsVal(post.updatedAt) - tsVal(post.createdAt) > 1000){
+    addSpan("sep", "·");
+    addSpan("", "수정 " + fmtShort(post.updatedAt));
+  }
+  $("#vBody").textContent = post.body || "";
+  $("#vStore").textContent = storeLabel();
+  showMode("view");
+}
+
+function renderForm(post, isEdit){
+  editing = isEdit ? post : null;
+  $("#formHead").textContent = isEdit ? "글 수정" : "글쓰기";
+  $("#titleInput").value = post ? post.title : "";
+  $("#bodyInput").value = post ? (post.body || "") : "";
+  $("#saveBtn").textContent = "저장";
+  $("#formNote").hidden = true;
+  $("#cancelBtn").href = (isEdit && post) ? ("board.html?id=" + encodeURIComponent(post.id)) : "board.html";
+  document.title = (isEdit ? "글 수정" : "글쓰기") + " · 게시판";
+  showMode("form");
+  (post ? $("#bodyInput") : $("#titleInput")).focus();
+  if(window.scrollY > 0) window.scrollTo(0, 0);
+}
+
+function renderList(){
+  const posts = hasPat() ? (boardState.doc.posts || []) : [];
+  const ul = $("#listRows");
+  const frag = document.createDocumentFragment();
+  for(const p of posts){
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.className = "board-row";
+    a.href = "board.html?id=" + encodeURIComponent(p.id);
+    const t = document.createElement("span");
+    t.className = "bt";
+    t.textContent = p.title;
+    const chev = document.createElement("span");
+    chev.className = "chev";
+    chev.setAttribute("aria-hidden", "true");
+    chev.textContent = "›";
+    a.append(t, chev);
+    li.appendChild(a);
+    frag.appendChild(li);
+  }
+  ul.innerHTML = "";
+  ul.appendChild(frag);
+  ul.hidden = posts.length === 0;
+  $("#listEmpty").hidden = posts.length > 0;
+  $("#listEmpty").textContent = hasPat() ? "아직 글이 없습니다 · 글쓰기로 첫 글을 남겨보세요" : TOKEN_HELP;
+  $("#lStore").textContent = storeLabel();
+  document.title = "글 목록 · 게시판";
+  showMode("list");
+}
+
+function renderMissing(){
+  document.title = "글을 찾을 수 없음 · 게시판";
+  showNotice("warn", "글을 찾을 수 없습니다 — 삭제되었거나 이 브라우저에 없는 글입니다.");
+  renderList();
+}
+
+/* ---------- 저장 ---------- */
+function formNote(msg){
+  const el = $("#formNote");
+  el.textContent = msg;
+  el.hidden = !msg;
+}
+async function onSave(ev){
+  if(ev) ev.preventDefault();
+  if(!hasPat()){ formNote(TOKEN_HELP); return; }
+  const title = $("#titleInput").value.trim().replace(/\s+/g, " ");
+  const body = $("#bodyInput").value.replace(/\r\n?/g, "\n").replace(/[ \t]+$/gm, "").trim();
+  if(!title){ formNote("제목을 입력해 주세요."); $("#titleInput").focus(); return; }
+  if(title.length > BOARD_TITLE_MAX){ formNote("제목은 " + BOARD_TITLE_MAX + "자까지입니다."); return; }
+  if(body.length > BOARD_BODY_MAX){ formNote("내용은 " + BOARD_BODY_MAX + "자까지입니다."); return; }
+  formNote("");
+
+  const now = nowIso();
+  let post;
+  if(editing){
+    post = boardFind(editing.id);
+    if(!post){ formNote("글을 찾을 수 없습니다 — 목록에서 다시 열어 주세요."); return; }
+    if(post.title === title && post.body === body){
+      location.href = "board.html?id=" + encodeURIComponent(post.id);
+      return;
+    }
+    post.title = title;
+    post.body = body;
+    post.updatedAt = now;
+    boardClearTomb(post.id);
+  }else{
+    post = { id: boardNewId(), title: title, body: body, createdAt: now, updatedAt: now };
+    boardState.doc.posts.unshift(post);
+  }
+  boardState.doc.updatedAt = now;
+  boardSaveLocal();                      /* 먼저 이 브라우저에 — 초안을 잃지 않는다 */
+
+  const btn = $("#saveBtn");
+  btn.disabled = true;
+  btn.textContent = "저장 중…";
+  const res = await boardPush(editing ? "글 수정" : "새 글");
+  btn.disabled = false;
+  btn.textContent = "저장";
+
+  if(res.ok) boardFlash("ok", editing ? "수정했습니다." : "글을 올렸습니다.");
+  else if(res.reason === "nopat") boardFlash("warn", (editing ? "수정했습니다" : "글을 올렸습니다") + " · 이 브라우저에만 저장했습니다 · 대시보드의 동기화 설정에서 GitHub 토큰을 연결하면 모든 기기에서 볼 수 있습니다.");
+  else if(res.reason === "error") boardFlash("warn", "GitHub에 올리지 못했습니다(" + res.message + ") · 이 브라우저에는 저장했습니다.");
+  location.href = "board.html?id=" + encodeURIComponent(post.id);
+}
+
+/* ---------- 삭제 ---------- */
+async function onDelete(){
+  if(!current) return;
+  if(!hasPat()){ showNotice("warn", TOKEN_HELP); return; }
+  const ok = confirm("이 글을 삭제할까요?\n\n「" + current.title + "」\n\n삭제하면 되돌릴 수 없습니다.");
+  if(!ok) return;
+  const now = nowIso();
+  boardState.doc.posts = (boardState.doc.posts || []).filter(p => p.id !== current.id);
+  boardState.doc.updatedAt = now;
+  boardAddTomb(current.id, now);
+  boardSaveLocal();
+
+  const btn = $("#vDel");
+  btn.disabled = true;
+  btn.textContent = "삭제 중…";
+  const res = await boardPush("글 삭제");
+  if(res.ok) boardFlash("ok", "글을 삭제했습니다.");
+  else if(res.reason === "nopat") boardFlash("warn", "이 브라우저에서만 삭제했습니다 · 동기화 토큰이 없어 저장소에는 남아 있습니다.");
+  else boardFlash("warn", "GitHub에서 지우지 못했습니다(" + (res.message || "알 수 없는 오류") + ") · 이 브라우저에서만 삭제했습니다.");
+  location.href = "board.html";
+  }
+
+/* ---------- 시작 ---------- */
+(async function init(){
+  if(!authGate()) return;
+  await boardLoad().catch(() => {});
+
+  const flash = boardTakeFlash();
+  if(flash) showNotice(flash.kind, flash.text);
+
+  if(!hasPat()){                       /* 토큰이 없으면 개인 글을 표시하지 않는다 */
+    showNotice("warn", TOKEN_HELP);
+    renderList();
+    return;
+  }
+
+  if(editId){
+    const p = boardFind(editId);
+    if(p) renderForm(p, true);
+    else renderMissing();
+  }else if(isNew){
+    renderForm(null, false);
+    if(!flash && !hasPat()) showNotice("warn", "이 브라우저에만 저장됩니다 · 대시보드의 동기화 설정에서 GitHub 토큰을 연결하면 모든 기기에서 볼 수 있습니다.");
+  }else if(viewId){
+    const p = boardFind(viewId);
+    if(p) renderView(p);
+    else renderMissing();
+  }else{
+    if(flash) toast(flash.text);
+    renderList();
+  }
+})();
+
+$("#postForm").addEventListener("submit", onSave);
+$("#vEdit").addEventListener("click", () => {
+  if(!current) return;
+  location.href = "board.html?edit=" + encodeURIComponent(current.id);
+});
+$("#vDel").addEventListener("click", onDelete);
+/* Ctrl/⌘ + Enter 로 저장 */
+$("#modeForm").addEventListener("keydown", e => {
+  if((e.ctrlKey || e.metaKey) && e.key === "Enter"){ e.preventDefault(); onSave(); }
+});
+</script>
+</body>
+</html>
