@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:42:02+00:00",
- "generatedAtKst": "2026-11-30T01:42:02+09:00",
+ "generatedAt": "2026-11-29T17:40:52+00:00",
+ "generatedAtKst": "2026-11-30T02:40:52+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -16,8 +16,8 @@
    "change": 204.47,
    "changePercent": 4.34,
    "marketTime": 1795777540,
-   "dayHigh": 4922.94,
-   "dayLow": 4682.43,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     5638.3398,
     6012.4399,
@@ -55,8 +55,8 @@
    "change": 53.28,
    "changePercent": 8.126,
    "marketTime": 1795777540,
-   "dayHigh": 710.9,
-   "dayLow": 664.52,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     743.83,
     771.28,
@@ -244,8 +244,8 @@
    "change": 7800.0,
    "changePercent": 4.553,
    "marketTime": 1795761004,
-   "dayHigh": 179900.0,
-   "dayLow": 169000.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     222000.0,
     242000.0,
@@ -283,8 +283,8 @@
    "change": 57000.0,
    "changePercent": 5.413,
    "marketTime": 1795761019,
-   "dayHigh": 1110000.0,
-   "dayLow": 1022000.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     1341000.0,
     1487000.0,
@@ -618,7 +618,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.95,
+   "dayHigh": 36.94,
    "dayLow": 32.02,
    "spark": [
     107.35,
