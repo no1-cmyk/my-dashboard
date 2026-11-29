@@ -764,7 +764,7 @@ function renderList(){
   $("#listEmpty").textContent = hasPat() ? "아직 글이 없습니다 · 글쓰기로 첫 글을 남겨보세요" : TOKEN_HELP;
   const newBtn = $("#newBtn");
   if(newBtn) newBtn.hidden = !hasPat();
-  $("#lStore").textContent = storeLabel();
+  $("#lStore").textContent = hasPat() ? storeLabel() : "";
   document.title = "글 목록 · 게시판";
   showMode("list");
 }
