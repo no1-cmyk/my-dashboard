@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:40:19+00:00",
- "generatedAtKst": "2026-11-30T00:40:19+09:00",
+ "generatedAt": "2026-11-29T16:42:02+00:00",
+ "generatedAtKst": "2026-11-30T01:42:02+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -661,8 +661,8 @@
    "published": "2026-11-28T23:01:00+00:00"
   },
   {
-   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUtIBYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUg?oc=5",
+   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
    "source": "연합뉴스",
    "published": "2026-11-28T21:00:03+00:00"
   },
@@ -691,10 +691,10 @@
    "published": "2026-11-27T03:09:15+00:00"
   },
   {
-   "title": "미국 증시 급락에 헤지펀드도 10여년만에 최대 포지션 축소",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bWpLV1IzLTFRNko0T1FxUmRoQklWMEhXNHg2TVN5V09Bb0FkbkFmQm9oWFBwU2VrN2lsZkl1bi02aUtTVGwwSm1sSV9BQ1BrazBPcE5QdUdma0U?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-11-07T08:00:00+00:00"
+   "title": "“놔두면 오르는 곳은 하나 뿐”...한국 해외주식 투자자 3분의 2가 미국",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxeXhzdUxDU0k0OTVFRTdWSHRlMEZhdURyeFFMeVA2cHMwUTVNSVBwWDBGT0pxYlhWd0FhZmd1ZjdoTTh0ZFZGVFBGeUtvZ2VBMEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-06-25T07:00:00+00:00"
   }
  ]
 }
