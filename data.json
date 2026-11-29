@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T21:43:09+00:00",
- "generatedAtKst": "2026-11-30T06:43:09+09:00",
+ "generatedAt": "2026-11-29T22:42:31+00:00",
+ "generatedAtKst": "2026-11-30T07:42:31+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -200,11 +200,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1332.98,
+   "price": 1333.09,
    "prevClose": 1343.53,
-   "change": -10.55,
-   "changePercent": -0.785,
-   "marketTime": 1795980543,
+   "change": -10.44,
+   "changePercent": -0.777,
+   "marketTime": 1795991657,
    "dayHigh": 1333.9,
    "dayLow": 1332.98,
    "spark": [
@@ -231,7 +231,7 @@
     1342.65,
     1342.97,
     1343.53,
-    1332.98
+    1333.09
    ],
    "provider": "yahoo"
   },
@@ -618,7 +618,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.94,
+   "dayHigh": 36.95,
    "dayLow": 32.02,
    "spark": [
     107.35,
@@ -691,10 +691,10 @@
    "published": "2026-11-27T21:28:57+00:00"
   },
   {
-   "title": "BofA \"내년에도 주식 공급 증가…美 증시 상승폭 제한될 것\" - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIWVh2Nk40V1hjblB1bGh1SW82cE4zWlZwTkRESHdoY0FVZVgwaWozblBpMzEtWlhWN0h0WldhdEZHd0p5ZERqTFhzMExCR00xNTZrbk5HTGt4WWJDM2U0WGhXSEFNTjBx0gFuQVVfeXFMT2RXUHlraXd5YzROUHhsWjdkalNldXljLTlvcm5qT3k1aHlSVV9oeE4wZ2dMZWd5SFczdl9EOVdOd1M0ck9IZzVoMEJuZWJLTmppTmNWN2RPemNCRldwVVBOSm41ZEJtQVQ0R2k0ZlE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-11-27T03:09:15+00:00"
+   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-07-23T07:00:00+00:00"
   }
  ]
 }
