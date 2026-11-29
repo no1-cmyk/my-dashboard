@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T05:54:35+00:00",
- "generatedAtKst": "2026-11-29T14:54:35+09:00",
+ "generatedAt": "2026-11-29T06:59:19+00:00",
+ "generatedAtKst": "2026-11-29T15:59:19+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -618,7 +618,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.95,
+   "dayHigh": 36.94,
    "dayLow": 32.02,
    "spark": [
     107.35,
