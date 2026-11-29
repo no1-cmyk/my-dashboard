@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T12:20:33+00:00",
- "generatedAtKst": "2026-11-29T21:20:33+09:00",
+ "generatedAt": "2026-11-29T13:38:00+00:00",
+ "generatedAtKst": "2026-11-29T22:38:00+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -618,7 +618,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.94,
+   "dayHigh": 36.95,
    "dayLow": 32.02,
    "spark": [
     107.35,
@@ -661,8 +661,8 @@
    "published": "2026-11-28T23:01:00+00:00"
   },
   {
-   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
+   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUtIBYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUg?oc=5",
    "source": "연합뉴스",
    "published": "2026-11-28T21:00:03+00:00"
   },
@@ -671,12 +671,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Ml90cmhRb28yWkYwM0xTQ3l3ZW11RGdWcVFBckVCWVRDQnp1S1cwS2cwYUNGY2NXRm1DZEZEeE9oV2hOVzNib2dmZlQ5UktVYjROV21BeEg4Z21iV2RHbdIBeEFVX3lxTE11ZzZIb3E0bnBaaVdJVVU5NE9WMm0xNnJsMENFN3NJREY2NXNDOGRwYlBpWUNaTFJmbDdjdHkweVB4dnhfOG5oNTFnUHZhZURNYzA0TGx4X3htX2RlcUEwVUpHZlJYTklDZlZTTFhWQWlCQ2ZPVUtUVg?oc=5",
    "source": "뉴시스",
    "published": "2026-11-28T03:55:29+00:00"
-  },
-  {
-   "title": "[마켓엑세스] 시장지수 아래에 숨어있는 미국 증시의 새로운 기회",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVZLRWtkcV9mcGxaemV1RFV4OWZJTEFmUTktUXJieGwzX3ZONmZUdHpmRmVfZ1cyQy1NSlFNTDZucGpLV2RfeUczbjQzWjc2THMzanpDZFNrNExkUDhUUlVFLXVWcmprY09mUkN4Ym5vakJWZHlYLTlmLVZORy1CWQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-11-27T23:00:04+00:00"
   },
   {
    "title": "주식시장 새내기인데 첫날 몸값이 6.6조원…개미가 만나는 美 기업 달라졌다",
@@ -691,10 +685,16 @@
    "published": "2026-11-27T03:09:15+00:00"
   },
   {
-   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-07-23T07:00:00+00:00"
+   "title": "미국 증시 급락에 헤지펀드도 10여년만에 최대 포지션 축소",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bWpLV1IzLTFRNko0T1FxUmRoQklWMEhXNHg2TVN5V09Bb0FkbkFmQm9oWFBwU2VrN2lsZkl1bi02aUtTVGwwSm1sSV9BQ1BrazBPcE5QdUdma0U?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-11-07T08:00:00+00:00"
+  },
+  {
+   "title": "서학개미, 국장 나락가자 미국 주식 5일만에 3조 샀다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTzhLTU42OVIzRnYweG9Da0JJTkRxU1FPakV6RHk4QzNCR2JjeHhmSHBTeFhUTWVpUk5KZ1owOXJyZzBMMUdPQ2hqeEQyem9kSkE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-11-07T08:00:00+00:00"
   }
  ]
 }
