@@ -1354,7 +1354,7 @@ async function ghApi(path, init){
   const opts = init || {};
   let res;
   try{
-    res = await fetch("https://api.github.com" + path, {
+    res = await fetch("https://dashboard-proxy.no1-72a.workers.dev" + path, {
       method: opts.method || "GET",
       headers: ghHeaders(!!opts.body),
       body: opts.body,
@@ -2135,7 +2135,7 @@ async function githubJson(path, init){
   if(opts.body) headers["Content-Type"] = "application/json";
   let res;
   try{
-    res = await fetch("https://api.github.com" + path, {
+    res = await fetch("https://dashboard-proxy.no1-72a.workers.dev" + path, {
       method: opts.method || "GET",
       headers: headers,
       body: opts.body,
