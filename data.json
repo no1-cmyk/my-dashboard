@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T21:51:33+00:00",
- "generatedAtKst": "2026-12-01T06:51:33+09:00",
+ "generatedAt": "2026-11-30T23:04:05+00:00",
+ "generatedAtKst": "2026-12-01T08:04:05+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -122,7 +122,7 @@
    "prevClose": 24129.5,
    "change": 349.707,
    "changePercent": 1.449,
-   "marketTime": 1796075490,
+   "marketTime": 1796076959,
    "dayHigh": 24573.59,
    "dayLow": 24238.254,
    "spark": [
@@ -188,13 +188,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1325.0,
+   "price": 1324.91,
    "prevClose": 1343.53,
-   "change": -18.53,
-   "changePercent": -1.379,
-   "marketTime": 1796075489,
-   "dayHigh": 1344.08,
-   "dayLow": 1323.51,
+   "change": -18.62,
+   "changePercent": -1.386,
+   "marketTime": 1796079815,
+   "dayHigh": 1325.99,
+   "dayLow": 1324.77,
    "spark": [
     1337.98,
     1325.52,
@@ -217,7 +217,7 @@
     1342.65,
     1342.97,
     1343.53,
-    1325.0
+    1324.91
    ],
    "provider": "yahoo"
   },
@@ -375,7 +375,7 @@
    "changePercent": -1.266,
    "marketTime": 1796072401,
    "dayHigh": 359.44,
-   "dayLow": 352.2,
+   "dayLow": 352.13,
    "spark": [
     338.32,
     331.9,
@@ -649,16 +649,16 @@
    "published": "2026-11-28T23:01:00+00:00"
   },
   {
-   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUtIBYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUg?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-11-28T21:00:03+00:00"
-  },
-  {
    "title": "[마켓엑세스] 시장지수 아래에 숨어있는 미국 증시의 새로운 기회",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVZLRWtkcV9mcGxaemV1RFV4OWZJTEFmUTktUXJieGwzX3ZONmZUdHpmRmVfZ1cyQy1NSlFNTDZucGpLV2RfeUczbjQzWjc2THMzanpDZFNrNExkUDhUUlVFLXVWcmprY09mUkN4Ym5vakJWZHlYLTlmLVZORy1CWQ?oc=5",
    "source": "이데일리",
    "published": "2026-11-27T23:00:04+00:00"
+  },
+  {
+   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
+   "source": "매일경제",
+   "published": "2026-08-02T07:00:00+00:00"
   }
  ]
 }
