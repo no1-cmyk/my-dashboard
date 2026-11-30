@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T07:25:23+00:00",
- "generatedAtKst": "2026-11-30T16:25:23+09:00",
+ "generatedAt": "2026-11-30T09:04:21+00:00",
+ "generatedAtKst": "2026-11-30T18:04:21+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -196,11 +196,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1329.48,
+   "price": 1326.18,
    "prevClose": 1343.53,
-   "change": -14.05,
-   "changePercent": -1.046,
-   "marketTime": 1796023516,
+   "change": -17.35,
+   "changePercent": -1.291,
+   "marketTime": 1796029460,
    "dayHigh": 1344.08,
    "dayLow": 1323.51,
    "spark": [
@@ -225,7 +225,7 @@
     1342.65,
     1342.97,
     1343.53,
-    1329.48
+    1326.1801
    ],
    "provider": "yahoo"
   },
@@ -608,7 +608,7 @@
    "change": 4.55,
    "changePercent": 14.21,
    "marketTime": 1795802401,
-   "dayHigh": 36.95,
+   "dayHigh": 36.94,
    "dayLow": 32.02,
    "spark": [
     107.35,
@@ -651,6 +651,12 @@
    "published": "2026-11-30T00:52:26+00:00"
   },
   {
+   "title": "고용지표, 연준 매파기조 누그러질까…AI 투심 가를 젠슨황 의회 증언[이번주 美 증시는]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQkdmNkRLdmVrTUdRMXhHQXI1Q0Y3OGE4ZmpxTmd5c21OZ0hrMndzOFVKQzBGbXFJbE9ybHBxay00bnpGUlo2UFNRX3A3VFAzeVhGV2xDMlZFS2lOUU1hZzM5SHlaRUhH0gFuQVVfeXFMUF8tZ05NT1ZUc3ZqNl9WRGlpVkg3aVphaWV6bUpXdEMwSzhvRzRvcExqWTdiTkxlNHREeWYxSXBxNzAwUDR3VnJQUS1LYTRISVY5TkJ4YXdkZWo1b1RLV09jNFV6OWg1OGEtandqYlE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-11-29T20:35:00+00:00"
+  },
+  {
    "title": "미국인 가계 금융자산 중 주식 비중 40% 돌파…역대 최고",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pNU4xOUs4MXBXNHV5SllVQ0RoUTRqcWIyaVRtMmdVN3M1Q01qekdvN1Q1N09aM0FpNTNrS2NVMXpMUExxWHFoWXk0b1pfOWhnZUHSAVNBVV95cUxNckdXSzhhVHdnR05pTlhEM0xYSlhrdXIteDhmS3h6OEdBbnFnekUxVExKVWZWeHpyX25JLVdEM3VzNWFCc25RaU51YWtqSVBzbWhqSQ?oc=5",
    "source": "서울경제",
@@ -679,12 +685,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Sb0tReDdGcTJjeTRqd0NNWDZ2UzdLMU8yRGp1Z3ZYb3RFdERWYjdBQVhvS3FZbkk0cE5fNy1ORFFGMThXQ0NTUDhhMmMwcVpsUUE?oc=5",
    "source": "매일경제",
    "published": "2026-11-27T21:28:57+00:00"
-  },
-  {
-   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-07-23T07:00:00+00:00"
   }
  ]
 }
