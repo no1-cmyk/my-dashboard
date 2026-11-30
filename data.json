@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T23:41:01+00:00",
- "generatedAtKst": "2026-11-30T08:41:01+09:00",
+ "generatedAt": "2026-11-30T01:00:32+00:00",
+ "generatedAtKst": "2026-11-30T10:00:32+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,17 +11,14 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 4915.68,
-   "prevClose": 4711.21,
-   "change": 204.47,
-   "changePercent": 4.34,
-   "marketTime": 1795777540,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 5089.68,
+   "prevClose": 4915.6802,
+   "change": 173.9998,
+   "changePercent": 3.54,
+   "marketTime": 1795999230,
+   "dayHigh": 5089.68,
+   "dayLow": 5012.87,
    "spark": [
-    5638.3398,
-    6012.4399,
-    5937.6602,
     5730.7402,
     5859.0801,
     5648.79,
@@ -42,7 +39,8 @@
     5006.0298,
     4697.5098,
     4711.21,
-    4915.6802
+    4915.6802,
+    5089.6802
    ],
    "provider": "yahoo"
   },
@@ -50,17 +48,14 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 708.99,
-   "prevClose": 655.71,
-   "change": 53.28,
-   "changePercent": 8.126,
-   "marketTime": 1795777540,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 723.33,
+   "prevClose": 708.99,
+   "change": 14.34,
+   "changePercent": 2.023,
+   "marketTime": 1795999230,
+   "dayHigh": 727.11,
+   "dayLow": 716.02,
    "spark": [
-    743.83,
-    771.28,
-    753.23,
     724.38,
     734.36,
     704.39,
@@ -81,7 +76,8 @@
     665.88,
     650.64,
     655.71,
-    708.99
+    708.99,
+    723.33
    ],
    "provider": "yahoo"
   },
@@ -200,16 +196,14 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1333.4,
+   "price": 1338.33,
    "prevClose": 1343.53,
-   "change": -10.13,
-   "changePercent": -0.754,
-   "marketTime": 1795995590,
-   "dayHigh": 1333.9,
-   "dayLow": 1332.98,
+   "change": -5.2,
+   "changePercent": -0.387,
+   "marketTime": 1796000431,
+   "dayHigh": 1339.58,
+   "dayLow": 1332.58,
    "spark": [
-    1326.8101,
-    1340.34,
     1337.98,
     1325.52,
     1344.8101,
@@ -231,7 +225,7 @@
     1342.65,
     1342.97,
     1343.53,
-    1333.4
+    1338.33
    ],
    "provider": "yahoo"
   },
@@ -239,17 +233,14 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 179100.0,
-   "prevClose": 171300.0,
-   "change": 7800.0,
-   "changePercent": 4.553,
-   "marketTime": 1795761004,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 185700.0,
+   "prevClose": 179100.0,
+   "change": 6600.0,
+   "changePercent": 3.685,
+   "marketTime": 1795999232,
+   "dayHigh": 185700.0,
+   "dayLow": 181200.0,
    "spark": [
-    222000.0,
-    242000.0,
-    232000.0,
     225000.0,
     229000.0,
     219500.0,
@@ -270,7 +261,8 @@
     189400.0,
     170700.0,
     171300.0,
-    179100.0
+    179100.0,
+    185700.0
    ],
    "provider": "yahoo"
   },
@@ -278,17 +270,14 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1110000.0,
-   "prevClose": 1053000.0,
-   "change": 57000.0,
-   "changePercent": 5.413,
-   "marketTime": 1795761019,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 1192000.0,
+   "prevClose": 1110000.0,
+   "change": 82000.0,
+   "changePercent": 7.387,
+   "marketTime": 1795999232,
+   "dayHigh": 1194000.0,
+   "dayLow": 1153000.0,
    "spark": [
-    1341000.0,
-    1487000.0,
-    1526000.0,
     1418000.0,
     1472000.0,
     1398000.0,
@@ -309,7 +298,8 @@
     1158000.0,
     1030000.0,
     1053000.0,
-    1110000.0
+    1110000.0,
+    1192000.0
    ],
    "provider": "yahoo"
   },
@@ -649,10 +639,22 @@
  },
  "news": [
   {
+   "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-11-30T00:52:26+00:00"
+  },
+  {
    "title": "미국인 가계 금융자산 중 주식 비중 40% 돌파…역대 최고",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pNU4xOUs4MXBXNHV5SllVQ0RoUTRqcWIyaVRtMmdVN3M1Q01qekdvN1Q1N09aM0FpNTNrS2NVMXpMUExxWHFoWXk0b1pfOWhnZUHSAVNBVV95cUxNckdXSzhhVHdnR05pTlhEM0xYSlhrdXIteDhmS3h6OEdBbnFnekUxVExKVWZWeHpyX25JLVdEM3VzNWFCc25RaU51YWtqSVBzbWhqSQ?oc=5",
    "source": "서울경제",
    "published": "2026-11-29T20:30:00+00:00"
+  },
+  {
+   "title": "AI 기술주 급락에도 美증시로 돈 몰린다…가계 주식 비중 역대 최고",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aS2lRcnQwUWtMdndJTTM1VVhNcVVhczRBNWxjVTFQb2hJam9MQVF4TXI1RllIMHp3Z05xUlpOeHlxUjBReU1fbUFYRnVtYnBYS0luN2NkaWpfUlRwMDhJNg?oc=5",
+   "source": "아시아경제",
+   "published": "2026-11-29T00:31:28+00:00"
   },
   {
    "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
@@ -667,8 +669,8 @@
    "published": "2026-11-28T23:01:00+00:00"
   },
   {
-   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
+   "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUtIBYEFVX3lxTFBqMnZrZ2JGVXp6RnlQek9GaTNGbHRlTW91QXJTTi0xZS13Z0szM0QtbF91YTY3U1I3STNyWDNwd2tBMUl0RllKMUJBYWxHUGhES3k4cVdMSDJ3YmJLanNTUg?oc=5",
    "source": "연합뉴스",
    "published": "2026-11-28T21:00:03+00:00"
   },
@@ -683,18 +685,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVZLRWtkcV9mcGxaemV1RFV4OWZJTEFmUTktUXJieGwzX3ZONmZUdHpmRmVfZ1cyQy1NSlFNTDZucGpLV2RfeUczbjQzWjc2THMzanpDZFNrNExkUDhUUlVFLXVWcmprY09mUkN4Ym5vakJWZHlYLTlmLVZORy1CWQ?oc=5",
    "source": "이데일리",
    "published": "2026-11-27T23:00:04+00:00"
-  },
-  {
-   "title": "주식시장 새내기인데 첫날 몸값이 6.6조원…개미가 만나는 美 기업 달라졌다",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Sb0tReDdGcTJjeTRqd0NNWDZ2UzdLMU8yRGp1Z3ZYb3RFdERWYjdBQVhvS3FZbkk0cE5fNy1ORFFGMThXQ0NTUDhhMmMwcVpsUUE?oc=5",
-   "source": "매일경제",
-   "published": "2026-11-27T21:28:57+00:00"
-  },
-  {
-   "title": "“놔두면 오르는 곳은 하나 뿐”...한국 해외주식 투자자 3분의 2가 미국",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxeXhzdUxDU0k0OTVFRTdWSHRlMEZhdURyeFFMeVA2cHMwUTVNSVBwWDBGT0pxYlhWd0FhZmd1ZjdoTTh0ZFZGVFBGeUtvZ2VBMEE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-06-25T07:00:00+00:00"
   }
  ]
 }
