@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:08:59+00:00",
- "generatedAtKst": "2026-12-01T19:08:59+09:00",
+ "generatedAt": "2026-12-01T12:43:49+00:00",
+ "generatedAtKst": "2026-12-01T21:43:49+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -15,7 +15,7 @@
    "prevClose": 5221.1699,
    "change": 63.4101,
    "changePercent": 1.214,
-   "marketTime": 1796106640,
+   "marketTime": 1796123140,
    "dayHigh": 5393.06,
    "dayLow": 5220.55,
    "spark": [
@@ -52,7 +52,7 @@
    "prevClose": 736.55,
    "change": -4.83,
    "changePercent": -0.656,
-   "marketTime": 1796106770,
+   "marketTime": 1796123140,
    "dayHigh": 747.55,
    "dayLow": 730.91,
    "spark": [
@@ -190,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1325.78,
+   "price": 1326.37,
    "prevClose": 1331.47,
-   "change": -5.69,
-   "changePercent": -0.427,
-   "marketTime": 1796119734,
-   "dayHigh": 1327.31,
+   "change": -5.1,
+   "changePercent": -0.383,
+   "marketTime": 1796129020,
+   "dayHigh": 1328.18,
    "dayLow": 1321.93,
    "spark": [
     1325.52,
@@ -219,7 +219,7 @@
     1342.97,
     1343.53,
     1331.47,
-    1325.78
+    1326.37
    ],
    "provider": "yahoo"
   },
@@ -377,7 +377,7 @@
    "changePercent": -1.266,
    "marketTime": 1796072401,
    "dayHigh": 359.44,
-   "dayLow": 352.13,
+   "dayLow": 352.2,
    "spark": [
     338.32,
     331.9,
@@ -651,16 +651,16 @@
    "published": "2026-11-28T23:01:00+00:00"
   },
   {
-   "title": "[마켓엑세스] 시장지수 아래에 숨어있는 미국 증시의 새로운 기회",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVZLRWtkcV9mcGxaemV1RFV4OWZJTEFmUTktUXJieGwzX3ZONmZUdHpmRmVfZ1cyQy1NSlFNTDZucGpLV2RfeUczbjQzWjc2THMzanpDZFNrNExkUDhUUlVFLXVWcmprY09mUkN4Ym5vakJWZHlYLTlmLVZORy1CWQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-11-27T23:00:04+00:00"
+   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
+   "source": "매일경제",
+   "published": "2026-08-02T07:00:00+00:00"
   },
   {
-   "title": "“미국 주식 폭락, 매력적인 매수기회 생겼다”…골드만삭스의 분석",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxOVRfdE9abVJuRnJLNWdDQnJKT2xsaC03c2gxYWtvSkxiakJtTHo2TlMzaXBva0JRUGxQYTFfMWVuczFYOTI1M2dKZUE5bWc5bVE?oc=5",
-   "source": "매일경제",
-   "published": "2026-11-23T01:02:31+00:00"
+   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-07-23T07:00:00+00:00"
   }
  ]
 }
