@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T21:29:11+00:00",
- "generatedAtKst": "2026-12-02T06:29:11+09:00",
+ "generatedAt": "2026-12-01T23:15:25+00:00",
+ "generatedAtKst": "2026-12-02T08:15:25+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -87,7 +87,7 @@
    "prevClose": 7344.73,
    "change": 59.47,
    "changePercent": 0.81,
-   "marketTime": 1796160001,
+   "marketTime": 1796161835,
    "dayHigh": 7417.36,
    "dayLow": 7350.23,
    "spark": [
@@ -123,7 +123,7 @@
    "prevClose": 24479.2109,
    "change": 320.8361,
    "changePercent": 1.311,
-   "marketTime": 1796160550,
+   "marketTime": 1796163359,
    "dayHigh": 24841.783,
    "dayLow": 24491.307,
    "spark": [
@@ -159,7 +159,7 @@
    "prevClose": 50823.7305,
    "change": 111.5995,
    "changePercent": 0.22,
-   "marketTime": 1796160001,
+   "marketTime": 1796161831,
    "dayHigh": 51070.89,
    "dayLow": 50703.33,
    "spark": [
@@ -191,13 +191,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1327.22,
+   "price": 1328.57,
    "prevClose": 1331.47,
-   "change": -4.25,
-   "changePercent": -0.319,
-   "marketTime": 1796160550,
-   "dayHigh": 1328.81,
-   "dayLow": 1321.93,
+   "change": -2.9,
+   "changePercent": -0.218,
+   "marketTime": 1796166780,
+   "dayHigh": 1328.73,
+   "dayLow": 1328.1,
    "spark": [
     1325.52,
     1344.8101,
@@ -220,7 +220,7 @@
     1342.97,
     1343.53,
     1331.47,
-    1327.22
+    1328.5699
    ],
    "provider": "yahoo"
   },
@@ -229,9 +229,9 @@
    "name": "삼성전자",
    "currency": "KRW",
    "price": 193200.0,
-   "prevClose": 179100.0,
-   "change": 14100.0,
-   "changePercent": 7.873,
+   "prevClose": 191700.0,
+   "change": 1500.0,
+   "changePercent": 0.782,
    "marketTime": 1796106613,
    "dayHigh": 0.0,
    "dayLow": 0.0,
@@ -256,7 +256,8 @@
     170700.0,
     171300.0,
     179100.0,
-    191700.0
+    191700.0,
+    193200.0
    ],
    "provider": "yahoo"
   },
@@ -265,9 +266,9 @@
    "name": "SK하이닉스",
    "currency": "KRW",
    "price": 1260000.0,
-   "prevClose": 1110000.0,
-   "change": 150000.0,
-   "changePercent": 13.514,
+   "prevClose": 1237000.0,
+   "change": 23000.0,
+   "changePercent": 1.859,
    "marketTime": 1796106608,
    "dayHigh": 0.0,
    "dayLow": 0.0,
@@ -292,7 +293,8 @@
     1030000.0,
     1053000.0,
     1110000.0,
-    1237000.0
+    1237000.0,
+    1260000.0
    ],
    "provider": "yahoo"
   },
@@ -593,7 +595,7 @@
    "change": 6.07,
    "changePercent": 15.328,
    "marketTime": 1796158800,
-   "dayHigh": 46.389,
+   "dayHigh": 46.39,
    "dayLow": 41.229,
    "spark": [
     68.17,
@@ -629,16 +631,16 @@
    "published": "2026-12-01T15:07:52+00:00"
   },
   {
-   "title": "경제심리, 미국 관세충격 이후 최저…\"주가 하락·금리 인상 영향\"",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13Sl84ZHBEUDlNV21lV0ozUlFoQ3ZZRTBiR2NJS0I4WVdFUFF4ZnUyejB3enp0bWJsQzdWNXJtZE00WEp5T2RvS0hPUlAxcnk2TUE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-11-30T21:05:01+00:00"
-  },
-  {
    "title": "회의론자들 \"AI 주식 싸 보인다고? 아직 신기루일 뿐\"",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vcjJFSjhvSzNlR29YUmhLMzlEZGMtX1oxNmlDTlBMUDlUdFRZbjlady14NEo4M3hXSkR5MFVOZ2s4M1hmLXBrR0FQOXQwMlZ1YTZyNGFaZGc5QXFkcTBjUXFuMWlSNjlmbnVFMUR0b29QNG5P?oc=5",
    "source": "연합뉴스 한민족센터",
    "published": "2026-11-30T05:22:00+00:00"
+  },
+  {
+   "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-11-30T00:52:26+00:00"
   },
   {
    "title": "고용지표, 연준 매파기조 누그러질까…AI 투심 가를 젠슨황 의회 증언[이번주 美 증시는]",
@@ -665,10 +667,10 @@
    "published": "2026-08-02T07:00:00+00:00"
   },
   {
-   "title": "\"미국 주식 공급 부족 시대 끝나…증시 미칠 영향은?\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZzJlSmNKUE9COUtqS2ZQanMtMW5UNXptOGhPY25tNlVjMzlPU25LNjZSc0tOWnBOQVNNeTBadEN4R2RreWt2RHVhYXg3X1dhcFhfSDBaQzBSejjSAWBBVV95cUxPeGw1Sk1sNm9wWHI2cmthR0J6MFpraTlKWFktcVRvZzRTME14eEtFaDMtUEtFX21sb1NmNFlDSC1QTURHaGFWZ2VwT0JYU3N5cHJwOVBXaExleU9YUFlLMk4?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-06-15T07:00:00+00:00"
+   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-07-23T07:00:00+00:00"
   }
  ]
 }
