@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T23:04:05+00:00",
- "generatedAtKst": "2026-12-01T08:04:05+09:00",
+ "generatedAt": "2026-12-01T00:21:12+00:00",
+ "generatedAtKst": "2026-12-01T09:21:12+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,15 +11,14 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5221.17,
-   "prevClose": 4711.21,
-   "change": 509.96,
-   "changePercent": 10.824,
-   "marketTime": 1796036740,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 5259.94,
+   "prevClose": 4915.6802,
+   "change": 344.2598,
+   "changePercent": 7.003,
+   "marketTime": 1796083270,
+   "dayHigh": 5275.4,
+   "dayLow": 5259.75,
    "spark": [
-    5730.7402,
     5859.0801,
     5648.79,
     5683.7998,
@@ -39,7 +38,8 @@
     5006.0298,
     4697.5098,
     4711.21,
-    4915.6802
+    4915.6802,
+    5259.9399
    ],
    "provider": "yahoo"
   },
@@ -47,15 +47,14 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 736.55,
-   "prevClose": 655.71,
-   "change": 80.84,
-   "changePercent": 12.329,
-   "marketTime": 1796036740,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 735.23,
+   "prevClose": 708.99,
+   "change": 26.24,
+   "changePercent": 3.701,
+   "marketTime": 1796083270,
+   "dayHigh": 736.12,
+   "dayLow": 734.95,
    "spark": [
-    724.38,
     734.36,
     704.39,
     714.95,
@@ -75,7 +74,8 @@
     665.88,
     650.64,
     655.71,
-    708.99
+    708.99,
+    735.23
    ],
    "provider": "yahoo"
   },
@@ -188,15 +188,14 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1324.91,
-   "prevClose": 1343.53,
-   "change": -18.62,
-   "changePercent": -1.386,
-   "marketTime": 1796079815,
-   "dayHigh": 1325.99,
-   "dayLow": 1324.77,
+   "price": 1323.98,
+   "prevClose": 1331.47,
+   "change": -7.49,
+   "changePercent": -0.563,
+   "marketTime": 1796084469,
+   "dayHigh": 1327.31,
+   "dayLow": 1323.38,
    "spark": [
-    1337.98,
     1325.52,
     1344.8101,
     1342.9,
@@ -217,7 +216,8 @@
     1342.65,
     1342.97,
     1343.53,
-    1324.91
+    1331.47,
+    1323.98
    ],
    "provider": "yahoo"
   },
@@ -225,15 +225,14 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 191700.0,
-   "prevClose": 179100.0,
-   "change": 12600.0,
-   "changePercent": 7.035,
-   "marketTime": 1796020349,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 193100.0,
+   "prevClose": 191700.0,
+   "change": 1400.0,
+   "changePercent": 0.73,
+   "marketTime": 1796083272,
+   "dayHigh": 194500.0,
+   "dayLow": 192800.0,
    "spark": [
-    225000.0,
     229000.0,
     219500.0,
     218000.0,
@@ -254,7 +253,8 @@
     170700.0,
     171300.0,
     179100.0,
-    191700.0
+    191700.0,
+    193100.0
    ],
    "provider": "yahoo"
   },
@@ -262,15 +262,14 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1237000.0,
-   "prevClose": 1110000.0,
-   "change": 127000.0,
-   "changePercent": 11.441,
-   "marketTime": 1796020350,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 1257000.0,
+   "prevClose": 1237000.0,
+   "change": 20000.0,
+   "changePercent": 1.617,
+   "marketTime": 1796083272,
+   "dayHigh": 1275000.0,
+   "dayLow": 1252000.0,
    "spark": [
-    1418000.0,
     1472000.0,
     1398000.0,
     1396000.0,
@@ -291,7 +290,8 @@
     1030000.0,
     1053000.0,
     1110000.0,
-    1237000.0
+    1237000.0,
+    1257000.0
    ],
    "provider": "yahoo"
   },
