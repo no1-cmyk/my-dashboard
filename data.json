@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T03:49:12+00:00",
- "generatedAtKst": "2026-12-02T12:49:12+09:00",
+ "generatedAt": "2026-12-02T06:02:39+00:00",
+ "generatedAtKst": "2026-12-02T15:02:39+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5340.84,
+   "price": 5345.72,
    "prevClose": 5284.5801,
-   "change": 56.2599,
-   "changePercent": 1.065,
-   "marketTime": 1796182150,
+   "change": 61.1399,
+   "changePercent": 1.157,
+   "marketTime": 1796190150,
    "dayHigh": 5461.1,
    "dayLow": 5307.91,
    "spark": [
@@ -41,7 +41,7 @@
     4915.6802,
     5221.1699,
     5284.5801,
-    5340.8398
+    5345.7202
    ],
    "provider": "yahoo"
   },
@@ -49,11 +49,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 736.01,
+   "price": 736.03,
    "prevClose": 731.72,
-   "change": 4.29,
-   "changePercent": 0.586,
-   "marketTime": 1796182150,
+   "change": 4.31,
+   "changePercent": 0.589,
+   "marketTime": 1796190150,
    "dayHigh": 749.84,
    "dayLow": 730.76,
    "spark": [
@@ -79,7 +79,7 @@
     708.99,
     736.55,
     731.72,
-    736.01
+    736.03
    ],
    "provider": "yahoo"
   },
@@ -151,7 +151,7 @@
     23585.8008,
     24129.5,
     24479.2109,
-    24800.0469
+    24800.0508
    ],
    "provider": "yahoo"
   },
@@ -195,13 +195,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1327.88,
+   "price": 1325.58,
    "prevClose": 1323.98,
-   "change": 3.9,
-   "changePercent": 0.295,
-   "marketTime": 1796183352,
+   "change": 1.6,
+   "changePercent": 0.121,
+   "marketTime": 1796191358,
    "dayHigh": 1328.88,
-   "dayLow": 1324.13,
+   "dayLow": 1323.48,
    "spark": [
     1325.52,
     1344.8101,
@@ -225,7 +225,7 @@
     1343.53,
     1331.47,
     1323.98,
-    1327.88
+    1325.58
    ],
    "provider": "yahoo"
   },
@@ -237,7 +237,7 @@
    "prevClose": 193200.0,
    "change": 1600.0,
    "changePercent": 0.828,
-   "marketTime": 1796182152,
+   "marketTime": 1796190159,
    "dayHigh": 202500.0,
    "dayLow": 193100.0,
    "spark": [
@@ -271,11 +271,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1297000.0,
+   "price": 1292000.0,
    "prevClose": 1260000.0,
-   "change": 37000.0,
-   "changePercent": 2.937,
-   "marketTime": 1796182152,
+   "change": 32000.0,
+   "changePercent": 2.54,
+   "marketTime": 1796190159,
    "dayHigh": 1332000.0,
    "dayLow": 1281000.0,
    "spark": [
@@ -301,7 +301,7 @@
     1110000.0,
     1237000.0,
     1260000.0,
-    1297000.0
+    1292000.0
    ],
    "provider": "yahoo"
   },
@@ -632,10 +632,16 @@
  },
  "news": [
   {
-   "title": "‘미국 자본주의의 양심’ 워런 버핏 잠들다",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xcFdtMmpOR01Bdy1YbGgweFJrXzdyRXF4TlZ1eThOUFpSVHdhSTh3ZWZZT2c2Z0tuNDllMkprWS15Vy1nZFhUMmk3bHo5WmZUc1JB?oc=5",
-   "source": "더칼럼니스트",
-   "published": "2026-12-02T03:17:15+00:00"
+   "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUdTTzVxdGMwQmR5R1hjeld6OTFaWXRWck5XTThVRGJJb091c09mQlNnRl9FMS1yY29qcEpvM3FMUjF2N2ZsMXlxekJaamNSMUJvdWNuMV9NbHRvcjBZdDZvUm9uWU9BZDJuZ3lsOW9NRmk1NEFscVQ5SnZKd0VHMkZTOGJLNHhNOGZnaldvQQ?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-02T05:54:34+00:00"
+  },
+  {
+   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqTU54amlPNXNiZEpkYmw4Zm1QWjhxVWQ0LTBDZVZxdlRGVEo5ak5UMGVrMFpXbEc2YlJNVjdvOHBrOGRjeGkxM3NndWN6VnpJbjlGQXBYaktId3hNSTdYVHotNE9jam5jQlVleWZDUmhtZG82?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-02T05:28:16+00:00"
   },
   {
    "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
@@ -654,12 +660,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
    "source": "매일경제",
    "published": "2026-08-02T07:00:00+00:00"
-  },
-  {
-   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-07-23T07:00:00+00:00"
   },
   {
    "title": "“놔두면 오르는 곳은 하나 뿐”...한국 해외주식 투자자 3분의 2가 미국",
