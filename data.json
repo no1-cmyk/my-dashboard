@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T06:02:39+00:00",
- "generatedAtKst": "2026-12-02T15:02:39+09:00",
+ "generatedAt": "2026-12-02T09:02:27+00:00",
+ "generatedAtKst": "2026-12-02T18:02:27+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5345.72,
+   "price": 5348.86,
    "prevClose": 5284.5801,
-   "change": 61.1399,
-   "changePercent": 1.157,
-   "marketTime": 1796190150,
+   "change": 64.2799,
+   "changePercent": 1.216,
+   "marketTime": 1796193170,
    "dayHigh": 5461.1,
    "dayLow": 5307.91,
    "spark": [
@@ -41,7 +41,7 @@
     4915.6802,
     5221.1699,
     5284.5801,
-    5345.7202
+    5348.8599
    ],
    "provider": "yahoo"
   },
@@ -49,13 +49,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 736.03,
+   "price": 732.2,
    "prevClose": 731.72,
-   "change": 4.31,
-   "changePercent": 0.589,
-   "marketTime": 1796190150,
+   "change": 0.48,
+   "changePercent": 0.066,
+   "marketTime": 1796193180,
    "dayHigh": 749.84,
-   "dayLow": 730.76,
+   "dayLow": 729.75,
    "spark": [
     734.36,
     704.39,
@@ -79,7 +79,7 @@
     708.99,
     736.55,
     731.72,
-    736.03
+    732.2
    ],
    "provider": "yahoo"
   },
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1325.58,
+   "price": 1327.38,
    "prevClose": 1323.98,
-   "change": 1.6,
-   "changePercent": 0.121,
-   "marketTime": 1796191358,
+   "change": 3.4,
+   "changePercent": 0.257,
+   "marketTime": 1796201526,
    "dayHigh": 1328.88,
    "dayLow": 1323.48,
    "spark": [
@@ -225,7 +225,7 @@
     1343.53,
     1331.47,
     1323.98,
-    1325.58
+    1327.38
    ],
    "provider": "yahoo"
   },
@@ -233,11 +233,11 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 194800.0,
+   "price": 195500.0,
    "prevClose": 193200.0,
-   "change": 1600.0,
-   "changePercent": 0.828,
-   "marketTime": 1796190159,
+   "change": 2300.0,
+   "changePercent": 1.19,
+   "marketTime": 1796193018,
    "dayHigh": 202500.0,
    "dayLow": 193100.0,
    "spark": [
@@ -263,7 +263,7 @@
     179100.0,
     191700.0,
     193200.0,
-    194800.0
+    195500.0
    ],
    "provider": "yahoo"
   },
@@ -271,13 +271,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1292000.0,
+   "price": 1291000.0,
    "prevClose": 1260000.0,
-   "change": 32000.0,
-   "changePercent": 2.54,
-   "marketTime": 1796190159,
+   "change": 31000.0,
+   "changePercent": 2.46,
+   "marketTime": 1796193020,
    "dayHigh": 1332000.0,
-   "dayLow": 1281000.0,
+   "dayLow": 1275000.0,
    "spark": [
     1472000.0,
     1398000.0,
@@ -301,7 +301,7 @@
     1110000.0,
     1237000.0,
     1260000.0,
-    1292000.0
+    1291000.0
    ],
    "provider": "yahoo"
   },
@@ -602,7 +602,7 @@
    "change": 6.07,
    "changePercent": 15.328,
    "marketTime": 1796158800,
-   "dayHigh": 46.389,
+   "dayHigh": 46.39,
    "dayLow": 41.229,
    "spark": [
     68.17,
@@ -632,16 +632,16 @@
  },
  "news": [
   {
-   "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUdTTzVxdGMwQmR5R1hjeld6OTFaWXRWck5XTThVRGJJb091c09mQlNnRl9FMS1yY29qcEpvM3FMUjF2N2ZsMXlxekJaamNSMUJvdWNuMV9NbHRvcjBZdDZvUm9uWU9BZDJuZ3lsOW9NRmk1NEFscVQ5SnZKd0VHMkZTOGJLNHhNOGZnaldvQQ?oc=5",
-   "source": "news.sbs.co.kr",
-   "published": "2026-12-02T05:54:34+00:00"
+   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeNIBYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-02T06:26:48+00:00"
   },
   {
-   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqTU54amlPNXNiZEpkYmw4Zm1QWjhxVWQ0LTBDZVZxdlRGVEo5ak5UMGVrMFpXbEc2YlJNVjdvOHBrOGRjeGkxM3NndWN6VnpJbjlGQXBYaktId3hNSTdYVHotNE9jam5jQlVleWZDUmhtZG82?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-02T05:28:16+00:00"
+   "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzRnaVVvSmFWQUlzbjdxaWpiaUEtRWZaVmlXcUhGNUdVN05PN05tNWdzenpZMTdLQXB0MGlrYWtvZEpiQ2lmb1o2b3N3ZmZfYmxqWXByLWlZMHFrekdQdDUyeUNzTHEzZGhjNlpmZHJBTGFqempmRkJYVEhCUk44MEpMZjlqdw?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-02T05:54:34+00:00"
   },
   {
    "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
@@ -650,34 +650,34 @@
    "published": "2026-12-02T00:04:34+00:00"
   },
   {
-   "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-01T23:39:12+00:00"
+   "title": "[마켓엑세스] 시장지수 아래에 숨어있는 미국 증시의 새로운 기회",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVZLRWtkcV9mcGxaemV1RFV4OWZJTEFmUTktUXJieGwzX3ZONmZUdHpmRmVfZ1cyQy1NSlFNTDZucGpLV2RfeUczbjQzWjc2THMzanpDZFNrNExkUDhUUlVFLXVWcmprY09mUkN4Ym5vakJWZHlYLTlmLVZORy1CWQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-11-27T23:00:04+00:00"
   },
   {
-   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
-   "source": "매일경제",
-   "published": "2026-08-02T07:00:00+00:00"
-  },
-  {
-   "title": "“놔두면 오르는 곳은 하나 뿐”...한국 해외주식 투자자 3분의 2가 미국",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxeXhzdUxDU0k0OTVFRTdWSHRlMEZhdURyeFFMeVA2cHMwUTVNSVBwWDBGT0pxYlhWd0FhZmd1ZjdoTTh0ZFZGVFBGeUtvZ2VBMEE?oc=5",
+   "title": "주식시장 새내기인데 첫날 몸값이 6.6조원…개미가 만나는 美 기업 달라졌다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNWthNF9sMUhYbktpOURSODd6ZDV5cFNJZWt4TEtrSk45Nkd6VGxNcDBaMmFwVFZ0cWR2OTdOYkRIMVpQdlROdUh2b1AwTXltVnc?oc=5",
    "source": "매일경제 마켓",
-   "published": "2026-06-25T07:00:00+00:00"
+   "published": "2026-11-27T21:28:57+00:00"
   },
   {
-   "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43YzE5QmNrQkdsY25LN1kyazZweUFscVgyenRrRUFyNUlVTnQxTFJXQnR1Q3UzSVBaS2FzNE5UTmhnVVNSdElub2tMdlBpQWZfa2hUTWVSakJmWGF0QVVmc09CcWpwa1k?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-06-14T07:00:00+00:00"
+   "title": "서학개미, 국장 나락가자 미국 주식 5일만에 3조 샀다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uaGMtSnpwWlVqcWFvamNxQllYNGdrcjJPNURoUHJXc1oxR2psRGtoX2tQYWd5bTFkdVNJRFdvd0lJRnZkQlhSaWs5ZGl4UE95YlE?oc=5",
+   "source": "매일경제",
+   "published": "2026-11-07T08:00:00+00:00"
   },
   {
-   "title": "아침마다 미국증시 보는 당신, 틀리지 않았다",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xX3p0emcwUkFNcEdFajFjdzVhaEZQTEJvVmtVYkxSRXZNRVlHOEVqVC03NVd5XzF1bTRhRk4waFlqcXZXQUVDV3JSa1k2dlRsOC1aa01ZWGsxZDA?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-05-17T07:00:00+00:00"
+   "title": "코스피, 미국 증시 강세 마감에도 3%대 하락...매도 사이드카 발동",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQy1ZYlUzV3ViVXppNzRGR09VZXQzQ0RsVkhMdjR1S2gtcktVSGNMUDBuaTVwTXUtT0UwWDRBek5xOWx6eFdGZVZxRWtvUUtHeHNTRHdMVFZha2JaVmc?oc=5",
+   "source": "YTN",
+   "published": "2026-11-05T08:00:00+00:00"
+  },
+  {
+   "title": "미국 주식 쓸어 담았는데 또 이 업종을…서학개미 잔고 16조 증발",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZGdxcnh1UXJBVVVmeXp1ZEx5WjRfb3p6UHMwalhWcUpXczhPQUtZWnJoMTJxaG5HUGNMbjNRLThzSEdicXRjaGRnbHJWWjNlNVNOdmJRd0VWblludzJMWTZJQklVUXZB0gFuQVVfeXFMUHAxSTYycHB2d0s1MVMwbEp1UEg5dlJBNUdROGZ2Sng4anRtejNrNUliVmcyemlBNjIyQlk4aVFJV1pDUW45MlZCN1Y1bEVzU2J5TWRHNmtRTG5kNGxjQzVtWTNlTEM1U1hvb29iQmc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-10-19T07:00:00+00:00"
   }
  ]
 }
