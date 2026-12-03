@@ -353,9 +353,18 @@ a.scrap-title:hover{color:var(--accent);text-decoration:underline;text-underline
 #calc{max-width:552px}
 .calc-panel{padding:16px}
 .calc-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.78fr) minmax(0,1.3fr);gap:10px;max-width:520px}
-.calc-col{display:grid;grid-auto-rows:44px;gap:8px;min-width:0}
-.calc-col.calc-zcol{grid-auto-rows:auto;align-content:center}
-.calc-field{display:flex;align-items:center;min-width:0;padding:0 12px;border:1px solid var(--line);
+.calc-col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.calc-col.calc-zcol{justify-content:center}
+.calc-item{display:flex;flex-direction:column;gap:4px;min-width:0}
+.calc-label{width:100%;min-width:0;height:24px;padding:0 8px;border:1px dashed var(--line);border-radius:8px;
+  background:transparent;font:inherit;font-size:12px;font-weight:650;color:var(--text2);outline:none;
+  transition:.15s;text-overflow:ellipsis}
+.calc-label::placeholder{color:var(--muted);font-weight:600}
+.calc-label:hover{border-color:color-mix(in srgb,var(--accent) 28%,var(--line))}
+.calc-label:focus{background:var(--card);border-style:solid;border-color:var(--accent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent)}
+.calc-label-space{display:block;height:28px}
+.calc-field{display:flex;align-items:center;min-width:0;height:44px;padding:0 12px;border:1px solid var(--line);
   border-radius:12px;background:var(--card2);transition:.15s;cursor:text}
 .calc-field:hover{border-color:color-mix(in srgb,var(--accent) 28%,var(--line))}
 .calc-field:focus-within{background:var(--card);border-color:var(--accent);
@@ -366,7 +375,7 @@ a.scrap-title:hover{color:var(--accent);text-decoration:underline;text-underline
 .calc-field input::placeholder{color:var(--muted);font-weight:500}
 .calc-zcol .calc-field{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
 .calc-zcol .calc-field input{color:var(--accent);font-weight:750}
-.calc-out{display:flex;align-items:center;min-width:0;padding:0 12px;border:1px solid var(--line);
+.calc-out{display:flex;align-items:center;min-width:0;height:44px;padding:0 12px;border:1px solid var(--line);
   border-radius:12px;background:var(--card2);color:var(--text);text-align:right;transition:.15s}
 .calc-out:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
 .calc-out:focus-visible{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent)}
@@ -378,11 +387,14 @@ a.scrap-title:hover{color:var(--accent);text-decoration:underline;text-underline
 @media (max-width:430px){
   .calc-panel{padding:12px}
   .calc-cols{gap:7px;grid-template-columns:minmax(0,1fr) minmax(0,.6fr) minmax(0,1fr)}
-  .calc-col{grid-auto-rows:42px;gap:6px}
-  .calc-field{padding:0 9px}
+  .calc-col{gap:6px}
+  .calc-item{gap:3px}
+  .calc-label{height:20px;font-size:11px;padding:0 6px}
+  .calc-label-space{height:23px}
+  .calc-field{height:42px;padding:0 9px}
   .calc-field input{font-size:13.5px}
   .calc-zcol .calc-field input{font-size:13px}
-  .calc-out{padding:0 9px}
+  .calc-out{height:42px;padding:0 9px}
   .calc-out .v{font-size:13px;line-height:1.2}
 }
 
@@ -656,23 +668,41 @@ footer a{text-decoration:underline;text-underline-offset:2px}
     <div class="card calc-panel">
       <div class="calc-cols">
         <div class="calc-col">
-          <label class="calc-field"><input class="calc-in" data-k="A" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="A 값"></label>
-          <label class="calc-field"><input class="calc-in" data-k="B" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="B 값"></label>
-          <label class="calc-field"><input class="calc-in" data-k="C" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="C 값"></label>
-          <label class="calc-field"><input class="calc-in" data-k="D" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="D 값"></label>
-          <label class="calc-field"><input class="calc-in" data-k="E" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="E 값"></label>
-          <label class="calc-field"><input class="calc-in" data-k="F" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="F 값"></label>
+          <div class="calc-item">
+            <input class="calc-label" data-lk="A" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="A" aria-label="A 이름">
+            <label class="calc-field"><input class="calc-in" data-k="A" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="A 값"></label>
+          </div>
+          <div class="calc-item">
+            <input class="calc-label" data-lk="B" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="B" aria-label="B 이름">
+            <label class="calc-field"><input class="calc-in" data-k="B" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="B 값"></label>
+          </div>
+          <div class="calc-item">
+            <input class="calc-label" data-lk="C" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="C" aria-label="C 이름">
+            <label class="calc-field"><input class="calc-in" data-k="C" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="C 값"></label>
+          </div>
+          <div class="calc-item">
+            <input class="calc-label" data-lk="D" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="D" aria-label="D 이름">
+            <label class="calc-field"><input class="calc-in" data-k="D" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="D 값"></label>
+          </div>
+          <div class="calc-item">
+            <input class="calc-label" data-lk="E" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="E" aria-label="E 이름">
+            <label class="calc-field"><input class="calc-in" data-k="E" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="E 값"></label>
+          </div>
+          <div class="calc-item">
+            <input class="calc-label" data-lk="F" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="F" aria-label="F 이름">
+            <label class="calc-field"><input class="calc-in" data-k="F" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="F 값"></label>
+          </div>
         </div>
         <div class="calc-col calc-zcol">
           <label class="calc-field"><input class="calc-in" data-k="Z" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-label="Z 배수"></label>
         </div>
         <div class="calc-col">
-          <button class="calc-out" type="button" data-k="A" aria-label="A 곱하기 Z 결과"><span class="v">—</span></button>
-          <button class="calc-out" type="button" data-k="B" aria-label="B 곱하기 Z 결과"><span class="v">—</span></button>
-          <button class="calc-out" type="button" data-k="C" aria-label="C 곱하기 Z 결과"><span class="v">—</span></button>
-          <button class="calc-out" type="button" data-k="D" aria-label="D 곱하기 Z 결과"><span class="v">—</span></button>
-          <button class="calc-out" type="button" data-k="E" aria-label="E 곱하기 Z 결과"><span class="v">—</span></button>
-          <button class="calc-out" type="button" data-k="F" aria-label="F 곱하기 Z 결과"><span class="v">—</span></button>
+          <div class="calc-item"><span class="calc-label-space" aria-hidden="true"></span><button class="calc-out" type="button" data-k="A" aria-label="A 곱하기 Z 결과"><span class="v">—</span></button></div>
+          <div class="calc-item"><span class="calc-label-space" aria-hidden="true"></span><button class="calc-out" type="button" data-k="B" aria-label="B 곱하기 Z 결과"><span class="v">—</span></button></div>
+          <div class="calc-item"><span class="calc-label-space" aria-hidden="true"></span><button class="calc-out" type="button" data-k="C" aria-label="C 곱하기 Z 결과"><span class="v">—</span></button></div>
+          <div class="calc-item"><span class="calc-label-space" aria-hidden="true"></span><button class="calc-out" type="button" data-k="D" aria-label="D 곱하기 Z 결과"><span class="v">—</span></button></div>
+          <div class="calc-item"><span class="calc-label-space" aria-hidden="true"></span><button class="calc-out" type="button" data-k="E" aria-label="E 곱하기 Z 결과"><span class="v">—</span></button></div>
+          <div class="calc-item"><span class="calc-label-space" aria-hidden="true"></span><button class="calc-out" type="button" data-k="F" aria-label="F 곱하기 Z 결과"><span class="v">—</span></button></div>
         </div>
       </div>
     </div>
@@ -2730,8 +2760,10 @@ window.addEventListener("focus", () => { if(authStored()) scrapPull().catch(() =
    7. 주식 배수 계산기
    ========================================================= */
 const CALC_KEY = "dash.calc.v1";
+const CALC_LABEL_KEY = "dash.calc.labels.v1";
 const calcInputs = $$(".calc-in");
 const calcOuts = $$(".calc-out");
+const calcLabels = $$(".calc-label");
 const calcInput = k => calcInputs.find(i => i.dataset.k === k);
 
 function calcParse(raw){
@@ -2806,12 +2838,29 @@ function calcRender(){
     out.dataset.value = String(Number(r.toPrecision(12)));
   });
 }
+function calcLabelSave(){
+  const o = {};
+  calcLabels.forEach(i => { o[i.dataset.lk] = i.value; });
+  try{ localStorage.setItem(CALC_LABEL_KEY, JSON.stringify(o)); }catch(e){ /* 저장 불가 환경 */ }
+}
+function calcLabelLoad(){
+  let saved = {};
+  try{ saved = JSON.parse(localStorage.getItem(CALC_LABEL_KEY) || "{}") || {}; }catch(e){ saved = {}; }
+  calcLabels.forEach(i => {
+    const v = saved[i.dataset.lk];
+    if(typeof v === "string") i.value = v;
+  });
+}
 calcInputs.forEach(inp => {
   inp.addEventListener("input", () => { calcRender(); calcSave(); });
   inp.addEventListener("blur", () => {
     if(inp.value.trim()) inp.value = calcGroup(inp.value);
     calcRender(); calcSave();
   });
+});
+calcLabels.forEach(inp => {
+  inp.addEventListener("input", calcLabelSave);
+  inp.addEventListener("blur", calcLabelSave);
 });
 calcOuts.forEach(out => {
   out.addEventListener("click", async () => {
@@ -2827,6 +2876,7 @@ $("#calcReset").addEventListener("click", () => {
   toast("초기화했습니다");
 });
 calcLoad();
+calcLabelLoad();
 calcRender();
 
 /* =========================================================
