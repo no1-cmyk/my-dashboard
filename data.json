@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T22:50:01+00:00",
- "generatedAtKst": "2026-12-03T07:50:01+09:00",
+ "generatedAt": "2026-12-03T00:54:15+00:00",
+ "generatedAtKst": "2026-12-03T09:54:15+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,15 +11,14 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5348.86,
-   "prevClose": 5221.1699,
-   "change": 127.6901,
-   "changePercent": 2.446,
-   "marketTime": 1796209540,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 5401.61,
+   "prevClose": 5284.5801,
+   "change": 117.0299,
+   "changePercent": 2.215,
+   "marketTime": 1796258050,
+   "dayHigh": 5420.73,
+   "dayLow": 5351.82,
    "spark": [
-    5859.0801,
     5648.79,
     5683.7998,
     5383.7998,
@@ -40,7 +39,8 @@
     4711.21,
     4915.6802,
     5221.1699,
-    5284.5801
+    5284.5801,
+    5401.6099
    ],
    "provider": "yahoo"
   },
@@ -48,15 +48,14 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 732.2,
-   "prevClose": 736.55,
-   "change": -4.35,
-   "changePercent": -0.591,
-   "marketTime": 1796209540,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 741.33,
+   "prevClose": 731.72,
+   "change": 9.61,
+   "changePercent": 1.313,
+   "marketTime": 1796258050,
+   "dayHigh": 743.84,
+   "dayLow": 734.28,
    "spark": [
-    734.36,
     704.39,
     714.95,
     678.41,
@@ -77,7 +76,8 @@
     655.71,
     708.99,
     736.55,
-    731.72
+    731.72,
+    741.33
    ],
    "provider": "yahoo"
   },
@@ -193,15 +193,14 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1327.3,
-   "prevClose": 1323.98,
-   "change": 3.32,
-   "changePercent": 0.251,
-   "marketTime": 1796251772,
-   "dayHigh": 1328.88,
-   "dayLow": 1323.48,
+   "price": 1323.04,
+   "prevClose": 1327.48,
+   "change": -4.44,
+   "changePercent": -0.334,
+   "marketTime": 1796259254,
+   "dayHigh": 1327.4,
+   "dayLow": 1321.78,
    "spark": [
-    1325.52,
     1344.8101,
     1342.9,
     1340.0699,
@@ -223,7 +222,8 @@
     1343.53,
     1331.47,
     1323.98,
-    1327.3
+    1327.48,
+    1323.04
    ],
    "provider": "yahoo"
   },
@@ -231,15 +231,14 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 195500.0,
-   "prevClose": 193200.0,
-   "change": 2300.0,
-   "changePercent": 1.19,
-   "marketTime": 1796193018,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 196800.0,
+   "prevClose": 195500.0,
+   "change": 1300.0,
+   "changePercent": 0.665,
+   "marketTime": 1796258056,
+   "dayHigh": 198700.0,
+   "dayLow": 194500.0,
    "spark": [
-    229000.0,
     219500.0,
     218000.0,
     201500.0,
@@ -261,7 +260,8 @@
     179100.0,
     191700.0,
     193200.0,
-    195500.0
+    195500.0,
+    196800.0
    ],
    "provider": "yahoo"
   },
@@ -269,15 +269,14 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1291000.0,
-   "prevClose": 1260000.0,
-   "change": 31000.0,
-   "changePercent": 2.46,
-   "marketTime": 1796193020,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 1300000.0,
+   "prevClose": 1291000.0,
+   "change": 9000.0,
+   "changePercent": 0.697,
+   "marketTime": 1796258055,
+   "dayHigh": 1310000.0,
+   "dayLow": 1279000.0,
    "spark": [
-    1472000.0,
     1398000.0,
     1396000.0,
     1264000.0,
@@ -299,7 +298,8 @@
     1110000.0,
     1237000.0,
     1260000.0,
-    1291000.0
+    1291000.0,
+    1300000.0
    ],
    "provider": "yahoo"
   },
@@ -630,46 +630,46 @@
  },
  "news": [
   {
+   "title": "'삼전닉스 주가 다시 달릴까'…미국서 날아든 2가지 호재",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hVVFWa0FlOG9pTGxaYjFzMnJPOHFaQWNSZWFJQm1TcFNXV3BCSk5qOEQtcWREaFNZck9KTW5IakU5TlBJVUVpeUJkem5NUGhzM0hhdlMwS1RNZw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-02T22:28:21+00:00"
+  },
+  {
+   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeNIBYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-02T06:26:48+00:00"
+  },
+  {
    "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzRnaVVvSmFWQUlzbjdxaWpiaUEtRWZaVmlXcUhGNUdVN05PN05tNWdzenpZMTdLQXB0MGlrYWtvZEpiQ2lmb1o2b3N3ZmZfYmxqWXByLWlZMHFrekdQdDUyeUNzTHEzZGhjNlpmZHJBTGFqempmRkJYVEhCUk44MEpMZjlqdw?oc=5",
-   "source": "news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JcnNISUdHOTJZRHNtbGtuZzBDcWVyYzZoRks0aGwxVHRwVUNFTkx4Ynp1d3dmS21DNjVHN0o0dWd2TV9NWWlHTm1LcXQzV25xMU51OGpwWWUxOE55bndaMXBzS1owZWxjZUE?oc=5",
+   "source": "SBS 뉴스",
    "published": "2026-12-02T05:54:34+00:00"
   },
   {
-   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqTU54amlPNXNiZEpkYmw4Zm1QWjhxVWQ0LTBDZVZxdlRGVEo5ak5UMGVrMFpXbEc2YlJNVjdvOHBrOGRjeGkxM3NndWN6VnpJbjlGQXBYaktId3hNSTdYVHotNE9jam5jQlVleWZDUmhtZG82?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-02T05:28:16+00:00"
-  },
-  {
-   "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-02T00:04:34+00:00"
-  },
-  {
-   "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-01T23:39:12+00:00"
-  },
-  {
-   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
-   "source": "매일경제",
-   "published": "2026-08-02T07:00:00+00:00"
-  },
-  {
-   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-07-23T07:00:00+00:00"
-  },
-  {
-   "title": "“놔두면 오르는 곳은 하나 뿐”...한국 해외주식 투자자 3분의 2가 미국",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxeXhzdUxDU0k0OTVFRTdWSHRlMEZhdURyeFFMeVA2cHMwUTVNSVBwWDBGT0pxYlhWd0FhZmd1ZjdoTTh0ZFZGVFBGeUtvZ2VBMEE?oc=5",
+   "title": "“코스피에 정말 질렸다”…실망한 개미들 일주일 새 2조 5000억 쓸어담은 ‘이것’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJYWpFTXY5VnhuZ0xBbmhCVWE0cXVDY0lGZjd3Rk9EYlc4NkJFdVQ5bWNjSUFxSER4cmxNdVNHNW5GWGpPNlQyVTUwcGpMaEJWTUE?oc=5",
    "source": "매일경제 마켓",
-   "published": "2026-06-25T07:00:00+00:00"
+   "published": "2026-11-07T08:00:00+00:00"
+  },
+  {
+   "title": "서학개미, 국장 나락가자 미국 주식 5일만에 3조 샀다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uaGMtSnpwWlVqcWFvamNxQllYNGdrcjJPNURoUHJXc1oxR2psRGtoX2tQYWd5bTFkdVNJRFdvd0lJRnZkQlhSaWs5ZGl4UE95YlE?oc=5",
+   "source": "매일경제",
+   "published": "2026-11-07T08:00:00+00:00"
+  },
+  {
+   "title": "코스피, 미국 증시 강세 마감에도 3%대 하락...매도 사이드카 발동",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQy1ZYlUzV3ViVXppNzRGR09VZXQzQ0RsVkhMdjR1S2gtcktVSGNMUDBuaTVwTXUtT0UwWDRBek5xOWx6eFdGZVZxRWtvUUtHeHNTRHdMVFZha2JaVmc?oc=5",
+   "source": "YTN",
+   "published": "2026-11-05T08:00:00+00:00"
+  },
+  {
+   "title": "미국 주식 쓸어 담았는데 또 이 업종을…서학개미 잔고 16조 증발",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZGdxcnh1UXJBVVVmeXp1ZEx5WjRfb3p6UHMwalhWcUpXczhPQUtZWnJoMTJxaG5HUGNMbjNRLThzSEdicXRjaGRnbHJWWjNlNVNOdmJRd0VWblludzJMWTZJQklVUXZB0gFuQVVfeXFMUHAxSTYycHB2d0s1MVMwbEp1UEg5dlJBNUdROGZ2Sng4anRtejNrNUliVmcyemlBNjIyQlk4aVFJV1pDUW45MlZCN1Y1bEVzU2J5TWRHNmtRTG5kNGxjQzVtWTNlTEM1U1hvb29iQmc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-10-19T07:00:00+00:00"
   },
   {
    "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
