@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T03:32:11+00:00",
- "generatedAtKst": "2026-12-03T12:32:11+09:00",
+ "generatedAt": "2026-12-03T06:14:18+00:00",
+ "generatedAtKst": "2026-12-03T15:14:18+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,12 +11,12 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5490.92,
+   "price": 5503.14,
    "prevClose": 5348.8599,
-   "change": 142.0601,
-   "changePercent": 2.656,
-   "marketTime": 1796267530,
-   "dayHigh": 5497.88,
+   "change": 154.2801,
+   "changePercent": 2.884,
+   "marketTime": 1796277250,
+   "dayHigh": 5548.02,
    "dayLow": 5351.82,
    "spark": [
     5648.79,
@@ -41,7 +41,7 @@
     5221.1699,
     5284.5801,
     5348.8599,
-    5490.9199
+    5503.1401
    ],
    "provider": "yahoo"
   },
@@ -49,12 +49,12 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 750.08,
+   "price": 754.64,
    "prevClose": 732.2,
-   "change": 17.88,
-   "changePercent": 2.442,
-   "marketTime": 1796267530,
-   "dayHigh": 750.82,
+   "change": 22.44,
+   "changePercent": 3.065,
+   "marketTime": 1796277250,
+   "dayHigh": 756.19,
    "dayLow": 734.28,
    "spark": [
     704.39,
@@ -79,7 +79,7 @@
     736.55,
     731.72,
     732.2,
-    750.08
+    754.64
    ],
    "provider": "yahoo"
   },
@@ -151,7 +151,7 @@
     24129.5,
     24479.2109,
     24800.0508,
-    24689.0117
+    24689.0098
    ],
    "provider": "yahoo"
   },
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1319.0,
+   "price": 1320.78,
    "prevClose": 1327.48,
-   "change": -8.48,
-   "changePercent": -0.639,
-   "marketTime": 1796267336,
+   "change": -6.7,
+   "changePercent": -0.505,
+   "marketTime": 1796278453,
    "dayHigh": 1327.4,
    "dayLow": 1317.34,
    "spark": [
@@ -225,7 +225,7 @@
     1331.47,
     1323.98,
     1327.48,
-    1319.0
+    1320.78
    ],
    "provider": "yahoo"
   },
@@ -233,12 +233,12 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 200500.0,
+   "price": 199900.0,
    "prevClose": 195500.0,
-   "change": 5000.0,
-   "changePercent": 2.558,
-   "marketTime": 1796267531,
-   "dayHigh": 201000.0,
+   "change": 4400.0,
+   "changePercent": 2.251,
+   "marketTime": 1796277258,
+   "dayHigh": 202000.0,
    "dayLow": 194500.0,
    "spark": [
     219500.0,
@@ -263,7 +263,7 @@
     191700.0,
     193200.0,
     195500.0,
-    200500.0
+    199900.0
    ],
    "provider": "yahoo"
   },
@@ -271,12 +271,12 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1326000.0,
+   "price": 1333000.0,
    "prevClose": 1291000.0,
-   "change": 35000.0,
-   "changePercent": 2.711,
-   "marketTime": 1796267531,
-   "dayHigh": 1333000.0,
+   "change": 42000.0,
+   "changePercent": 3.253,
+   "marketTime": 1796277258,
+   "dayHigh": 1364000.0,
    "dayLow": 1279000.0,
    "spark": [
     1398000.0,
@@ -301,7 +301,7 @@
     1237000.0,
     1260000.0,
     1291000.0,
-    1326000.0
+    1333000.0
    ],
    "provider": "yahoo"
   },
@@ -632,6 +632,12 @@
  },
  "news": [
   {
+   "title": "美 증시 23시간 거래 시작…'삼전이냐 엔비디아냐' 실시간 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TdnlkUkc3TG5sdUJKbkpCZDhyWkd0alROX0szTkxfRmNoU3djeGxwMm5tRDBEbTFCcERTSi1EcU1ESGpVOWRkMVRZaUxBQjV2aUZHNWtSa3NCSzlmNzAxZDRMZVJ5UUZ60gFuQVVfeXFMUGVTMjR6T2ZBWTJQbk9LdlJvT05rZHdaV0FRVHV2bHc3azN1VXdBVUw2c3l6aTNRZVdMM29TUmFCN0xla3BpbllvcmVMbUZBRmZpSHMxaFY3MmVuZHhfcUh4YTAzOFVVb1VwNjBiZGc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-03T06:00:00+00:00"
+  },
+  {
    "title": "'삼전닉스 주가 다시 달릴까'…미국서 날아든 2가지 호재",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hVVFWa0FlOG9pTGxaYjFzMnJPOHFaQWNSZWFJQm1TcFNXV3BCSk5qOEQtcWREaFNZck9KTW5IakU5TlBJVUVpeUJkem5NUGhzM0hhdlMwS1RNZw?oc=5",
    "source": "한국경제",
@@ -660,12 +666,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQy1ZYlUzV3ViVXppNzRGR09VZXQzQ0RsVkhMdjR1S2gtcktVSGNMUDBuaTVwTXUtT0UwWDRBek5xOWx6eFdGZVZxRWtvUUtHeHNTRHdMVFZha2JaVmc?oc=5",
    "source": "YTN",
    "published": "2026-11-05T08:00:00+00:00"
-  },
-  {
-   "title": "\"美증시 최악의 달\" 불안한 9월, 올해는 다르다?...변수는 '이것'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kcWFpT0R0RWdKemdjRFBQZTF1Z1h3RG1BLU1WOERPWk5ZWTlQNEZsdnNscVowQ2Z5bk92ZGlmZjU1ZmFtTER2Z3o0dGhicEhtM282V3hXeEJGbjRqaXE5Y2ZBY01NUUNq0gFuQVVfeXFMTTNBRTlxeG1ZWTlPaXZfWXlwNVVjV0djWHRUM2hRbF9GNDdqTFRQNERMdk9JSVc0UHhKRWctUGs4dkFRZXBxbzFqMnBmR2pzNURMUjhSRWJNV3RoWU9nT05CN0hLckp0eUlVN0pTMmc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-09-01T07:00:00+00:00"
   },
   {
    "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
