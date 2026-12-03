@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T11:52:58+00:00",
- "generatedAtKst": "2026-12-03T20:52:58+09:00",
+ "generatedAt": "2026-12-03T13:59:58+00:00",
+ "generatedAtKst": "2026-12-03T22:59:58+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1321.8,
+   "price": 1321.9,
    "prevClose": 1327.48,
-   "change": -5.68,
-   "changePercent": -0.428,
-   "marketTime": 1796298776,
+   "change": -5.58,
+   "changePercent": -0.42,
+   "marketTime": 1796306392,
    "dayHigh": 1327.4,
    "dayLow": 1317.34,
    "spark": [
@@ -225,7 +225,7 @@
     1331.47,
     1323.98,
     1327.48,
-    1321.8
+    1321.9
    ],
    "provider": "yahoo"
   },
@@ -314,7 +314,7 @@
    "change": 0.13,
    "changePercent": 0.031,
    "marketTime": 1796245200,
-   "dayHigh": 427.86,
+   "dayHigh": 427.855,
    "dayLow": 415.48,
    "spark": [
     398.5,
@@ -644,40 +644,40 @@
    "published": "2026-12-02T22:28:21+00:00"
   },
   {
-   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeNIBYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeA?oc=5",
+   "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-02T06:26:48+00:00"
+   "published": "2026-12-01T23:39:12+00:00"
   },
   {
-   "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JcnNISUdHOTJZRHNtbGtuZzBDcWVyYzZoRks0aGwxVHRwVUNFTkx4Ynp1d3dmS21DNjVHN0o0dWd2TV9NWWlHTm1LcXQzV25xMU51OGpwWWUxOE55bndaMXBzS1owZWxjZUE?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-02T05:54:34+00:00"
-  },
-  {
-   "title": "“코스피에 정말 질렸다”…실망한 개미들 일주일 새 2조 5000억 쓸어담은 ‘이것’",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJYWpFTXY5VnhuZ0xBbmhCVWE0cXVDY0lGZjd3Rk9EYlc4NkJFdVQ5bWNjSUFxSER4cmxNdVNHNW5GWGpPNlQyVTUwcGpMaEJWTUE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-11-07T08:00:00+00:00"
-  },
-  {
-   "title": "서학개미, 국장 나락가자 미국 주식 5일만에 3조 샀다",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uaGMtSnpwWlVqcWFvamNxQllYNGdrcjJPNURoUHJXc1oxR2psRGtoX2tQYWd5bTFkdVNJRFdvd0lJRnZkQlhSaWs5ZGl4UE95YlE?oc=5",
+   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
    "source": "매일경제",
-   "published": "2026-11-07T08:00:00+00:00"
-  },
-  {
-   "title": "코스피, 미국 증시 강세 마감에도 3%대 하락...매도 사이드카 발동",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQy1ZYlUzV3ViVXppNzRGR09VZXQzQ0RsVkhMdjR1S2gtcktVSGNMUDBuaTVwTXUtT0UwWDRBek5xOWx6eFdGZVZxRWtvUUtHeHNTRHdMVFZha2JaVmc?oc=5",
-   "source": "YTN",
-   "published": "2026-11-05T08:00:00+00:00"
+   "published": "2026-08-02T07:00:00+00:00"
   },
   {
    "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
    "source": "MTN 머니투데이방송",
    "published": "2026-07-23T07:00:00+00:00"
+  },
+  {
+   "title": "“놔두면 오르는 곳은 하나 뿐”...한국 해외주식 투자자 3분의 2가 미국",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxeXhzdUxDU0k0OTVFRTdWSHRlMEZhdURyeFFMeVA2cHMwUTVNSVBwWDBGT0pxYlhWd0FhZmd1ZjdoTTh0ZFZGVFBGeUtvZ2VBMEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-06-25T07:00:00+00:00"
+  },
+  {
+   "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43YzE5QmNrQkdsY25LN1kyazZweUFscVgyenRrRUFyNUlVTnQxTFJXQnR1Q3UzSVBaS2FzNE5UTmhnVVNSdElub2tMdlBpQWZfa2hUTWVSakJmWGF0QVVmc09CcWpwa1k?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-06-14T07:00:00+00:00"
+  },
+  {
+   "title": "아침마다 미국증시 보는 당신, 틀리지 않았다",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xX3p0emcwUkFNcEdFajFjdzVhaEZQTEJvVmtVYkxSRXZNRVlHOEVqVC03NVd5XzF1bTRhRk4waFlqcXZXQUVDV3JSa1k2dlRsOC1aa01ZWGsxZDA?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-05-17T07:00:00+00:00"
   }
  ]
 }
