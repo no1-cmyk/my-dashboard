@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T10:04:18+00:00",
- "generatedAtKst": "2026-12-04T19:04:18+09:00",
+ "generatedAt": "2026-12-04T11:28:24+00:00",
+ "generatedAtKst": "2026-12-04T20:28:24+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -15,7 +15,7 @@
    "prevClose": 5518.27,
    "change": -276.72,
    "changePercent": -5.015,
-   "marketTime": 1796365970,
+   "marketTime": 1796382340,
    "dayHigh": 5682.55,
    "dayLow": 5226.87,
    "spark": [
@@ -53,7 +53,7 @@
    "prevClose": 756.13,
    "change": -44.74,
    "changePercent": -5.917,
-   "marketTime": 1796365980,
+   "marketTime": 1796382340,
    "dayHigh": 759.68,
    "dayLow": 708.47,
    "spark": [
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1322.47,
+   "price": 1321.28,
    "prevClose": 1325.58,
-   "change": -3.11,
-   "changePercent": -0.235,
-   "marketTime": 1796378655,
+   "change": -4.3,
+   "changePercent": -0.324,
+   "marketTime": 1796383696,
    "dayHigh": 1325.81,
    "dayLow": 1313.68,
    "spark": [
@@ -225,7 +225,7 @@
     1323.98,
     1327.48,
     1325.58,
-    1322.47
+    1321.28
    ],
    "provider": "yahoo"
   },
@@ -650,34 +650,34 @@
    "published": "2026-12-04T00:08:30+00:00"
   },
   {
+   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeNIBYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-02T06:26:48+00:00"
+  },
+  {
+   "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JcnNISUdHOTJZRHNtbGtuZzBDcWVyYzZoRks0aGwxVHRwVUNFTkx4Ynp1d3dmS21DNjVHN0o0dWd2TV9NWWlHTm1LcXQzV25xMU51OGpwWWUxOE55bndaMXBzS1owZWxjZUE?oc=5",
+   "source": "SBS 뉴스",
+   "published": "2026-12-02T05:54:34+00:00"
+  },
+  {
    "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
    "source": "한국경제",
    "published": "2026-12-02T00:04:34+00:00"
   },
   {
-   "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-01T23:39:12+00:00"
-  },
-  {
-   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
+   "title": "“미국 주식 폭락, 매력적인 매수기회 생겼다”…골드만삭스의 분석",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxOVRfdE9abVJuRnJLNWdDQnJKT2xsaC03c2gxYWtvSkxiakJtTHo2TlMzaXBva0JRUGxQYTFfMWVuczFYOTI1M2dKZUE5bWc5bVE?oc=5",
    "source": "매일경제",
-   "published": "2026-08-02T07:00:00+00:00"
+   "published": "2026-11-23T08:00:00+00:00"
   },
   {
-   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-07-23T07:00:00+00:00"
-  },
-  {
-   "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43YzE5QmNrQkdsY25LN1kyazZweUFscVgyenRrRUFyNUlVTnQxTFJXQnR1Q3UzSVBaS2FzNE5UTmhnVVNSdElub2tMdlBpQWZfa2hUTWVSakJmWGF0QVVmc09CcWpwa1k?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-06-14T07:00:00+00:00"
+   "title": "미국 주식, 지금 다 던져라? 위험 신호 감지한 전문가들의 경고 [지금이뉴스]",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GejY3N2JjTXU2TG5XdkNuQ2lPNFVNenVhYzdfdUYxcWlKRzRhM2dZNXVabjQ5cmR6U1h6QkFLV3NDenBZTUpmTEstVER4WDQtTHNGYklfRGVuaEIxRlE?oc=5",
+   "source": "YTN",
+   "published": "2026-07-15T07:00:00+00:00"
   }
  ]
 }
