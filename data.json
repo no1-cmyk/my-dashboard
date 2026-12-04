@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T11:28:24+00:00",
- "generatedAtKst": "2026-12-04T20:28:24+09:00",
+ "generatedAt": "2026-12-04T12:38:48+00:00",
+ "generatedAtKst": "2026-12-04T21:38:48+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1321.28,
+   "price": 1319.91,
    "prevClose": 1325.58,
-   "change": -4.3,
-   "changePercent": -0.324,
-   "marketTime": 1796383696,
+   "change": -5.67,
+   "changePercent": -0.428,
+   "marketTime": 1796387925,
    "dayHigh": 1325.81,
    "dayLow": 1313.68,
    "spark": [
@@ -225,7 +225,7 @@
     1323.98,
     1327.48,
     1325.58,
-    1321.28
+    1319.91
    ],
    "provider": "yahoo"
   },
@@ -632,7 +632,7 @@
  },
  "news": [
   {
-   "title": "잠들지 않는 美증시 온다…월가 트레이더 75% 반대 이유는",
+   "title": "잠들지 않는 美증시 온다…월가 트레이더 75% 반대, 왜?",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmJrYXVqMVdmQ3RFWTJjOV9pVkpSdlAwY1MtcG04RW5YcVVhQm4zZHdaNzJGVVdiQ0tRa3hXa2pFLWdqU1hqRENzUTZia3B3S0xENmNUbGE2WXpQaGFNNXpnZkdhdGFVcHdhOVg2Ykl5TE5CT2dqcExGek96R204cQ?oc=5",
    "source": "이데일리",
    "published": "2026-12-04T02:54:48+00:00"
@@ -644,10 +644,10 @@
    "published": "2026-12-04T00:27:37+00:00"
   },
   {
-   "title": "美 증시 23시간 거래 시작…'삼전이냐 엔비디아냐' 실시간 경쟁",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TdnlkUkc3TG5sdUJKbkpCZDhyWkd0alROX0szTkxfRmNoU3djeGxwMm5tRDBEbTFCcERTSi1EcU1ESGpVOWRkMVRZaUxBQjV2aUZHNWtSa3NCSzlmNzAxZDRMZVJ5UUZ60gFuQVVfeXFMUGVTMjR6T2ZBWTJQbk9LdlJvT05rZHdaV0FRVHV2bHc3azN1VXdBVUw2c3l6aTNRZVdMM29TUmFCN0xla3BpbllvcmVMbUZBRmZpSHMxaFY3MmVuZHhfcUh4YTAzOFVVb1VwNjBiZGc?oc=5",
+   "title": "23시간 불 켜는 월가, 개미잡기 불 켠 여의도",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIb2tYdndPVFlFdHh1SVV0UW9qMVk3UUVhZHhvblNINVQ0bVhHXzVId29kTlV0QzZFSTYwOWozLXNFSENGV1hPRVlPeFpvUE10Z0xlaThYS0pPakRmc3VwdWVobk5MUVpV0gFuQVVfeXFMTlBUQ1QtR1laSzhZZDZXV3VvLUYtaVhoOEs5MS1PMGZxS3M4TjEyY3gzYUE3QXB6VU1RVlhUbmJKQ1FWWWgxWXRxNnNVQnpYc2RwUmNyWEJtZmN6NGFJbXVNYUhTeGw3SS1rZFRzQUE?oc=5",
    "source": "머니투데이",
-   "published": "2026-12-04T00:08:30+00:00"
+   "published": "2026-12-03T19:05:00+00:00"
   },
   {
    "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만(종합)",
@@ -674,10 +674,10 @@
    "published": "2026-11-23T08:00:00+00:00"
   },
   {
-   "title": "미국 주식, 지금 다 던져라? 위험 신호 감지한 전문가들의 경고 [지금이뉴스]",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GejY3N2JjTXU2TG5XdkNuQ2lPNFVNenVhYzdfdUYxcWlKRzRhM2dZNXVabjQ5cmR6U1h6QkFLV3NDenBZTUpmTEstVER4WDQtTHNGYklfRGVuaEIxRlE?oc=5",
-   "source": "YTN",
-   "published": "2026-07-15T07:00:00+00:00"
+   "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43YzE5QmNrQkdsY25LN1kyazZweUFscVgyenRrRUFyNUlVTnQxTFJXQnR1Q3UzSVBaS2FzNE5UTmhnVVNSdElub2tMdlBpQWZfa2hUTWVSakJmWGF0QVVmc09CcWpwa1k?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-06-14T07:00:00+00:00"
   }
  ]
 }
