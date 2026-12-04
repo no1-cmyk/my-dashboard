@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T07:17:37+00:00",
- "generatedAtKst": "2026-12-04T16:17:37+09:00",
+ "generatedAt": "2026-12-04T08:48:07+00:00",
+ "generatedAtKst": "2026-12-04T17:48:07+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -91,7 +91,7 @@
    "prevClose": 7401.2598,
    "change": 4.7202,
    "changePercent": 0.064,
-   "marketTime": 1796333961,
+   "marketTime": 1796331600,
    "dayHigh": 7421.78,
    "dayLow": 7345.47,
    "spark": [
@@ -195,12 +195,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1324.68,
+   "price": 1322.68,
    "prevClose": 1325.58,
-   "change": -0.9,
-   "changePercent": -0.068,
-   "marketTime": 1796368656,
-   "dayHigh": 1325.68,
+   "change": -2.9,
+   "changePercent": -0.219,
+   "marketTime": 1796374083,
+   "dayHigh": 1325.81,
    "dayLow": 1313.68,
    "spark": [
     1342.9,
@@ -225,7 +225,7 @@
     1323.98,
     1327.48,
     1325.58,
-    1324.6801
+    1322.6801
    ],
    "provider": "yahoo"
   },
@@ -650,22 +650,16 @@
    "published": "2026-12-04T00:08:30+00:00"
   },
   {
-   "title": "블랙록, 美주식 '비중확대'로 상향…'중립'으로 낮춘지 7주만(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeNIBYEFVX3lxTFBRMFF1REwtV3Z1LXcwakZDZzdiTXNyMkJCakdsYnZVMHhoLTJvN0VnOUZhNGRqOWRoSGRvWTJZSWM5ZVZuOUE3NFZhWlBBVFRVOTBwM1FGZlpYMlQ3U1JPeA?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-02T06:26:48+00:00"
-  },
-  {
-   "title": "블랙록, 미국 주식 투자의견 '비중확대'로 상향…\"AI 기업에 주목\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JcnNISUdHOTJZRHNtbGtuZzBDcWVyYzZoRks0aGwxVHRwVUNFTkx4Ynp1d3dmS21DNjVHN0o0dWd2TV9NWWlHTm1LcXQzV25xMU51OGpwWWUxOE55bndaMXBzS1owZWxjZUE?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-02T05:54:34+00:00"
-  },
-  {
    "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRXhzc2Zqb0NxbXNUcUh5dmpBbFcyT2RXZE1Ob2dEVGtzRFV2TjlRMXZUUmpBWVdiZzVaaS1ndV9PWXhyUG9hNlBXY0VRZldQUzRPRi00TERpZw?oc=5",
    "source": "한국경제",
    "published": "2026-12-02T00:04:34+00:00"
+  },
+  {
+   "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-01T23:39:12+00:00"
   },
   {
    "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
@@ -674,10 +668,16 @@
    "published": "2026-08-02T07:00:00+00:00"
   },
   {
-   "title": "미국 주식, 지금 다 던져라? 위험 신호 감지한 전문가들의 경고 [지금이뉴스]",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GejY3N2JjTXU2TG5XdkNuQ2lPNFVNenVhYzdfdUYxcWlKRzRhM2dZNXVabjQ5cmR6U1h6QkFLV3NDenBZTUpmTEstVER4WDQtTHNGYklfRGVuaEIxRlE?oc=5",
-   "source": "YTN",
-   "published": "2026-07-15T07:00:00+00:00"
+   "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43YzE5QmNrQkdsY25LN1kyazZweUFscVgyenRrRUFyNUlVTnQxTFJXQnR1Q3UzSVBaS2FzNE5UTmhnVVNSdElub2tMdlBpQWZfa2hUTWVSakJmWGF0QVVmc09CcWpwa1k?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-06-14T07:00:00+00:00"
+  },
+  {
+   "title": "아침마다 미국증시 보는 당신, 틀리지 않았다",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xX3p0emcwUkFNcEdFajFjdzVhaEZQTEJvVmtVYkxSRXZNRVlHOEVqVC03NVd5XzF1bTRhRk4waFlqcXZXQUVDV3JSa1k2dlRsOC1aa01ZWGsxZDA?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-05-17T07:00:00+00:00"
   }
  ]
 }
