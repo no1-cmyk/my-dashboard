@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T08:48:07+00:00",
- "generatedAtKst": "2026-12-04T17:48:07+09:00",
+ "generatedAt": "2026-12-04T10:04:18+00:00",
+ "generatedAtKst": "2026-12-04T19:04:18+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -91,7 +91,7 @@
    "prevClose": 7401.2598,
    "change": 4.7202,
    "changePercent": 0.064,
-   "marketTime": 1796331600,
+   "marketTime": 1796333961,
    "dayHigh": 7421.78,
    "dayLow": 7345.47,
    "spark": [
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1322.68,
+   "price": 1322.47,
    "prevClose": 1325.58,
-   "change": -2.9,
-   "changePercent": -0.219,
-   "marketTime": 1796374083,
+   "change": -3.11,
+   "changePercent": -0.235,
+   "marketTime": 1796378655,
    "dayHigh": 1325.81,
    "dayLow": 1313.68,
    "spark": [
@@ -225,7 +225,7 @@
     1323.98,
     1327.48,
     1325.58,
-    1322.6801
+    1322.47
    ],
    "provider": "yahoo"
   },
@@ -632,7 +632,7 @@
  },
  "news": [
   {
-   "title": "잠들지 않는 美증시 온다…월가 트레이더 75% 반대, 왜?",
+   "title": "잠들지 않는 美증시 온다…월가 트레이더 75% 반대 이유는",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmJrYXVqMVdmQ3RFWTJjOV9pVkpSdlAwY1MtcG04RW5YcVVhQm4zZHdaNzJGVVdiQ0tRa3hXa2pFLWdqU1hqRENzUTZia3B3S0xENmNUbGE2WXpQaGFNNXpnZkdhdGFVcHdhOVg2Ykl5TE5CT2dqcExGek96R204cQ?oc=5",
    "source": "이데일리",
    "published": "2026-12-04T02:54:48+00:00"
@@ -668,16 +668,16 @@
    "published": "2026-08-02T07:00:00+00:00"
   },
   {
+   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-07-23T07:00:00+00:00"
+  },
+  {
    "title": "서학개미, 다시 미국 주식 시장으로…’속슬’ 폭풍 매수",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43YzE5QmNrQkdsY25LN1kyazZweUFscVgyenRrRUFyNUlVTnQxTFJXQnR1Q3UzSVBaS2FzNE5UTmhnVVNSdElub2tMdlBpQWZfa2hUTWVSakJmWGF0QVVmc09CcWpwa1k?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-06-14T07:00:00+00:00"
-  },
-  {
-   "title": "아침마다 미국증시 보는 당신, 틀리지 않았다",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xX3p0emcwUkFNcEdFajFjdzVhaEZQTEJvVmtVYkxSRXZNRVlHOEVqVC03NVd5XzF1bTRhRk4waFlqcXZXQUVDV3JSa1k2dlRsOC1aa01ZWGsxZDA?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-05-17T07:00:00+00:00"
   }
  ]
 }
