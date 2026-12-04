@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T21:22:16+00:00",
- "generatedAtKst": "2026-12-05T06:22:16+09:00",
+ "generatedAt": "2026-12-04T22:24:29+00:00",
+ "generatedAtKst": "2026-12-05T07:24:29+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -89,7 +89,7 @@
    "prevClose": 7405.98,
    "change": -108.91,
    "changePercent": -1.471,
-   "marketTime": 1796419201,
+   "marketTime": 1796420725,
    "dayHigh": 7372.14,
    "dayLow": 7269.2,
    "spark": [
@@ -125,7 +125,7 @@
    "prevClose": 24773.0195,
    "change": -586.2395,
    "changePercent": -2.366,
-   "marketTime": 1796419332,
+   "marketTime": 1796422559,
    "dayHigh": 24531.217,
    "dayLow": 24063.133,
    "spark": [
@@ -161,7 +161,7 @@
    "prevClose": 51156.8711,
    "change": -396.0811,
    "changePercent": -0.774,
-   "marketTime": 1796419201,
+   "marketTime": 1796420914,
    "dayHigh": 51372.54,
    "dayLow": 50641.45,
    "spark": [
@@ -193,11 +193,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1317.43,
+   "price": 1318.08,
    "prevClose": 1325.58,
-   "change": -8.15,
-   "changePercent": -0.615,
-   "marketTime": 1796419334,
+   "change": -7.5,
+   "changePercent": -0.566,
+   "marketTime": 1796421600,
    "dayHigh": 1325.81,
    "dayLow": 1313.58,
    "spark": [
@@ -223,7 +223,7 @@
     1323.98,
     1327.48,
     1325.58,
-    1317.4301
+    1318.08
    ],
    "provider": "yahoo"
   },
@@ -232,9 +232,9 @@
    "name": "삼성전자",
    "currency": "KRW",
    "price": 188800.0,
-   "prevClose": 195500.0,
-   "change": -6700.0,
-   "changePercent": -3.427,
+   "prevClose": 201000.0,
+   "change": -12200.0,
+   "changePercent": -6.07,
    "marketTime": 1796365803,
    "dayHigh": 210500.0,
    "dayLow": 188400.0,
@@ -260,7 +260,8 @@
     191700.0,
     193200.0,
     195500.0,
-    201000.0
+    201000.0,
+    188800.0
    ],
    "provider": "yahoo"
   },
@@ -269,9 +270,9 @@
    "name": "SK하이닉스",
    "currency": "KRW",
    "price": 1253000.0,
-   "prevClose": 1291000.0,
-   "change": -38000.0,
-   "changePercent": -2.943,
+   "prevClose": 1337000.0,
+   "change": -84000.0,
+   "changePercent": -6.283,
    "marketTime": 1796365810,
    "dayHigh": 1431000.0,
    "dayLow": 1245000.0,
@@ -297,7 +298,8 @@
     1237000.0,
     1260000.0,
     1291000.0,
-    1337000.0
+    1337000.0,
+    1253000.0
    ],
    "provider": "yahoo"
   },
@@ -664,15 +666,15 @@
    "published": "2026-12-02T00:04:34+00:00"
   },
   {
+   "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzelA3cTRDdkdGVFFQM1p6Q2cwa2VrMTBoYUlJdnJWNlh6YjdPR2tkZm5rOUl5aENVOHk4b29wWDNoVmtBems3TG0zT1ZlVHE5THJLaVc3OHVBUFp4bUxXQ2duQVJOOGc5dUJ3d2ZhUGZTYjJZ?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-01T23:39:12+00:00"
+  },
+  {
    "title": "코스피, 장중 4,600대로 후퇴...미국 증시 급락 여파",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SVY1X3pZS29ES1BGeGNJMWZXRHlxcjJOYnBwcWg3ZTFXRkpjSFRmUzVtTGpCTXFiQnZzWVNScWJKbHZTS1NYZklqVGRYUzhRYTNjUUZaSklDLW53WEE?oc=5",
    "source": "YTN",
-   "published": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "title": "“미국 주식 폭락, 매력적인 매수기회 생겼다”…골드만삭스의 분석",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxOVRfdE9abVJuRnJLNWdDQnJKT2xsaC03c2gxYWtvSkxiakJtTHo2TlMzaXBva0JRUGxQYTFfMWVuczFYOTI1M2dKZUE5bWc5bVE?oc=5",
-   "source": "매일경제",
    "published": "2026-11-23T08:00:00+00:00"
   }
  ]
