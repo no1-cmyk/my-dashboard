@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T12:54:29+00:00",
- "generatedAtKst": "2026-12-05T21:54:29+09:00",
+ "generatedAt": "2026-12-05T14:02:53+00:00",
+ "generatedAtKst": "2026-12-05T23:02:53+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,6 +633,18 @@
  },
  "news": [
   {
+   "title": "서학개미 밤잠 자겠네…美증시 하루 23시간 열린다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWkhlaG40ZnlOaEFQV0xpajBjLThBamN1NW5TYlk4VTA2V2tIc2NVRnp0VjJWRGt2STJESE5xOWphb19wSUFYd3BVYjJBb3Z6SFJqMWNYMkJMZjN3YVBNWQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-05T07:49:50+00:00"
+  },
+  {
+   "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBic2hiRmNldUttenc5b3NPdS1IdzNldlVUOEE5NmRzVnAxcjF0UncwZ2cyLWFxVGlVbjBaQThmUTZMUnBEQjNBRFBPY25aX2kzWTRFM0JRMU5qZG9xY0M0QmRFLUdjQkcwU1JZ?oc=5",
+   "source": "매일경제TV",
+   "published": "2026-12-05T07:19:00+00:00"
+  },
+  {
    "title": "美 증시 야간거래 도입…하루 23시간 거래",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlpNZmZhVWRGTWdvUWtHV0lzWGxfVHFLc3RuWmdhWWJodFdWcDllM1R6ckZySzBtSXRNcDBaSzNrYTFhZGZ0TEtic2l1MkZLZWNaNHhtNThpMmhmZk1EMVFJSXJVVWFDNDQxX1RUbFB0cW0xZ0NhZFhOcTRoY2VyeQ?oc=5",
    "source": "이데일리",
@@ -667,18 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-05T01:50:00+00:00"
-  },
-  {
-   "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-05T01:43:43+00:00"
-  },
-  {
-   "title": "23시간 불 켜는 월가, 개미잡기 불 켠 여의도",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIb2tYdndPVFlFdHh1SVV0UW9qMVk3UUVhZHhvblNINVQ0bVhHXzVId29kTlV0QzZFSTYwOWozLXNFSENGV1hPRVlPeFpvUE10Z0xlaThYS0pPakRmc3VwdWVobk5MUVpV0gFuQVVfeXFMTlBUQ1QtR1laSzhZZDZXV3VvLUYtaVhoOEs5MS1PMGZxS3M4TjEyY3gzYUE3QXB6VU1RVlhUbmJKQ1FWWWgxWXRxNnNVQnpYc2RwUmNyWEJtZmN6NGFJbXVNYUhTeGw3SS1rZFRzQUE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-03T19:05:00+00:00"
   }
  ]
 }
