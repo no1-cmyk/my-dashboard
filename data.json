@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T22:16:34+00:00",
- "generatedAtKst": "2026-12-06T07:16:34+09:00",
+ "generatedAt": "2026-12-05T23:13:17+00:00",
+ "generatedAtKst": "2026-12-06T08:13:17+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,10 +633,22 @@
  },
  "news": [
   {
+   "title": "코스피 ＇9000→5000＇ 추락하는 동안…개미들 돈 몰린 곳 봤더니",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wUGtVYjNpMWJmRzh2UDk4YXpIMGk0a3FJalBBNml4bEFEWVpNYXJWSTNjTkphdFQ0MllOV0VWYkxlbEtFT2FfQmFibzNQeW1vaDVnNDF1NHNTOXprUWNQVnBKYTlRR1MzRkh0azlXUjhGVGo4aDZv?oc=5",
+   "source": "한국경제TV",
+   "published": "2026-12-05T22:34:00+00:00"
+  },
+  {
    "title": "개인투자자, 하반기 美 '주식+채권' 역대 최대 33조원 매수",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2WEZsZ004dGtzc0tHeFI1M3VWZVRlVXc5LU5lWUJmdHVFU1ZWdi12R0dTdi1fdm5rVkN5V2NNWXRLLXNHckpIVm4zMUFLWUsyV2c?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-05T21:05:00+00:00"
+  },
+  {
+   "title": "서학개미 밤잠 자겠네…美증시 하루 23시간 열린다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWkhlaG40ZnlOaEFQV0xpajBjLThBamN1NW5TYlk4VTA2V2tIc2NVRnp0VjJWRGt2STJESE5xOWphb19wSUFYd3BVYjJBb3Z6SFJqMWNYMkJMZjN3YVBNWQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-05T07:49:50+00:00"
   },
   {
    "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
@@ -667,18 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
    "source": "서울경제TV",
    "published": "2026-12-05T02:22:58+00:00"
-  },
-  {
-   "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-05T01:50:00+00:00"
-  },
-  {
-   "title": "23시간 불 켜는 월가, 개미잡기 불 켠 여의도",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIb2tYdndPVFlFdHh1SVV0UW9qMVk3UUVhZHhvblNINVQ0bVhHXzVId29kTlV0QzZFSTYwOWozLXNFSENGV1hPRVlPeFpvUE10Z0xlaThYS0pPakRmc3VwdWVobk5MUVpV0gFuQVVfeXFMTlBUQ1QtR1laSzhZZDZXV3VvLUYtaVhoOEs5MS1PMGZxS3M4TjEyY3gzYUE3QXB6VU1RVlhUbmJKQ1FWWWgxWXRxNnNVQnpYc2RwUmNyWEJtZmN6NGFJbXVNYUhTeGw3SS1rZFRzQUE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-03T19:05:00+00:00"
   }
  ]
 }
