@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T21:17:49+00:00",
- "generatedAtKst": "2026-12-06T06:17:49+09:00",
+ "generatedAt": "2026-12-05T22:16:34+00:00",
+ "generatedAtKst": "2026-12-06T07:16:34+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,10 +633,10 @@
  },
  "news": [
   {
-   "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIS2tTeFFkaGJKeWVYbkk5cldFdG1sLWVwdzVSeFQ1enZSRGhJXzZhazJ4MEs1T2J4ZURPVWpScnFwN2x1d0RPNlBuLUF3c1hXREE?oc=5",
+   "title": "개인투자자, 하반기 美 '주식+채권' 역대 최대 33조원 매수",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2WEZsZ004dGtzc0tHeFI1M3VWZVRlVXc5LU5lWUJmdHVFU1ZWdi12R0dTdi1fdm5rVkN5V2NNWXRLLXNHckpIVm4zMUFLWUsyV2c?oc=5",
    "source": "매일경제 마켓",
-   "published": "2026-12-05T21:00:01+00:00"
+   "published": "2026-12-05T21:05:00+00:00"
   },
   {
    "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
