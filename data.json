@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T07:10:18+00:00",
- "generatedAtKst": "2026-12-05T16:10:18+09:00",
+ "generatedAt": "2026-12-05T08:30:40+00:00",
+ "generatedAtKst": "2026-12-05T17:30:40+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -159,11 +159,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 50760.79,
+   "price": 50760.8,
    "prevClose": 51156.8711,
-   "change": -396.0811,
+   "change": -396.0711,
    "changePercent": -0.774,
-   "marketTime": 1796420914,
+   "marketTime": 1796418000,
    "dayHigh": 51372.54,
    "dayLow": 50641.45,
    "spark": [
@@ -633,6 +633,12 @@
  },
  "news": [
   {
+   "title": "서학개미 밤잠 자겠네…美증시 하루 23시간 열린다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWkhlaG40ZnlOaEFQV0xpajBjLThBamN1NW5TYlk4VTA2V2tIc2NVRnp0VjJWRGt2STJESE5xOWphb19wSUFYd3BVYjJBb3Z6SFJqMWNYMkJMZjN3YVBNWQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-05T07:49:50+00:00"
+  },
+  {
    "title": "美 증시 야간거래 도입…하루 23시간 거래",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlpNZmZhVWRGTWdvUWtHV0lzWGxfVHFLc3RuWmdhWWJodFdWcDllM1R6ckZySzBtSXRNcDBaSzNrYTFhZGZ0TEtic2l1MkZLZWNaNHhtNThpMmhmZk1EMVFJSXJVVWFDNDQxX1RUbFB0cW0xZ0NhZFhOcTRoY2VyeQ?oc=5",
    "source": "이데일리",
@@ -673,12 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5",
    "source": "연합뉴스",
    "published": "2026-12-05T01:43:43+00:00"
-  },
-  {
-   "title": "[특징주] 삼전·닉스 장초반 2∼4%대 상승…7거래일 연속 강세",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBY19kano4eDRQcWlrZmdRWk1VRnpuMXNCZUtoS0NmT2EtdlRlTUZPYmxFWDl6R0R6c1Y1cUtrZVdDTV8yREFkQWJ5b3pUQXNJZlE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-04T00:27:37+00:00"
   }
  ]
 }
