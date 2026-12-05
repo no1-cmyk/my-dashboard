@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T04:56:51+00:00",
- "generatedAtKst": "2026-12-05T13:56:51+09:00",
+ "generatedAt": "2026-12-05T05:58:42+00:00",
+ "generatedAtKst": "2026-12-05T14:58:42+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -651,16 +651,16 @@
    "published": "2026-12-05T02:22:58+00:00"
   },
   {
-   "title": "서학개미 ‘잠못드는 밤’ 끝난다…美 증시 하루 23시간 거래 [투자360]",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlV0Nzby1va0RwYnBjZFhqZnNjbWhSdUwzcExQeTZuNzg5UzU3TVZ6b0xKWFN1QUNHa3o0SVVQM1c5OVY4R09ONmFtZFh2UDVOenZhb3NR?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-05T02:03:52+00:00"
-  },
-  {
    "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-05T01:50:00+00:00"
+  },
+  {
+   "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-05T01:43:43+00:00"
   },
   {
    "title": "잠들지 않는 美증시 온다…월가 트레이더 75% 반대 이유는",
