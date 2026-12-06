@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T18:44:31+00:00",
- "generatedAtKst": "2026-12-07T03:44:31+09:00",
+ "generatedAt": "2026-12-06T19:49:26+00:00",
+ "generatedAtKst": "2026-12-07T04:49:26+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -663,10 +663,10 @@
    "published": "2026-12-05T21:00:01+00:00"
   },
   {
-   "title": "美증시 하루 23시간 거래…6일부터 야간거래 도입",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NGktdHduSVZNYl9GLWc2T2o1Y05MNzExMXMtbmtHTV8tSnlPc0FMZVc2dGR2NzNLaGhYSlN2bFloRmdJV21rTlBKWG8xeFV2UThV?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-05T05:30:00+00:00"
+   "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BUUhIdVpRaTFDb3hhd1N6cE1YeER1QWpkT0wxZ1U3TnNUai1vYUVwRElRTy0tc1JzaXBoSDFCYmZITjkwQ2syeWNoTW5UTVVQbDJQaEk4MnBCaXlwcGdHem5JdGVfQjhJ?oc=5",
+   "source": "매일경제TV",
+   "published": "2026-12-05T07:19:00+00:00"
   },
   {
    "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
