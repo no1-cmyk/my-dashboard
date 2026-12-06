@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T07:08:04+00:00",
- "generatedAtKst": "2026-12-06T16:08:04+09:00",
+ "generatedAt": "2026-12-06T08:28:12+00:00",
+ "generatedAtKst": "2026-12-06T17:28:12+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -639,16 +639,16 @@
    "published": "2026-12-06T04:32:34+00:00"
   },
   {
-   "title": "美 증시 하루 23시간 거래 시대…한국서 오전 11시부터 거래",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMZUkyOUtEbUdFVmJBdnlhSnRVU0tzSWJFN3dxaS12QkJwckNYWktDQ05xUS1DOGttSmhDZkdQNHdzOG9iOFE4R1p4cU5zN2pIN0E?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-06T02:00:49+00:00"
-  },
-  {
    "title": "코스피 ＇9000→5000＇ 추락하는 동안…개미들 돈 몰린 곳 봤더니",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wUGtVYjNpMWJmRzh2UDk4YXpIMGk0a3FJalBBNml4bEFEWVpNYXJWSTNjTkphdFQ0MllOV0VWYkxlbEtFT2FfQmFibzNQeW1vaDVnNDF1NHNTOXprUWNQVnBKYTlRR1MzRkh0azlXUjhGVGo4aDZv?oc=5",
    "source": "한국경제TV",
    "published": "2026-12-05T22:34:00+00:00"
+  },
+  {
+   "title": "개인투자자, 하반기 美 '주식+채권' 역대 최대 33조원 매수",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2WEZsZ004dGtzc0tHeFI1M3VWZVRlVXc5LU5lWUJmdHVFU1ZWdi12R0dTdi1fdm5rVkN5V2NNWXRLLXNHckpIVm4zMUFLWUsyV2c?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-05T21:05:00+00:00"
   },
   {
    "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
