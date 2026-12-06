@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T22:42:15+00:00",
- "generatedAtKst": "2026-12-07T07:42:15+09:00",
+ "generatedAt": "2026-12-06T23:39:31+00:00",
+ "generatedAtKst": "2026-12-07T08:39:31+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,13 +195,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1316.66,
+   "price": 1318.78,
    "prevClose": 1316.39,
-   "change": 0.27,
-   "changePercent": 0.021,
-   "marketTime": 1796596447,
+   "change": 2.39,
+   "changePercent": 0.182,
+   "marketTime": 1796600360,
    "dayHigh": 1322.7,
-   "dayLow": 1316.65,
+   "dayLow": 1316.58,
    "spark": [
     1342.9,
     1340.0699,
@@ -226,7 +226,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1316.66
+    1318.78
    ],
    "provider": "yahoo"
   },
@@ -633,16 +633,28 @@
  },
  "news": [
   {
+   "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-06T23:17:54+00:00"
+  },
+  {
+   "title": "美뉴욕증시, 오늘부터 23시간 거래…오전 10~11시만 제외",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXBHVG5RckIycy1XYTR3YWhuMnVhRlMwcVVXMUZxY0lIQ21fUmFPUmtJNG5XeDRubVR4U1UzRE05NWlycVZfZFEwWThqazVncHNDN1RUV0tSSzd3TG41bW8tQTJERGw2ME5UQ1lqb0JLdmE5cHFtNXNBMDNZXzhoZg?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-06T22:40:17+00:00"
+  },
+  {
    "title": "개인, 하반기 美 주식·채권 33조 순매수…반기 역대 최대 [마켓시그널]",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tUmRhQ3RnZ0JQaTZkXzhpbmhLenVfaWpZOGlLYW1xZGJtdExxY1h3QjRJMkNtS0laa1BCRDhtdThGSUpFbG1BYVZLbkxxTlRQZkHSAVNBVV95cUxOdWZFTFBqa2RFWmxoX19RMWktMGlBOVcyV1NoWlptMHpPX0padGgwREFaWTZ2T0JlNU1VY1JzaHI5S3pvYU5MbzY0YW5aLXJvS3VRdw?oc=5",
    "source": "서울경제",
    "published": "2026-12-06T21:30:00+00:00"
   },
   {
-   "title": "美증시 하루 23시간 거래 개막…아시아 개미 수요 겨냥",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEJIaG5vNWl6b1NYZUV6cS1KZFA2cWlwQ1VoT1JObHVFMjJqdGZXZi1YT1lCenhmSDdMUWw3aVdwaEtJYl9uM2hyZ0V5TE43Y3hRSHdLeXRNUGZRMVRVMUppYXByYzhpd0pjZW9qWWxMWWNUaVpNVTVfNjZFcF9iXw?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-06T09:10:16+00:00"
+   "title": "오늘부터 밤낮 없어지는 美증시…증권가, '매매 편의성' 승부수",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01SGpoM3FfQTdLQXJHcDhXdlJCN2tCRHVSRjBoTlBfTkpJX2VJSTBoT2Z4TVhlZkxOVGRDVG4wTnYwTUx0c3hWYmlqNmdBaUc1b2FnbzdJSmJ5RC04cE85UNIBeEFVX3lxTFBnSzQ5TnMyYURPQVkyWkdwYUdqNEFwZklMYUlsXzFBaWJRY1ltS3F5c0J4cG5kMTlCLXB2NmlhbXowX3c1VDZqa0JGU2pRbE1zN1I2V2JCeWlTaHU3Rjh1alFGYzJ2X2JKN0JRT2k0WG51MzlFSmZHYQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-06T21:00:00+00:00"
   },
   {
    "title": "점심시간에 나스닥서 앤트로픽 산다...\"얇은 호가 주의\"",
@@ -663,22 +675,10 @@
    "published": "2026-12-05T21:05:00+00:00"
   },
   {
-   "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4eTZuSDdtV2wyYi04RzE4Q1VCSTBVbk5EaDc3bDVJWGZVYURnVEZ2QUFXb1ltR1NoVXEzVGdvY1ZwdzlVLUFfWTFwRms3UkRBMERZNml4TF9DREJnMWEtVtIBYEFVX3lxTFB4eTZuSDdtV2wyYi04RzE4Q1VCSTBVbk5EaDc3bDVJWGZVYURnVEZ2QUFXb1ltR1NoVXEzVGdvY1ZwdzlVLUFfWTFwRms3UkRBMERZNml4TF9DREJnMWEtVg?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-05T21:00:01+00:00"
-  },
-  {
    "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BUUhIdVpRaTFDb3hhd1N6cE1YeER1QWpkT0wxZ1U3TnNUai1vYUVwRElRTy0tc1JzaXBoSDFCYmZITjkwQ2syeWNoTW5UTVVQbDJQaEk4MnBCaXlwcGdHem5JdGVfQjhJ?oc=5",
    "source": "매일경제TV",
    "published": "2026-12-05T07:19:00+00:00"
-  },
-  {
-   "title": "미 증시, 6일부터 하루 23시간 거래…야간거래 도입",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uRnJRMW1nS2xvREs2R3lOMHN5R1ZJa1h3ZEdKaWw2ZTNSalVJTUJqTEpncHUxeDFnZEJBa3Z6NW5ubnFWQWNnZHJScWZHb1IwRVJlRGhKN3lnbzZqQjFHdkluRTE0bjNBeXc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-05T05:07:33+00:00"
   }
  ]
 }
