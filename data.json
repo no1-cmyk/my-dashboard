@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T08:28:12+00:00",
- "generatedAtKst": "2026-12-06T17:28:12+09:00",
+ "generatedAt": "2026-12-06T09:25:50+00:00",
+ "generatedAtKst": "2026-12-06T18:25:50+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,6 +633,12 @@
  },
  "news": [
   {
+   "title": "美증시 하루 23시간 거래 개막…아시아 개미 수요 겨냥",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEJIaG5vNWl6b1NYZUV6cS1KZFA2cWlwQ1VoT1JObHVFMjJqdGZXZi1YT1lCenhmSDdMUWw3aVdwaEtJYl9uM2hyZ0V5TE43Y3hRSHdLeXRNUGZRMVRVMUppYXByYzhpd0pjZW9qWWxMWWNUaVpNVTVfNjZFcF9iXw?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-06T09:10:16+00:00"
+  },
+  {
    "title": "점심시간에 나스닥서 앤트로픽 산다...\"얇은 호가 주의\"",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BOG94Q1dBSGNGd21LVDVDazZ0UURNYWh4US1fVV8yTXk5R3hNcEExOHlPTXFUMFZWY3NMdEYxZ08wUEw0eDlxOHN5emxZUDhVVlJYQnZVU1hzQQ?oc=5",
    "source": "한국경제",
@@ -661,12 +667,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BUUhIdVpRaTFDb3hhd1N6cE1YeER1QWpkT0wxZ1U3TnNUai1vYUVwRElRTy0tc1JzaXBoSDFCYmZITjkwQ2syeWNoTW5UTVVQbDJQaEk4MnBCaXlwcGdHem5JdGVfQjhJ?oc=5",
    "source": "매일경제TV",
    "published": "2026-12-05T07:19:00+00:00"
-  },
-  {
-   "title": "美 증시 야간거래 도입…하루 23시간 거래",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlpNZmZhVWRGTWdvUWtHV0lzWGxfVHFLc3RuWmdhWWJodFdWcDllM1R6ckZySzBtSXRNcDBaSzNrYTFhZGZ0TEtic2l1MkZLZWNaNHhtNThpMmhmZk1EMVFJSXJVVWFDNDQxX1RUbFB0cW0xZ0NhZFhOcTRoY2VyeQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-05T06:49:17+00:00"
   },
   {
    "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
