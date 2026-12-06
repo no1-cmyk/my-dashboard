@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T02:49:52+00:00",
- "generatedAtKst": "2026-12-06T11:49:52+09:00",
+ "generatedAt": "2026-12-06T03:53:08+00:00",
+ "generatedAtKst": "2026-12-06T12:53:08+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -199,7 +199,7 @@
    "prevClose": 1316.39,
    "change": 6.31,
    "changePercent": 0.479,
-   "marketTime": 1796441430,
+   "marketTime": 1796527838,
    "dayHigh": 1322.7,
    "dayLow": 1322.7,
    "spark": [
@@ -645,6 +645,18 @@
    "published": "2026-12-05T21:05:00+00:00"
   },
   {
+   "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4eTZuSDdtV2wyYi04RzE4Q1VCSTBVbk5EaDc3bDVJWGZVYURnVEZ2QUFXb1ltR1NoVXEzVGdvY1ZwdzlVLUFfWTFwRms3UkRBMERZNml4TF9DREJnMWEtVtIBYEFVX3lxTFB4eTZuSDdtV2wyYi04RzE4Q1VCSTBVbk5EaDc3bDVJWGZVYURnVEZ2QUFXb1ltR1NoVXEzVGdvY1ZwdzlVLUFfWTFwRms3UkRBMERZNml4TF9DREJnMWEtVg?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-05T21:00:01+00:00"
+  },
+  {
+   "title": "서학개미 밤잠 자겠네…美증시 하루 23시간 열린다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWkhlaG40ZnlOaEFQV0xpajBjLThBamN1NW5TYlk4VTA2V2tIc2NVRnp0VjJWRGt2STJESE5xOWphb19wSUFYd3BVYjJBb3Z6SFJqMWNYMkJMZjN3YVBNWQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-05T07:49:50+00:00"
+  },
+  {
    "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BUUhIdVpRaTFDb3hhd1N6cE1YeER1QWpkT0wxZ1U3TnNUai1vYUVwRElRTy0tc1JzaXBoSDFCYmZITjkwQ2syeWNoTW5UTVVQbDJQaEk4MnBCaXlwcGdHem5JdGVfQjhJ?oc=5",
    "source": "매일경제TV",
@@ -657,12 +669,6 @@
    "published": "2026-12-05T06:49:17+00:00"
   },
   {
-   "title": "美증시 하루 23시간 거래…6일부터 야간거래 도입",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NGktdHduSVZNYl9GLWc2T2o1Y05MNzExMXMtbmtHTV8tSnlPc0FMZVc2dGR2NzNLaGhYSlN2bFloRmdJV21rTlBKWG8xeFV2UThV?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-05T05:30:00+00:00"
-  },
-  {
    "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIdjdUNURHOXdhaV9TQlZJeGxGLVA5ZndCM2RqdDVfTi1PQTZ1QUJDZjFNeTFBenYzUGo2SkhSaXdtZUY0YzBWRjQ2RXhfVnd0N3o0NFFScERGTDcwbjdZ?oc=5",
    "source": "MTN 머니투데이방송",
@@ -673,12 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
    "source": "서울경제TV",
    "published": "2026-12-05T02:22:58+00:00"
-  },
-  {
-   "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-05T01:50:00+00:00"
   }
  ]
 }
