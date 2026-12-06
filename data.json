@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T11:23:23+00:00",
- "generatedAtKst": "2026-12-06T20:23:23+09:00",
+ "generatedAt": "2026-12-06T12:19:47+00:00",
+ "generatedAtKst": "2026-12-06T21:19:47+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -669,16 +669,16 @@
    "published": "2026-12-05T07:19:00+00:00"
   },
   {
-   "title": "美증시 하루 23시간 거래…6일부터 야간거래 도입",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NGktdHduSVZNYl9GLWc2T2o1Y05MNzExMXMtbmtHTV8tSnlPc0FMZVc2dGR2NzNLaGhYSlN2bFloRmdJV21rTlBKWG8xeFV2UThV?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-05T05:30:00+00:00"
-  },
-  {
    "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIdjdUNURHOXdhaV9TQlZJeGxGLVA5ZndCM2RqdDVfTi1PQTZ1QUJDZjFNeTFBenYzUGo2SkhSaXdtZUY0YzBWRjQ2RXhfVnd0N3o0NFFScERGTDcwbjdZ?oc=5",
    "source": "MTN 머니투데이방송",
    "published": "2026-12-05T03:16:23+00:00"
+  },
+  {
+   "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-05T02:22:58+00:00"
   }
  ]
 }
