@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T16:42:30+00:00",
- "generatedAtKst": "2026-12-07T01:42:30+09:00",
+ "generatedAt": "2026-12-06T17:41:17+00:00",
+ "generatedAtKst": "2026-12-07T02:41:17+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -16,8 +16,8 @@
    "change": -276.72,
    "changePercent": -5.015,
    "marketTime": 1796382340,
-   "dayHigh": 5682.55,
-   "dayLow": 5226.87,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     5683.7998,
     5383.7998,
@@ -54,8 +54,8 @@
    "change": -44.74,
    "changePercent": -5.917,
    "marketTime": 1796382340,
-   "dayHigh": 759.68,
-   "dayLow": 708.47,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     714.95,
     678.41,
@@ -239,8 +239,8 @@
    "change": -12200.0,
    "changePercent": -6.07,
    "marketTime": 1796365803,
-   "dayHigh": 210500.0,
-   "dayLow": 188400.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     218000.0,
     201500.0,
@@ -277,8 +277,8 @@
    "change": -84000.0,
    "changePercent": -6.283,
    "marketTime": 1796365810,
-   "dayHigh": 1431000.0,
-   "dayLow": 1245000.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     1396000.0,
     1264000.0,
@@ -663,10 +663,10 @@
    "published": "2026-12-05T21:00:01+00:00"
   },
   {
-   "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BUUhIdVpRaTFDb3hhd1N6cE1YeER1QWpkT0wxZ1U3TnNUai1vYUVwRElRTy0tc1JzaXBoSDFCYmZITjkwQ2syeWNoTW5UTVVQbDJQaEk4MnBCaXlwcGdHem5JdGVfQjhJ?oc=5",
-   "source": "매일경제TV",
-   "published": "2026-12-05T07:19:00+00:00"
+   "title": "美증시 하루 23시간 거래…6일부터 야간거래 도입",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NGktdHduSVZNYl9GLWc2T2o1Y05MNzExMXMtbmtHTV8tSnlPc0FMZVc2dGR2NzNLaGhYSlN2bFloRmdJV21rTlBKWG8xeFV2UThV?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-05T05:30:00+00:00"
   },
   {
    "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
