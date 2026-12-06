@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T21:43:40+00:00",
- "generatedAtKst": "2026-12-07T06:43:40+09:00",
+ "generatedAt": "2026-12-06T22:42:15+00:00",
+ "generatedAtKst": "2026-12-07T07:42:15+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,13 +195,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1318.08,
+   "price": 1316.66,
    "prevClose": 1316.39,
-   "change": 1.69,
-   "changePercent": 0.128,
-   "marketTime": 1796592371,
+   "change": 0.27,
+   "changePercent": 0.021,
+   "marketTime": 1796596447,
    "dayHigh": 1322.7,
-   "dayLow": 1318.08,
+   "dayLow": 1316.65,
    "spark": [
     1342.9,
     1340.0699,
@@ -226,7 +226,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1318.08
+    1316.66
    ],
    "provider": "yahoo"
   },
@@ -633,6 +633,12 @@
  },
  "news": [
   {
+   "title": "개인, 하반기 美 주식·채권 33조 순매수…반기 역대 최대 [마켓시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tUmRhQ3RnZ0JQaTZkXzhpbmhLenVfaWpZOGlLYW1xZGJtdExxY1h3QjRJMkNtS0laa1BCRDhtdThGSUpFbG1BYVZLbkxxTlRQZkHSAVNBVV95cUxOdWZFTFBqa2RFWmxoX19RMWktMGlBOVcyV1NoWlptMHpPX0padGgwREFaWTZ2T0JlNU1VY1JzaHI5S3pvYU5MbzY0YW5aLXJvS3VRdw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-06T21:30:00+00:00"
+  },
+  {
    "title": "美증시 하루 23시간 거래 개막…아시아 개미 수요 겨냥",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEJIaG5vNWl6b1NYZUV6cS1KZFA2cWlwQ1VoT1JObHVFMjJqdGZXZi1YT1lCenhmSDdMUWw3aVdwaEtJYl9uM2hyZ0V5TE43Y3hRSHdLeXRNUGZRMVRVMUppYXByYzhpd0pjZW9qWWxMWWNUaVpNVTVfNjZFcF9iXw?oc=5",
    "source": "이데일리",
@@ -669,16 +675,10 @@
    "published": "2026-12-05T07:19:00+00:00"
   },
   {
-   "title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIdjdUNURHOXdhaV9TQlZJeGxGLVA5ZndCM2RqdDVfTi1PQTZ1QUJDZjFNeTFBenYzUGo2SkhSaXdtZUY0YzBWRjQ2RXhfVnd0N3o0NFFScERGTDcwbjdZ?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-12-05T03:16:23+00:00"
-  },
-  {
-   "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-05T02:22:58+00:00"
+   "title": "미 증시, 6일부터 하루 23시간 거래…야간거래 도입",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uRnJRMW1nS2xvREs2R3lOMHN5R1ZJa1h3ZEdKaWw2ZTNSalVJTUJqTEpncHUxeDFnZEJBa3Z6NW5ubnFWQWNnZHJScWZHb1IwRVJlRGhKN3lnbzZqQjFHdkluRTE0bjNBeXc?oc=5",
+   "source": "SBS 뉴스",
+   "published": "2026-12-05T05:07:33+00:00"
   }
  ]
 }
