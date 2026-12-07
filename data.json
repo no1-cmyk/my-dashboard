@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T22:57:27+00:00",
- "generatedAtKst": "2026-12-08T07:57:27+09:00",
+ "generatedAt": "2026-12-07T23:56:55+00:00",
+ "generatedAtKst": "2026-12-08T08:56:55+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -186,13 +186,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1312.33,
+   "price": 1312.39,
    "prevClose": 1316.39,
-   "change": -4.06,
-   "changePercent": -0.308,
-   "marketTime": 1796684247,
-   "dayHigh": 1312.6,
-   "dayLow": 1312.32,
+   "change": -4.0,
+   "changePercent": -0.304,
+   "marketTime": 1796687813,
+   "dayHigh": 1313.14,
+   "dayLow": 1311.58,
    "spark": [
     1362.7,
     1343.84,
@@ -214,7 +214,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1312.33
+    1312.39
    ],
    "provider": "yahoo"
   },
@@ -608,10 +608,10 @@
  },
  "news": [
   {
-   "title": "美주식 밤낮없이 산다… 서학개미 거래대금 31%↑",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wVWFxQ1Y4U2NUN3g3a2hiUzJVX1d0VzdBVVQ4bDFNNHZMN2JqY1AxQ1FGbWtyYzhyeGZKbzh2SkxKRURXa3FuMmZ3cGFfRWg4UUZPaHZQMno3R1pXMGR3RG0teW0yYXgt0gFuQVVfeXFMTzlnUWdXNldPMHEzc2tfSTNIT1d0SnJnVHVZQ1V3QlRSYTBLUFpsd3lPdkVkaFZSQzdfTFM3QXRCcGhRTnJjRVAtV25oT19aaHNLNENOWTV0Q2p2S191Mnc0S2d0ek5jNGlNWVYwaVE?oc=5",
+   "title": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVTROWThhSVQwbHdXZnpYd2FUNUZmYXlTUk9JTktYSHdBTDNab2JQUURhSWV5LUwxR1QtUkZ0WHNjT2ZfeVN6d0E5TExJMm1CSHZwQXROZU93czIwOHNwTmo3OXEySVFC0gFuQVVfeXFMTjZlcE5QMTZaeW1JaW91UzRkaFZmNHBSNFJVelZuS1RDenRfaFlLOWNDbGhWd05HY0ZwWmhvdERWbVBIUDhNalhkNUR3cjlud0ZDMmZ6NVhFMGlLYzVSRjYxTkRkOGMyd2dsV1lZT0E?oc=5",
    "source": "머니투데이",
-   "published": "2026-12-07T18:47:00+00:00"
+   "published": "2026-12-07T23:44:09+00:00"
   },
   {
    "title": "서학개미 \"밤잠 덜어 환영\" vs \"이젠 쉴 틈도 없나\"…美 증시 23시간 시대",
