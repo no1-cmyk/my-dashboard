@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T23:39:31+00:00",
- "generatedAtKst": "2026-12-07T08:39:31+09:00",
+ "generatedAt": "2026-12-07T00:58:47+00:00",
+ "generatedAtKst": "2026-12-07T09:58:47+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,17 +11,14 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5241.55,
-   "prevClose": 5518.27,
-   "change": -276.72,
-   "changePercent": -5.015,
-   "marketTime": 1796382340,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 5236.03,
+   "prevClose": 5241.5498,
+   "change": -5.5198,
+   "changePercent": -0.105,
+   "marketTime": 1796603920,
+   "dayHigh": 5341.44,
+   "dayLow": 5224.46,
    "spark": [
-    5683.7998,
-    5383.7998,
-    5059.6899,
     5018.8501,
     5239.1299,
     5375.3599,
@@ -41,7 +38,8 @@
     5284.5801,
     5348.8599,
     5518.27,
-    5241.5498
+    5241.5498,
+    5236.0298
    ],
    "provider": "yahoo"
   },
@@ -49,17 +47,14 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 711.39,
-   "prevClose": 756.13,
-   "change": -44.74,
-   "changePercent": -5.917,
-   "marketTime": 1796382340,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 713.61,
+   "prevClose": 711.39,
+   "change": 2.22,
+   "changePercent": 0.312,
+   "marketTime": 1796603920,
+   "dayHigh": 728.71,
+   "dayLow": 711.27,
    "spark": [
-    714.95,
-    678.41,
-    644.27,
     638.97,
     667.61,
     705.1,
@@ -79,7 +74,8 @@
     731.72,
     732.2,
     756.13,
-    711.39
+    711.39,
+    713.61
    ],
    "provider": "yahoo"
   },
@@ -195,17 +191,14 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1318.78,
+   "price": 1316.88,
    "prevClose": 1316.39,
-   "change": 2.39,
-   "changePercent": 0.182,
-   "marketTime": 1796600360,
+   "change": 0.49,
+   "changePercent": 0.037,
+   "marketTime": 1796605127,
    "dayHigh": 1322.7,
-   "dayLow": 1316.58,
+   "dayLow": 1314.88,
    "spark": [
-    1342.9,
-    1340.0699,
-    1356.34,
     1362.7,
     1343.84,
     1341.91,
@@ -226,7 +219,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1318.78
+    1316.88
    ],
    "provider": "yahoo"
   },
@@ -234,17 +227,14 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 188800.0,
-   "prevClose": 201000.0,
-   "change": -12200.0,
-   "changePercent": -6.07,
-   "marketTime": 1796365803,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 189100.0,
+   "prevClose": 188800.0,
+   "change": 300.0,
+   "changePercent": 0.159,
+   "marketTime": 1796603928,
+   "dayHigh": 193700.0,
+   "dayLow": 186700.0,
    "spark": [
-    218000.0,
-    201500.0,
-    188700.0,
     189900.0,
     198900.0,
     206000.0,
@@ -264,7 +254,8 @@
     193200.0,
     195500.0,
     201000.0,
-    188800.0
+    188800.0,
+    189100.0
    ],
    "provider": "yahoo"
   },
@@ -272,17 +263,14 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1253000.0,
-   "prevClose": 1337000.0,
-   "change": -84000.0,
-   "changePercent": -6.283,
-   "marketTime": 1796365810,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 1236000.0,
+   "prevClose": 1253000.0,
+   "change": -17000.0,
+   "changePercent": -1.357,
+   "marketTime": 1796603928,
+   "dayHigh": 1285000.0,
+   "dayLow": 1226000.0,
    "spark": [
-    1396000.0,
-    1264000.0,
-    1132000.0,
     1136000.0,
     1212000.0,
     1277000.0,
@@ -302,7 +290,8 @@
     1260000.0,
     1291000.0,
     1337000.0,
-    1253000.0
+    1253000.0,
+    1236000.0
    ],
    "provider": "yahoo"
   },
@@ -633,6 +622,12 @@
  },
  "news": [
   {
+   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T00:46:00+00:00"
+  },
+  {
    "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5",
    "source": "연합뉴스",
@@ -673,12 +668,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2WEZsZ004dGtzc0tHeFI1M3VWZVRlVXc5LU5lWUJmdHVFU1ZWdi12R0dTdi1fdm5rVkN5V2NNWXRLLXNHckpIVm4zMUFLWUsyV2c?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-05T21:05:00+00:00"
-  },
-  {
-   "title": "미국 주식시장 하루 23시간으로 확대…한국 투자자도 오전 11시부터 거래",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BUUhIdVpRaTFDb3hhd1N6cE1YeER1QWpkT0wxZ1U3TnNUai1vYUVwRElRTy0tc1JzaXBoSDFCYmZITjkwQ2syeWNoTW5UTVVQbDJQaEk4MnBCaXlwcGdHem5JdGVfQjhJ?oc=5",
-   "source": "매일경제TV",
-   "published": "2026-12-05T07:19:00+00:00"
   }
  ]
 }
