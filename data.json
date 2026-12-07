@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T10:12:41+00:00",
- "generatedAtKst": "2026-12-07T19:12:41+09:00",
+ "generatedAt": "2026-12-07T11:34:52+00:00",
+ "generatedAtKst": "2026-12-07T20:34:52+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -15,7 +15,7 @@
    "prevClose": 5241.5498,
    "change": -17.6098,
    "changePercent": -0.336,
-   "marketTime": 1796625170,
+   "marketTime": 1796641540,
    "dayHigh": 5341.44,
    "dayLow": 5128.12,
    "spark": [
@@ -51,7 +51,7 @@
    "prevClose": 711.39,
    "change": -4.12,
    "changePercent": -0.579,
-   "marketTime": 1796625180,
+   "marketTime": 1796641540,
    "dayHigh": 728.71,
    "dayLow": 699.57,
    "spark": [
@@ -191,11 +191,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1312.18,
+   "price": 1312.35,
    "prevClose": 1316.39,
-   "change": -4.21,
-   "changePercent": -0.32,
-   "marketTime": 1796638360,
+   "change": -4.04,
+   "changePercent": -0.307,
+   "marketTime": 1796643286,
    "dayHigh": 1322.7,
    "dayLow": 1309.38,
    "spark": [
@@ -219,7 +219,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1312.1801
+    1312.35
    ],
    "provider": "yahoo"
   },
