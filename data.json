@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T05:15:43+00:00",
- "generatedAtKst": "2026-12-07T14:15:43+09:00",
+ "generatedAt": "2026-12-07T06:50:37+00:00",
+ "generatedAtKst": "2026-12-07T15:50:37+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5258.07,
+   "price": 5223.76,
    "prevClose": 5241.5498,
-   "change": 16.5202,
-   "changePercent": 0.315,
-   "marketTime": 1796619340,
+   "change": -17.7898,
+   "changePercent": -0.339,
+   "marketTime": 1796625030,
    "dayHigh": 5341.44,
    "dayLow": 5128.12,
    "spark": [
@@ -39,7 +39,7 @@
     5348.8599,
     5518.27,
     5241.5498,
-    5258.0698
+    5223.7598
    ],
    "provider": "yahoo"
   },
@@ -47,11 +47,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 710.83,
+   "price": 707.32,
    "prevClose": 711.39,
-   "change": -0.56,
-   "changePercent": -0.079,
-   "marketTime": 1796619340,
+   "change": -4.07,
+   "changePercent": -0.572,
+   "marketTime": 1796625030,
    "dayHigh": 728.71,
    "dayLow": 699.57,
    "spark": [
@@ -75,7 +75,7 @@
     732.2,
     756.13,
     711.39,
-    710.83
+    707.32
    ],
    "provider": "yahoo"
   },
@@ -191,13 +191,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1314.04,
+   "price": 1313.29,
    "prevClose": 1316.39,
-   "change": -2.35,
-   "changePercent": -0.179,
-   "marketTime": 1796620536,
+   "change": -3.1,
+   "changePercent": -0.235,
+   "marketTime": 1796626228,
    "dayHigh": 1322.7,
-   "dayLow": 1313.22,
+   "dayLow": 1312.1,
    "spark": [
     1362.7,
     1343.84,
@@ -219,7 +219,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1314.04
+    1313.29
    ],
    "provider": "yahoo"
   },
@@ -227,11 +227,11 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 186800.0,
+   "price": 185500.0,
    "prevClose": 188800.0,
-   "change": -2000.0,
-   "changePercent": -1.059,
-   "marketTime": 1796619342,
+   "change": -3300.0,
+   "changePercent": -1.748,
+   "marketTime": 1796625028,
    "dayHigh": 193700.0,
    "dayLow": 183100.0,
    "spark": [
@@ -255,7 +255,7 @@
     195500.0,
     201000.0,
     188800.0,
-    186800.0
+    185500.0
    ],
    "provider": "yahoo"
   },
@@ -263,11 +263,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1241000.0,
+   "price": 1234000.0,
    "prevClose": 1253000.0,
-   "change": -12000.0,
-   "changePercent": -0.958,
-   "marketTime": 1796619343,
+   "change": -19000.0,
+   "changePercent": -1.516,
+   "marketTime": 1796625009,
    "dayHigh": 1285000.0,
    "dayLow": 1207000.0,
    "spark": [
@@ -291,7 +291,7 @@
     1291000.0,
     1337000.0,
     1253000.0,
-    1241000.0
+    1234000.0
    ],
    "provider": "yahoo"
   },
@@ -622,10 +622,28 @@
  },
  "news": [
   {
+   "title": "iM증권, 미국 주식 하루 23시간 거래 서비스 개시",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RaHNzemJXWW9TaGl5Q0VKc3lCSEJraDFJYi1iaFVyem1xRTU1X2l3c200TTM5V2hQY2o3S0g3WXBRbFA0bmgtRDFkb2s0M3AzU1U5bXpiQ2g5Zw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-07T05:21:41+00:00"
+  },
+  {
    "title": "美증시 23시간 거래 개막…\"가게 문 열었다고 손님 오나\"",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWNGU0FoMHNXX2Y5WW9sMWdIaEMxdkZ1VVZUUHFBbEc0VjNiamE3eDFiV3VSUUpKVzVMQW5KNUhGNHRHTk9rUnpFT0M4TWU0ZHZBUGxiS3BfZmZjUmhxV0FCQkNpSnhLenpUbWdiQ2lYR1NVcWl0eU82bTFaQi12NA?oc=5",
    "source": "이데일리",
    "published": "2026-12-07T04:51:41+00:00"
+  },
+  {
+   "title": "월가, 美증시 23시간 거래에 변동성 확대 등 우려",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoSy1wdE1mTE5nU3pGOFZPZU5GMFJHd042QUEzMWszWnhsMXB6WExHbjMzQWV2U3h6ZXlwR3pVYS1xRzQ5Yl9IaEFNYVZveTNPT0w40gFYQVVfeXFMT2tGRXg2eVhoLTNMSTNZWUgtUEpzWU94SmJBSzAyLUQtcWFxUk5oRjBmeUlTTWZQaGFiY3I3ZW02Mzlzemp3YWUySC1maHdvSmE5dzduOWFLaA?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-07T02:44:00+00:00"
+  },
+  {
+   "title": "미국 주식 '23시간' 개장...한국 투자자 영향은? [자막뉴스]",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWEczNUtuTGQzUHB6UHFXZmtmdWR0d3o4dXZHSEtwQUZMSDd3X2R3OUlfVnV6VHM4NGlCbm56WEpGZDRoSk5kakhZcW5ZaTBSN3otaERnTkVPUHJLN2wwbzJuVFJjYUNzaGhKWDhnS3lLM2ZZQ0E?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T01:32:00+00:00"
   },
   {
    "title": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
@@ -640,34 +658,16 @@
    "published": "2026-12-07T01:17:49+00:00"
   },
   {
-   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
-   "source": "YTN",
-   "published": "2026-12-07T00:46:00+00:00"
+   "title": "미 증시 23시간 거래, 월가는 ’글쎄’…’리스크 관리·인력은?’",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2U0l2R3VyajRRTVlWVmZGeFpRZFkxNmZId29lbUN0Ynh3dnNiWGVMcFdtYURoejZwUlJJU1gyOXJ4VEMyRUFUc1hyb2F6c1VKc0FCUWx1Y1N4S1dUV2lBSV9fLVM2NE0?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-07T01:16:00+00:00"
   },
   {
    "title": "“미국 증시 ‘23시간 거래 확대’에 월가 회의적 시각도”",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JOWlueUg2d04wY19lR0xHWFJrOUV1Rk42YlV0REVnMUNqbmI2VmdLVlJnRjhyczRrUk43WVFMNlFRYWZlenNwQ2FQN2s4dWo2NkU5UmpSSzdHdmM?oc=5",
    "source": "KBS 뉴스",
    "published": "2026-12-06T23:26:00+00:00"
-  },
-  {
-   "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-06T23:17:54+00:00"
-  },
-  {
-   "title": "개인, 하반기 美 주식·채권 33조 순매수…반기 역대 최대 [마켓시그널]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tUmRhQ3RnZ0JQaTZkXzhpbmhLenVfaWpZOGlLYW1xZGJtdExxY1h3QjRJMkNtS0laa1BCRDhtdThGSUpFbG1BYVZLbkxxTlRQZkHSAVNBVV95cUxOdWZFTFBqa2RFWmxoX19RMWktMGlBOVcyV1NoWlptMHpPX0padGgwREFaWTZ2T0JlNU1VY1JzaHI5S3pvYU5MbzY0YW5aLXJvS3VRdw?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-06T21:30:00+00:00"
-  },
-  {
-   "title": "점심시간에 나스닥서 앤트로픽 산다...\"얇은 호가 주의\"",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BOG94Q1dBSGNGd21LVDVDazZ0UURNYWh4US1fVV8yTXk5R3hNcEExOHlPTXFUMFZWY3NMdEYxZ08wUEw0eDlxOHN5emxZUDhVVlJYQnZVU1hzQQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-06T04:32:34+00:00"
   }
  ]
 }
