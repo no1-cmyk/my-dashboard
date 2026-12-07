@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T21:31:05+00:00",
- "generatedAtKst": "2026-12-08T06:31:05+09:00",
+ "generatedAt": "2026-12-07T22:57:27+00:00",
+ "generatedAtKst": "2026-12-08T07:57:27+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -85,7 +85,7 @@
    "prevClose": 7297.0698,
    "change": -74.5298,
    "changePercent": -1.021,
-   "marketTime": 1796678401,
+   "marketTime": 1796679459,
    "dayHigh": 7265.63,
    "dayLow": 7200.67,
    "spark": [
@@ -120,7 +120,7 @@
    "prevClose": 24186.7793,
    "change": -360.7443,
    "changePercent": -1.491,
-   "marketTime": 1796679064,
+   "marketTime": 1796681759,
    "dayHigh": 23971.643,
    "dayLow": 23720.295,
    "spark": [
@@ -155,7 +155,7 @@
    "prevClose": 50760.7891,
    "change": -340.1791,
    "changePercent": -0.67,
-   "marketTime": 1796678401,
+   "marketTime": 1796680103,
    "dayHigh": 50905.92,
    "dayLow": 50322.21,
    "spark": [
@@ -186,13 +186,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1312.49,
+   "price": 1312.33,
    "prevClose": 1316.39,
-   "change": -3.9,
-   "changePercent": -0.296,
-   "marketTime": 1796679059,
-   "dayHigh": 1322.7,
-   "dayLow": 1309.38,
+   "change": -4.06,
+   "changePercent": -0.308,
+   "marketTime": 1796684247,
+   "dayHigh": 1312.6,
+   "dayLow": 1312.32,
    "spark": [
     1362.7,
     1343.84,
@@ -214,7 +214,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1312.49
+    1312.33
    ],
    "provider": "yahoo"
   },
@@ -223,9 +223,9 @@
    "name": "삼성전자",
    "currency": "KRW",
    "price": 185500.0,
-   "prevClose": 201000.0,
-   "change": -15500.0,
-   "changePercent": -7.711,
+   "prevClose": 188800.0,
+   "change": -3300.0,
+   "changePercent": -1.748,
    "marketTime": 1796625028,
    "dayHigh": 0.0,
    "dayLow": 0.0,
@@ -249,7 +249,8 @@
     193200.0,
     195500.0,
     201000.0,
-    188800.0
+    188800.0,
+    185500.0
    ],
    "provider": "yahoo"
   },
@@ -258,9 +259,9 @@
    "name": "SK하이닉스",
    "currency": "KRW",
    "price": 1234000.0,
-   "prevClose": 1337000.0,
-   "change": -103000.0,
-   "changePercent": -7.704,
+   "prevClose": 1253000.0,
+   "change": -19000.0,
+   "changePercent": -1.516,
    "marketTime": 1796625009,
    "dayHigh": 0.0,
    "dayLow": 0.0,
@@ -284,7 +285,8 @@
     1260000.0,
     1291000.0,
     1337000.0,
-    1253000.0
+    1253000.0,
+    1234000.0
    ],
    "provider": "yahoo"
   },
@@ -618,6 +620,12 @@
    "published": "2026-12-07T15:00:00+00:00"
   },
   {
+   "title": "[뉴욕증시]테슬라·스페이스X 합병 협상 결렬…나스닥 1.2% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2OXZIM1lSeVBCRHhVVFpMbWpMdU5QbFZVVUdxSHdjT18zQTZCN2MtNUhJQ05wVGZsRkpEdEhKTWU1Sjh1eHhwYUN1eEh5Y2JpRmRrUHpUQ0lZV1VRX0pWQw?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-07T14:57:32+00:00"
+  },
+  {
    "title": "[마켓톡스]“美 증시, 23시간 거래 시대 개막…아시아 투자자 접근성↑”",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUJPZUVtem01TXZyRGxYejFmblU0THRWVWM0RHpoUmZTYlU5MzF0dzZlTzMxRlY0MzMtc1BWSEhLT0tLQjNpZzU3empJVW5QZmlXSU5fakRYZDk4bTVER05xZHNjN1hSM21UUjI3bk9uQ0lZSncxcTV2cy1kOVRlTg?oc=5",
    "source": "이데일리",
@@ -646,12 +654,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoSy1wdE1mTE5nU3pGOFZPZU5GMFJHd042QUEzMWszWnhsMXB6WExHbjMzQWV2U3h6ZXlwR3pVYS1xRzQ5Yl9IaEFNYVZveTNPT0w40gFYQVVfeXFMT2tGRXg2eVhoLTNMSTNZWUgtUEpzWU94SmJBSzAyLUQtcWFxUk5oRjBmeUlTTWZQaGFiY3I3ZW02Mzlzemp3YWUySC1maHdvSmE5dzduOWFLaA?oc=5",
    "source": "SBS Biz",
    "published": "2026-12-07T02:44:00+00:00"
-  },
-  {
-   "title": "미국 주식 '23시간' 개장...한국 투자자 영향은? [자막뉴스]",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWEczNUtuTGQzUHB6UHFXZmtmdWR0d3o4dXZHSEtwQUZMSDd3X2R3OUlfVnV6VHM4NGlCbm56WEpGZDRoSk5kakhZcW5ZaTBSN3otaERnTkVPUHJLN2wwbzJuVFJjYUNzaGhKWDhnS3lLM2ZZQ0E?oc=5",
-   "source": "YTN",
-   "published": "2026-12-07T01:32:00+00:00"
   }
  ]
 }
