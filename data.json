@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T09:00:04+00:00",
- "generatedAtKst": "2026-12-08T18:00:04+09:00",
+ "generatedAt": "2026-12-08T10:13:55+00:00",
+ "generatedAtKst": "2026-12-08T19:13:55+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -155,11 +155,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 50420.6,
+   "price": 50420.61,
    "prevClose": 50760.7891,
-   "change": -340.1891,
+   "change": -340.1791,
    "changePercent": -0.67,
-   "marketTime": 1796677200,
+   "marketTime": 1796680103,
    "dayHigh": 50905.92,
    "dayLow": 50322.21,
    "spark": [
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1320.38,
+   "price": 1320.73,
    "prevClose": 1315.91,
-   "change": 4.47,
-   "changePercent": 0.34,
-   "marketTime": 1796720404,
+   "change": 4.82,
+   "changePercent": 0.366,
+   "marketTime": 1796724833,
    "dayHigh": 1324.47,
    "dayLow": 1311.58,
    "spark": [
@@ -219,7 +219,7 @@
     1325.58,
     1316.39,
     1315.91,
-    1320.38
+    1320.73
    ],
    "provider": "yahoo"
   },
@@ -616,12 +616,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47788.11,
+   "price": 47461.85,
    "prevClose": 47403.4336,
-   "change": 384.6764,
-   "changePercent": 0.811,
-   "marketTime": 1796720405,
-   "dayHigh": 47763.582,
+   "change": 58.4164,
+   "changePercent": 0.123,
+   "marketTime": 1796724833,
+   "dayHigh": 47939.355,
    "dayLow": 46555.207,
    "spark": [
     65305.0625,
@@ -647,7 +647,7 @@
     43018.3359,
     46408.9492,
     47403.4336,
-    47788.1094
+    47461.8516
    ],
    "provider": "yahoo"
   }
@@ -672,12 +672,6 @@
    "published": "2026-12-07T21:39:21+00:00"
   },
   {
-   "title": "[뉴욕증시]테슬라·스페이스X 합병 협상 결렬…나스닥 1.2% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2OXZIM1lSeVBCRHhVVFpMbWpMdU5QbFZVVUdxSHdjT18zQTZCN2MtNUhJQ05wVGZsRkpEdEhKTWU1Sjh1eHhwYUN1eEh5Y2JpRmRrUHpUQ0lZV1VRX0pWQw?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-07T14:57:32+00:00"
-  },
-  {
    "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT1lucENNZkNZYWc2V09NVWhTcHkydHNMaF9GS2ZFb2JJZDNRVXlJSkdoNUJBTkVGY0I5R3BtbWhRcTRJQWxZZXM1TTJWWkdkMUt0NjI5QzY5QQ?oc=5",
    "source": "한국경제",
@@ -700,6 +694,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2U0l2R3VyajRRTVlWVmZGeFpRZFkxNmZId29lbUN0Ynh3dnNiWGVMcFdtYURoejZwUlJJU1gyOXJ4VEMyRUFUc1hyb2F6c1VKc0FCUWx1Y1N4S1dUV2lBSV9fLVM2NE0?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-07T01:16:00+00:00"
+  },
+  {
+   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T00:46:00+00:00"
   }
  ]
 }
