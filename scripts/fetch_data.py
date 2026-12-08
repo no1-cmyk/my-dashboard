@@ -52,6 +52,7 @@ SYMBOLS = [
     ("META",      "메타",         "USD", "worldstock/stock", "META.O"),
     ("TQQQ",      "TQQQ",         "USD", "worldstock/stock", "TQQQ.O"),
     ("SOXL",      "SOXL",         "USD", "worldstock/stock", "SOXL.K"),
+    ("BTC-USD",   "비트코인",      "USD", "crypto", "bitcoin"),
 ]
 
 NEWS_QUERIES = [
@@ -207,6 +208,32 @@ def _naver_one(path: str, code: str, currency: str) -> dict | None:
 
 
 # --------------------------------------------------------------------------
+# 비트코인 대체 소스 (네이버 금융에 없음)
+# --------------------------------------------------------------------------
+def crypto_fallback() -> dict | None:
+    """CoinGecko에서 비트코인 시세와 24시간 변동률을 받는다."""
+    try:
+        url = ("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd"
+               "&include_24hr_change=true")
+        j = json.loads(get_bytes(url, tries=2).decode("utf-8", "replace"))
+        d = j.get("bitcoin") or {}
+        price = num(d.get("usd"))
+        if price is None:
+            return None
+        pct = num(d.get("usd_24h_change")) or 0.0
+        prev = price / (1 + pct / 100.0) if pct > -100 else price
+        return {
+            "price": price, "prevClose": prev, "change": price - prev,
+            "changePercent": pct, "currency": "USD", "marketTime": None,
+            "dayHigh": None, "dayLow": None, "spark": [],
+            "provider": "coingecko", "note": "24시간 기준",
+        }
+    except Exception as e:  # noqa: BLE001
+        print(f"    · crypto fallback: {str(e)[:120]}", file=sys.stderr)
+        return None
+
+
+# --------------------------------------------------------------------------
 # 환율 대체 소스
 # --------------------------------------------------------------------------
 def fx_fallback() -> dict | None:
@@ -323,7 +350,12 @@ def main() -> int:
     for sym, name, currency, path, code in SYMBOLS:
         q = yahoo_quote(sym)
         if q is None:
-            q = naver_quote(sym, name, currency, path, code) if path else fx_fallback()
+            if path == "crypto":
+                q = crypto_fallback()
+            elif path:
+                q = naver_quote(sym, name, currency, path, code)
+            else:
+                q = fx_fallback()
         if q:
             quotes[sym] = {
                 "symbol": sym, "name": name, "currency": q["currency"] or currency,

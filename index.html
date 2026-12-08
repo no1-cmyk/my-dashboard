@@ -598,6 +598,8 @@ footer a{text-decoration:underline;text-underline-offset:2px}
     <div class="market-grid" id="stocks"></div>
     <p class="market-sub">레버리지 ETF <span class="tag">TQQQ · SOXL</span></p>
     <div class="market-grid" id="etfs"></div>
+    <p class="market-sub">디지털 자산 <span class="tag">BTC · 24시간</span></p>
+    <div class="market-grid" id="crypto"></div>
   </section>
 
   <!-- SHARED MEMO -->
@@ -1180,6 +1182,9 @@ const ETFS = [
   { key:"TQQQ", name:"TQQQ", sym:"나스닥100 3X" },
   { key:"SOXL", name:"SOXL", sym:"반도체 3X" }
 ];
+const CRYPTO = [
+  { key:"BTC-USD", name:"비트코인", sym:"BTC-USD" }
+];
 let marketData = null;
 
 async function loadMarket(){
@@ -1193,7 +1198,7 @@ async function loadMarket(){
   }catch(e){
     dot.classList.add("stale");
     $("#marketSub").textContent = "시장 데이터를 불러오지 못했습니다 (" + e.message + ")";
-    ["#indices","#stocks","#etfs"].forEach(sel => {
+    ["#indices","#stocks","#etfs","#crypto"].forEach(sel => {
       if(!$(sel).children.length) $(sel).innerHTML = '<p class="empty">데이터 없음</p>';
     });
   }
@@ -1276,6 +1281,7 @@ function renderMarket(j){
   fill("#indices", INDICES);
   fill("#stocks", STOCKS);
   fill("#etfs", ETFS, {etf:true});
+  fill("#crypto", CRYPTO);
 }
 
 /* =========================================================
