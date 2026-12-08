@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T11:28:49+00:00",
- "generatedAtKst": "2026-12-08T20:28:49+09:00",
+ "generatedAt": "2026-12-08T12:37:43+00:00",
+ "generatedAtKst": "2026-12-08T21:37:43+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1320.09,
+   "price": 1319.27,
    "prevClose": 1315.91,
-   "change": 4.18,
-   "changePercent": 0.318,
-   "marketTime": 1796729319,
+   "change": 3.36,
+   "changePercent": 0.255,
+   "marketTime": 1796733461,
    "dayHigh": 1324.47,
    "dayLow": 1311.58,
    "spark": [
@@ -219,7 +219,7 @@
     1325.58,
     1316.39,
     1315.91,
-    1320.09
+    1319.27
    ],
    "provider": "yahoo"
   },
@@ -616,12 +616,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47844.3,
+   "price": 47819.35,
    "prevClose": 47403.4336,
-   "change": 440.8664,
-   "changePercent": 0.93,
-   "marketTime": 1796729330,
-   "dayHigh": 47939.355,
+   "change": 415.9164,
+   "changePercent": 0.877,
+   "marketTime": 1796733462,
+   "dayHigh": 48075.145,
    "dayLow": 46555.207,
    "spark": [
     65305.0625,
@@ -647,7 +647,7 @@
     43018.3359,
     46408.9492,
     47403.4336,
-    47844.3008
+    47819.3516
    ],
    "provider": "yahoo"
   }
@@ -666,16 +666,16 @@
    "published": "2026-12-08T02:28:43+00:00"
   },
   {
-   "title": "모건스탠리 \"12월 FOMC 회의로 증시 불확실성 해소\" 낙관",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxNEc2ZTk4RG90ZER6TUZRWGpodlRWRUUwSnVDVWVQNVFKNEdkUHVnajNubG5fM19fUDlxM0dsajV2M203SEFKOGhhSnFQOGd0dHV6bWN5Tl9KbHVkQlRLdklyZkR3RkxrQmtFdG1KWUJjWDNk?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-07T22:56:03+00:00"
-  },
-  {
    "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
    "source": "뉴시스",
    "published": "2026-12-07T21:39:21+00:00"
+  },
+  {
+   "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT1lucENNZkNZYWc2V09NVWhTcHkydHNMaF9GS2ZFb2JJZDNRVXlJSkdoNUJBTkVGY0I5R3BtbWhRcTRJQWxZZXM1TTJWWkdkMUt0NjI5QzY5QQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-07T10:46:31+00:00"
   },
   {
    "title": "[집중취재] 나스닥 '하루 23시간' 거래…서학개미 영향은?",
@@ -690,10 +690,10 @@
    "published": "2026-12-07T07:12:12+00:00"
   },
   {
-   "title": "아시아 낮 시간까지 파고드는 美 증시…日·홍콩도 거래 시간 연장 검토",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xTURLSVBEQjRTWEliSDBBYVZUZUlxeFFKQlpnTm9IcHY4RWR2UlpYYldmSG55dlFSMWk1M3RxLTVrd2hGUS1oNTVnRmJxZGJ0TnUzTm1HR011UQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-07T06:26:39+00:00"
+   "title": "美증시 23시간 거래 개막…\"가게 문 열었다고 손님 오나\"",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWNGU0FoMHNXX2Y5WW9sMWdIaEMxdkZ1VVZUUHFBbEc0VjNiamE3eDFiV3VSUUpKVzVMQW5KNUhGNHRHTk9rUnpFT0M4TWU0ZHZBUGxiS3BfZmZjUmhxV0FCQkNpSnhLenpUbWdiQ2lYR1NVcWl0eU82bTFaQi12NA?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-07T04:51:41+00:00"
   },
   {
    "title": "미 증시 23시간 거래, 월가는 ’글쎄’…’리스크 관리·인력은?’",
