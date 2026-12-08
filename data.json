@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T03:57:20+00:00",
- "generatedAtKst": "2026-12-08T12:57:20+09:00",
+ "generatedAt": "2026-12-08T05:06:03+00:00",
+ "generatedAtKst": "2026-12-08T14:06:03+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5256.74,
+   "price": 5264.34,
    "prevClose": 5223.9399,
-   "change": 32.8001,
-   "changePercent": 0.628,
-   "marketTime": 1796701030,
+   "change": 40.4001,
+   "changePercent": 0.773,
+   "marketTime": 1796705160,
    "dayHigh": 5291.74,
    "dayLow": 5105.98,
    "spark": [
@@ -40,7 +40,7 @@
     5518.27,
     5241.5498,
     5223.9399,
-    5256.7402
+    5264.3398
    ],
    "provider": "yahoo"
   },
@@ -48,12 +48,12 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 712.42,
+   "price": 717.55,
    "prevClose": 707.27,
-   "change": 5.15,
-   "changePercent": 0.728,
-   "marketTime": 1796701040,
-   "dayHigh": 715.56,
+   "change": 10.28,
+   "changePercent": 1.453,
+   "marketTime": 1796705160,
+   "dayHigh": 719.37,
    "dayLow": 690.22,
    "spark": [
     638.97,
@@ -77,7 +77,7 @@
     756.13,
     711.39,
     707.27,
-    712.42
+    717.55
    ],
    "provider": "yahoo"
   },
@@ -147,7 +147,7 @@
     24689.0098,
     24773.0195,
     24186.7793,
-    23826.0352
+    23826.0391
    ],
    "provider": "yahoo"
   },
@@ -155,11 +155,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 50420.61,
+   "price": 50420.6,
    "prevClose": 50760.7891,
-   "change": -340.1791,
+   "change": -340.1891,
    "changePercent": -0.67,
-   "marketTime": 1796680103,
+   "marketTime": 1796677200,
    "dayHigh": 50905.92,
    "dayLow": 50322.21,
    "spark": [
@@ -190,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1319.05,
+   "price": 1319.13,
    "prevClose": 1315.91,
-   "change": 3.14,
-   "changePercent": 0.239,
-   "marketTime": 1796702235,
-   "dayHigh": 1319.18,
+   "change": 3.22,
+   "changePercent": 0.245,
+   "marketTime": 1796706363,
+   "dayHigh": 1319.48,
    "dayLow": 1311.58,
    "spark": [
     1362.7,
@@ -219,7 +219,7 @@
     1325.58,
     1316.39,
     1315.91,
-    1319.05
+    1319.13
    ],
    "provider": "yahoo"
   },
@@ -227,11 +227,11 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 184800.0,
+   "price": 184600.0,
    "prevClose": 185500.0,
-   "change": -700.0,
-   "changePercent": -0.377,
-   "marketTime": 1796701040,
+   "change": -900.0,
+   "changePercent": -0.485,
+   "marketTime": 1796705163,
    "dayHigh": 186500.0,
    "dayLow": 180300.0,
    "spark": [
@@ -256,7 +256,7 @@
     201000.0,
     188800.0,
     185500.0,
-    184800.0
+    184600.0
    ],
    "provider": "yahoo"
   },
@@ -264,12 +264,12 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1237000.0,
+   "price": 1250000.0,
    "prevClose": 1234000.0,
-   "change": 3000.0,
-   "changePercent": 0.243,
-   "marketTime": 1796701039,
-   "dayHigh": 1254000.0,
+   "change": 16000.0,
+   "changePercent": 1.297,
+   "marketTime": 1796705163,
+   "dayHigh": 1259000.0,
    "dayLow": 1185000.0,
    "spark": [
     1136000.0,
@@ -293,7 +293,7 @@
     1337000.0,
     1253000.0,
     1234000.0,
-    1237000.0
+    1250000.0
    ],
    "provider": "yahoo"
   },
@@ -616,11 +616,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47032.83,
+   "price": 47202.14,
    "prevClose": 46408.9492,
-   "change": 623.8808,
-   "changePercent": 1.344,
-   "marketTime": 1796702235,
+   "change": 793.1908,
+   "changePercent": 1.709,
+   "marketTime": 1796706361,
    "dayHigh": 47523.47,
    "dayLow": 46555.207,
    "spark": [
@@ -647,7 +647,7 @@
     45358.2891,
     43018.3359,
     46408.9492,
-    47032.8281
+    47202.1406
    ],
    "provider": "yahoo"
   }
@@ -666,22 +666,16 @@
    "published": "2026-12-08T02:28:43+00:00"
   },
   {
-   "title": "서학개미 \"밤잠 덜어 환영\" vs \"이젠 쉴 틈도 없나\"…美 증시 23시간 시대",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XRVpScTNxcHlheDJEck1EUFlZZXNNelRyM0kyNXM2TVNkUGlEc1RjakpNZmJTUFdLV2NXOW4xMDlyYTZobHVoNTVxSnFib2hmNGlWVUNWZTM0R3ZSQUd4WtIBeEFVX3lxTFA1dGtIXzBYNHdUdUtzcndQcFYxV3NkeU15aFhLX1d4bW9FdUxZb09BOUxQNjNTTHlVSlAtdkgtOHdRM2RMN0tJa1M3UHRPTHlQU3lGLUI5aUtIb1hGdlpudzU0SXhvUjNzdGt0anVNbmpDZEsxWEJ3Qw?oc=5",
+   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
    "source": "뉴시스",
-   "published": "2026-12-07T15:00:00+00:00"
+   "published": "2026-12-07T21:39:21+00:00"
   },
   {
    "title": "[뉴욕증시]테슬라·스페이스X 합병 협상 결렬…나스닥 1.2% ↓",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2OXZIM1lSeVBCRHhVVFpMbWpMdU5QbFZVVUdxSHdjT18zQTZCN2MtNUhJQ05wVGZsRkpEdEhKTWU1Sjh1eHhwYUN1eEh5Y2JpRmRrUHpUQ0lZV1VRX0pWQw?oc=5",
    "source": "아시아경제",
    "published": "2026-12-07T14:57:32+00:00"
-  },
-  {
-   "title": "[마켓톡스]“美 증시, 23시간 거래 시대 개막…아시아 투자자 접근성↑”",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUJPZUVtem01TXZyRGxYejFmblU0THRWVWM0RHpoUmZTYlU5MzF0dzZlTzMxRlY0MzMtc1BWSEhLT0tLQjNpZzU3empJVW5QZmlXSU5fakRYZDk4bTVER05xZHNjN1hSM21UUjI3bk9uQ0lZSncxcTV2cy1kOVRlTg?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-07T12:29:47+00:00"
   },
   {
    "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
@@ -700,6 +694,12 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMWnJFTTBFSWR0SVYyTXQzRUlHbkJxSC1KTlBDbDQwWDMyTjk4RnpUWk1IUGlaWDIxNnBQZUMyRUlIUTBETTJOUVlMVk1DZERLUUHSAVNBVV95cUxNOWJtOXd3ZUEtdkJ1WjFGaGFTYkc0ZEo3T0ZOYmxsYTJ2czZsNldmbWNDRk04dEtnOEhUYXFVaC0xSE9ESmdLOXVDZGtXekhEcXJ3Zw?oc=5",
    "source": "서울경제",
    "published": "2026-12-07T07:12:12+00:00"
+  },
+  {
+   "title": "미 증시 23시간 거래, 월가는 ’글쎄’…’리스크 관리·인력은?’",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2U0l2R3VyajRRTVlWVmZGeFpRZFkxNmZId29lbUN0Ynh3dnNiWGVMcFdtYURoejZwUlJJU1gyOXJ4VEMyRUFUc1hyb2F6c1VKc0FCUWx1Y1N4S1dUV2lBSV9fLVM2NE0?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-07T01:16:00+00:00"
   }
  ]
 }
