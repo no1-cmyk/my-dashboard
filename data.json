@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T12:37:43+00:00",
- "generatedAtKst": "2026-12-08T21:37:43+09:00",
+ "generatedAt": "2026-12-08T14:16:14+00:00",
+ "generatedAtKst": "2026-12-08T23:16:14+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1319.27,
+   "price": 1319.94,
    "prevClose": 1315.91,
-   "change": 3.36,
-   "changePercent": 0.255,
-   "marketTime": 1796733461,
+   "change": 4.03,
+   "changePercent": 0.306,
+   "marketTime": 1796739373,
    "dayHigh": 1324.47,
    "dayLow": 1311.58,
    "spark": [
@@ -219,7 +219,7 @@
     1325.58,
     1316.39,
     1315.91,
-    1319.27
+    1319.9399
    ],
    "provider": "yahoo"
   },
@@ -616,11 +616,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47819.35,
+   "price": 47566.62,
    "prevClose": 47403.4336,
-   "change": 415.9164,
-   "changePercent": 0.877,
-   "marketTime": 1796733462,
+   "change": 163.1864,
+   "changePercent": 0.344,
+   "marketTime": 1796739370,
    "dayHigh": 48075.145,
    "dayLow": 46555.207,
    "spark": [
@@ -647,7 +647,7 @@
     43018.3359,
     46408.9492,
     47403.4336,
-    47819.3516
+    47566.6211
    ],
    "provider": "yahoo"
   }
@@ -666,10 +666,22 @@
    "published": "2026-12-08T02:28:43+00:00"
   },
   {
+   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-07T21:47:42+00:00"
+  },
+  {
    "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
    "source": "뉴시스",
    "published": "2026-12-07T21:39:21+00:00"
+  },
+  {
+   "title": "[마켓톡스]“美 증시, 23시간 거래 시대 개막…아시아 투자자 접근성↑”",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUJPZUVtem01TXZyRGxYejFmblU0THRWVWM0RHpoUmZTYlU5MzF0dzZlTzMxRlY0MzMtc1BWSEhLT0tLQjNpZzU3empJVW5QZmlXSU5fakRYZDk4bTVER05xZHNjN1hSM21UUjI3bk9uQ0lZSncxcTV2cy1kOVRlTg?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-07T12:29:47+00:00"
   },
   {
    "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
@@ -688,18 +700,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMWnJFTTBFSWR0SVYyTXQzRUlHbkJxSC1KTlBDbDQwWDMyTjk4RnpUWk1IUGlaWDIxNnBQZUMyRUlIUTBETTJOUVlMVk1DZERLUUHSAVNBVV95cUxNOWJtOXd3ZUEtdkJ1WjFGaGFTYkc0ZEo3T0ZOYmxsYTJ2czZsNldmbWNDRk04dEtnOEhUYXFVaC0xSE9ESmdLOXVDZGtXekhEcXJ3Zw?oc=5",
    "source": "서울경제",
    "published": "2026-12-07T07:12:12+00:00"
-  },
-  {
-   "title": "美증시 23시간 거래 개막…\"가게 문 열었다고 손님 오나\"",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWNGU0FoMHNXX2Y5WW9sMWdIaEMxdkZ1VVZUUHFBbEc0VjNiamE3eDFiV3VSUUpKVzVMQW5KNUhGNHRHTk9rUnpFT0M4TWU0ZHZBUGxiS3BfZmZjUmhxV0FCQkNpSnhLenpUbWdiQ2lYR1NVcWl0eU82bTFaQi12NA?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-07T04:51:41+00:00"
-  },
-  {
-   "title": "미 증시 23시간 거래, 월가는 ’글쎄’…’리스크 관리·인력은?’",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2U0l2R3VyajRRTVlWVmZGeFpRZFkxNmZId29lbUN0Ynh3dnNiWGVMcFdtYURoejZwUlJJU1gyOXJ4VEMyRUFUc1hyb2F6c1VKc0FCUWx1Y1N4S1dUV2lBSV9fLVM2NE0?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-07T01:16:00+00:00"
   }
  ]
 }
