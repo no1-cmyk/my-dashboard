@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T07:55:36+00:00",
- "generatedAtKst": "2026-12-08T16:55:36+09:00",
+ "generatedAt": "2026-12-08T09:00:04+00:00",
+ "generatedAtKst": "2026-12-08T18:00:04+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -155,11 +155,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 50420.61,
+   "price": 50420.6,
    "prevClose": 50760.7891,
-   "change": -340.1791,
+   "change": -340.1891,
    "changePercent": -0.67,
-   "marketTime": 1796680103,
+   "marketTime": 1796677200,
    "dayHigh": 50905.92,
    "dayLow": 50322.21,
    "spark": [
@@ -190,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1321.44,
+   "price": 1320.38,
    "prevClose": 1315.91,
-   "change": 5.53,
-   "changePercent": 0.42,
-   "marketTime": 1796716530,
-   "dayHigh": 1322.22,
+   "change": 4.47,
+   "changePercent": 0.34,
+   "marketTime": 1796720404,
+   "dayHigh": 1324.47,
    "dayLow": 1311.58,
    "spark": [
     1362.7,
@@ -219,7 +219,7 @@
     1325.58,
     1316.39,
     1315.91,
-    1321.4399
+    1320.38
    ],
    "provider": "yahoo"
   },
@@ -616,12 +616,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47605.05,
+   "price": 47788.11,
    "prevClose": 47403.4336,
-   "change": 201.6164,
-   "changePercent": 0.425,
-   "marketTime": 1796716535,
-   "dayHigh": 47627.95,
+   "change": 384.6764,
+   "changePercent": 0.811,
+   "marketTime": 1796720405,
+   "dayHigh": 47763.582,
    "dayLow": 46555.207,
    "spark": [
     65305.0625,
@@ -647,17 +647,17 @@
     43018.3359,
     46408.9492,
     47403.4336,
-    47605.0508
+    47788.1094
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNmNzlPdjNscmlhTlJwbk1YU2ZITTkyREVpZjhMNm1NT3p3c2NMZ0tycDVzY2tkX2NhYUZoaThiMU4xUHhWQWNMU0o3RU1LbHVDVHJOdUxEWFRJUWNVbUR4cFJsYU9D0gFuQVVfeXFMTXVUdUhrZ1BCaGZPN2t4MzIxUUFkQktpWXF1MnhMODI3ejRFSmFoX0pCRjdwRVhBYi1vbXZGSlpvWFJtYnRlZ0pCd05paW1JMjBBSGtGRm5hM2kydFpOQVlHZ0xpTmI1RUFvZ0FlbFE?oc=5",
+   "title": "나스닥 23시간 거래, 한낮에도 서학개미 몰렸다…거래대금 30%↑",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13VC10WnhLWHN4ci1CYnktUElXbWRoVUVrN2pSZHpRb25qb192NEw2MkJRZWhRaHZMSWt0amhKNy1vMkg2eGZFb0h3M0NSZUNuMG56N1VFOWJ2NzUtRnl0OGl4NGNwb2Jr0gFuQVVfeXFMTmxkOS1EUWQxT3RhWXZDZ0MtWG9EcldlU29nMkZoMDE4eWl4Y3lETVRURlhvTENoVFVlX2k3RzFlMUtIeTJycDNzRXVkRlEydlVqSE5mNzVHSU9qWnFDWjg2YUJfVzU1MVBfakFENXc?oc=5",
    "source": "머니투데이",
-   "published": "2026-12-08T07:24:42+00:00"
+   "published": "2026-12-08T07:53:55+00:00"
   },
   {
    "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
