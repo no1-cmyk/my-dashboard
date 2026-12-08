@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T06:26:24+00:00",
- "generatedAtKst": "2026-12-08T15:26:24+09:00",
+ "generatedAt": "2026-12-08T07:55:36+00:00",
+ "generatedAtKst": "2026-12-08T16:55:36+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,12 +11,12 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5306.37,
+   "price": 5328.41,
    "prevClose": 5223.9399,
-   "change": 82.4301,
-   "changePercent": 1.578,
-   "marketTime": 1796709980,
-   "dayHigh": 5311.99,
+   "change": 104.4701,
+   "changePercent": 2.0,
+   "marketTime": 1796711440,
+   "dayHigh": 5328.41,
    "dayLow": 5105.98,
    "spark": [
     5018.8501,
@@ -40,7 +40,7 @@
     5518.27,
     5241.5498,
     5223.9399,
-    5306.3701
+    5328.4102
    ],
    "provider": "yahoo"
   },
@@ -48,12 +48,12 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 726.76,
+   "price": 729.53,
    "prevClose": 707.27,
-   "change": 19.49,
-   "changePercent": 2.756,
-   "marketTime": 1796709980,
-   "dayHigh": 726.76,
+   "change": 22.26,
+   "changePercent": 3.147,
+   "marketTime": 1796711560,
+   "dayHigh": 729.55,
    "dayLow": 690.22,
    "spark": [
     638.97,
@@ -77,7 +77,7 @@
     756.13,
     711.39,
     707.27,
-    726.76
+    729.53
    ],
    "provider": "yahoo"
   },
@@ -190,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1319.88,
+   "price": 1321.44,
    "prevClose": 1315.91,
-   "change": 3.97,
-   "changePercent": 0.302,
-   "marketTime": 1796711184,
-   "dayHigh": 1320.08,
+   "change": 5.53,
+   "changePercent": 0.42,
+   "marketTime": 1796716530,
+   "dayHigh": 1322.22,
    "dayLow": 1311.58,
    "spark": [
     1362.7,
@@ -219,7 +219,7 @@
     1325.58,
     1316.39,
     1315.91,
-    1319.88
+    1321.4399
    ],
    "provider": "yahoo"
   },
@@ -227,12 +227,12 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 186000.0,
+   "price": 187000.0,
    "prevClose": 185500.0,
-   "change": 500.0,
-   "changePercent": 0.27,
-   "marketTime": 1796709984,
-   "dayHigh": 186500.0,
+   "change": 1500.0,
+   "changePercent": 0.809,
+   "marketTime": 1796711419,
+   "dayHigh": 187000.0,
    "dayLow": 180300.0,
    "spark": [
     189900.0,
@@ -256,7 +256,7 @@
     201000.0,
     188800.0,
     185500.0,
-    186000.0
+    187000.0
    ],
    "provider": "yahoo"
   },
@@ -264,12 +264,12 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1258000.0,
+   "price": 1270000.0,
    "prevClose": 1234000.0,
-   "change": 24000.0,
-   "changePercent": 1.945,
-   "marketTime": 1796709984,
-   "dayHigh": 1264000.0,
+   "change": 36000.0,
+   "changePercent": 2.917,
+   "marketTime": 1796711412,
+   "dayHigh": 1270000.0,
    "dayLow": 1185000.0,
    "spark": [
     1136000.0,
@@ -293,7 +293,7 @@
     1337000.0,
     1253000.0,
     1234000.0,
-    1258000.0
+    1270000.0
    ],
    "provider": "yahoo"
   },
@@ -616,15 +616,14 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47550.97,
-   "prevClose": 46408.9492,
-   "change": 1142.0208,
-   "changePercent": 2.461,
-   "marketTime": 1796711179,
-   "dayHigh": 47602.96,
+   "price": 47605.05,
+   "prevClose": 47403.4336,
+   "change": 201.6164,
+   "changePercent": 0.425,
+   "marketTime": 1796716535,
+   "dayHigh": 47627.95,
    "dayLow": 46555.207,
    "spark": [
-    64128.0508,
     65305.0625,
     64855.8438,
     64893.9453,
@@ -647,17 +646,18 @@
     45358.2891,
     43018.3359,
     46408.9492,
-    47550.9688
+    47403.4336,
+    47605.0508
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVTROWThhSVQwbHdXZnpYd2FUNUZmYXlTUk9JTktYSHdBTDNab2JQUURhSWV5LUwxR1QtUkZ0WHNjT2ZfeVN6d0E5TExJMm1CSHZwQXROZU93czIwOHNwTmo3OXEySVFC0gFuQVVfeXFMTjZlcE5QMTZaeW1JaW91UzRkaFZmNHBSNFJVelZuS1RDenRfaFlLOWNDbGhWd05HY0ZwWmhvdERWbVBIUDhNalhkNUR3cjlud0ZDMmZ6NVhFMGlLYzVSRjYxTkRkOGMyd2dsV1lZT0E?oc=5",
+   "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNmNzlPdjNscmlhTlJwbk1YU2ZITTkyREVpZjhMNm1NT3p3c2NMZ0tycDVzY2tkX2NhYUZoaThiMU4xUHhWQWNMU0o3RU1LbHVDVHJOdUxEWFRJUWNVbUR4cFJsYU9D0gFuQVVfeXFMTXVUdUhrZ1BCaGZPN2t4MzIxUUFkQktpWXF1MnhMODI3ejRFSmFoX0pCRjdwRVhBYi1vbXZGSlpvWFJtYnRlZ0pCd05paW1JMjBBSGtGRm5hM2kydFpOQVlHZ0xpTmI1RUFvZ0FlbFE?oc=5",
    "source": "머니투데이",
-   "published": "2026-12-08T02:44:54+00:00"
+   "published": "2026-12-08T07:24:42+00:00"
   },
   {
    "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
