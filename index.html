@@ -178,6 +178,7 @@ main{padding:26px 0 40px;display:flex;flex-direction:column;gap:30px}
 .todo-field{display:flex;flex-direction:column;gap:4px;min-width:0}
 .todo-field > span{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.01em;padding-left:2px}
 .todo-field.grow{flex:1 1 220px}
+.todo-field.memo{flex:1 1 100%}
 .todo-field.date{flex:0 0 88px}
 .todo-field.kind{flex:0 0 84px}
 .todo-field input,.todo-field select{height:40px;width:100%;min-width:0;border:1px solid var(--line);border-radius:11px;
@@ -209,7 +210,11 @@ main{padding:26px 0 40px;display:flex;flex-direction:column;gap:30px}
 .todo-item .ov{flex:none;font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:99px;color:#b45309;
   background:color-mix(in srgb,var(--warn) 16%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 38%,var(--line))}
 [data-theme="dark"] .todo-item .ov{color:var(--warn)}
-.todo-item .tt{flex:1 1 auto;min-width:0;color:var(--text);line-height:1.4;overflow-wrap:anywhere}
+.todo-item .todo-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.todo-item .tt{flex:0 0 auto;min-width:0;color:var(--text);line-height:1.4;overflow-wrap:anywhere}
+.todo-item .tm{font-size:12px;line-height:1.45;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+.todo-item.has-memo{align-items:flex-start}
+.todo-item.has-memo .todo-cb,.todo-item.has-memo .tk,.todo-item.has-memo .td,.todo-item.has-memo .ov{margin-top:1px}
 .todo-item .tools{flex:none;display:flex;gap:2px;opacity:.5;transition:.15s}
 .todo-item:hover .tools,.todo-item:focus-within .tools{opacity:1}
 @media (hover:none){.todo-item .tools{opacity:.85}}
@@ -243,6 +248,7 @@ main{padding:26px 0 40px;display:flex;flex-direction:column;gap:30px}
 .todo-done-head b{color:var(--text2);font-variant-numeric:tabular-nums}
 .todo-done-list{margin-top:4px}
 .todo-done-list .todo-item{border-top-color:color-mix(in srgb,var(--line) 70%,transparent);font-size:13px}
+.todo-done-list .todo-item .tm{color:color-mix(in srgb,var(--muted) 88%,var(--card))}
 .todo-done-list .todo-item .tt{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px;
   text-decoration-color:color-mix(in srgb,var(--muted) 60%,transparent)}
 .todo-done-list .todo-item .tk{opacity:.7}
@@ -550,6 +556,9 @@ footer a{text-decoration:underline;text-underline-offset:2px}
           <input type="checkbox" id="todoDone"> 완료
         </label>
         <button class="btn primary todo-add" type="submit">추가</button>
+        <label class="todo-field memo"><span>메모 / 연락처 (선택)</span>
+          <input id="todoMemo" type="text" maxlength="200" placeholder="메모 · 담당자 연락처 (선택)" spellcheck="false" aria-label="메모 / 담당자 연락처 (선택)">
+        </label>
       </form>
       <p class="todo-status" id="todoStatus" aria-live="polite"></p>
       <ul class="todo-list" id="todoList"></ul>
@@ -1752,6 +1761,7 @@ const TODO_PATH   = "todos.json";
 const TODO_BRANCH = "main";
 const TODO_PAGE_DEFAULT = "4266620b-e046-81f9-bac7-f1c1bf9c0a6d"; /* 노션 2026년 연간계획 */
 const TODO_MAX_LEN = 200;
+const TODO_MEMO_MAX_LEN = 200;
 const todoState = { doc: null, sha: null, busy: false, queued: false, error: false, editingId: null, doneOpen: false };
 
 function todoYear(){ return Number(kstDateKey().slice(0, 4)); }
@@ -1808,8 +1818,9 @@ function todoNormalizeDoc(raw){
     if(!r || typeof r !== "object") continue;
     const text = String(r.text == null ? "" : r.text).trim().slice(0, TODO_MAX_LEN);
     if(!text) continue;
+    const memo = String(r.memo == null ? "" : r.memo).trim().slice(0, TODO_MEMO_MAX_LEN);
     const updatedAt = r.updatedAt || r.createdAt || nowIso();
-    items.push({
+    const item = {
       id: (typeof r.id === "string" && r.id) ? r.id : todoNewId(),
       kind: r.kind === "업무" ? "업무" : "개인",
       date: parseMD(r.date) || todayMD(),
@@ -1819,7 +1830,9 @@ function todoNormalizeDoc(raw){
       updatedAt: updatedAt,
       doneAt: r.done ? (r.doneAt || updatedAt) : null,
       deleted: !!r.deleted
-    });
+    };
+    if(memo) item.memo = memo;             /* 선택 필드 — 없으면 넣지 않는다 */
+    items.push(item);
   }
   return {
     year: year,
@@ -1894,10 +1907,21 @@ function todoRow(it, isDone){
     li.appendChild(ov);
   }
 
+  const main = document.createElement("div");
+  main.className = "todo-main";
   const tx = document.createElement("span");
   tx.className = "tt";
   tx.textContent = it.text;
-  li.appendChild(tx);
+  main.appendChild(tx);
+  const memo = String(it.memo == null ? "" : it.memo).trim();
+  if(memo){
+    li.classList.add("has-memo");
+    const tm = document.createElement("span");
+    tm.className = "tm";
+    tm.textContent = memo;              /* textContent = HTML 이스케이프 */
+    main.appendChild(tm);
+  }
+  li.appendChild(main);
 
   const tools = document.createElement("span");
   tools.className = "tools";
@@ -2037,6 +2061,16 @@ function todoEditRow(it){
   textInp.setAttribute("aria-label", "할 일");
   textField.appendChild(textInp);
 
+  const memoField = field("memo", "메모 / 연락처 (선택)");
+  const memoInp = document.createElement("input");
+  memoInp.type = "text";
+  memoInp.maxLength = TODO_MEMO_MAX_LEN;
+  memoInp.spellcheck = false;
+  memoInp.value = it.memo || "";
+  memoInp.placeholder = "담당자 연락처 · 참고 사항 (선택)";
+  memoInp.setAttribute("aria-label", "메모 / 담당자 연락처 (선택)");
+  memoField.appendChild(memoInp);
+
   const actions = document.createElement("div");
   actions.className = "todo-edit-actions";
   const cancel = document.createElement("button");
@@ -2055,7 +2089,7 @@ function todoEditRow(it){
   form.addEventListener("keydown", e => { if(e.key === "Escape"){ e.preventDefault(); close(); } });
   form.addEventListener("submit", e => {
     e.preventDefault();
-    todoSaveEdit(it.id, kindSel.value, dateInp.value, textInp.value);
+    todoSaveEdit(it.id, kindSel.value, dateInp.value, textInp.value, memoInp.value);
   });
   dateInp.addEventListener("blur", () => { const md = parseMD(dateInp.value); if(md) dateInp.value = md; });
 
@@ -2067,7 +2101,7 @@ function todoEditRow(it){
   return li;
 }
 
-async function todoSaveEdit(id, kind, rawDate, rawText){
+async function todoSaveEdit(id, kind, rawDate, rawText, rawMemo){
   const it = (todoState.doc.items || []).find(i => i.id === id);
   if(!it) return;
   const dateStr = String(rawDate == null ? "" : rawDate).trim();
@@ -2079,7 +2113,9 @@ async function todoSaveEdit(id, kind, rawDate, rawText){
   const nextKind = kind === "업무" ? "업무" : "개인";
   const nextDate = md || it.date || todayMD();
   const nextText = text.slice(0, TODO_MAX_LEN);
-  if(it.kind === nextKind && it.date === nextDate && it.text === nextText){
+  const nextMemo = String(rawMemo == null ? "" : rawMemo).trim().replace(/\s+/g, " ").slice(0, TODO_MEMO_MAX_LEN);
+  const curMemo = String(it.memo == null ? "" : it.memo).trim();
+  if(it.kind === nextKind && it.date === nextDate && it.text === nextText && curMemo === nextMemo){
     todoState.editingId = null;
     todoRender();
     return;                                  /* 바뀐 것이 없으면 그대로 둔다 */
@@ -2089,6 +2125,7 @@ async function todoSaveEdit(id, kind, rawDate, rawText){
   it.kind = nextKind;
   it.date = nextDate;
   it.text = nextText;
+  if(nextMemo) it.memo = nextMemo; else delete it.memo;
   it.updatedAt = now;
   todoState.doc.updatedAt = now;
   todoState.editingId = null;
@@ -2116,12 +2153,13 @@ async function todoDelete(id){
 async function todoAddItem(ev){
   if(ev) ev.preventDefault();
   if(!hasToken()){ toast(TOKEN_HELP); openSyncDialog(); return; }
-  const textEl = $("#todoText"), dateEl = $("#todoDate");
+  const textEl = $("#todoText"), dateEl = $("#todoDate"), memoEl = $("#todoMemo");
   const rawDate = dateEl.value.trim();
   const md = parseMD(rawDate);
   if(rawDate && !md){ toast("날짜는 MM/DD 형식으로 입력해 주세요"); dateEl.focus(); return; }
   const text = textEl.value.trim().replace(/\s+/g, " ");
   if(!text){ toast("할 일 항목을 입력해 주세요"); textEl.focus(); return; }
+  const memo = String(memoEl ? memoEl.value : "").trim().replace(/\s+/g, " ").slice(0, TODO_MEMO_MAX_LEN);
 
   const now = nowIso();
   const done = $("#todoDone").checked;
@@ -2136,11 +2174,13 @@ async function todoAddItem(ev){
     doneAt: done ? now : null,
     deleted: false
   };
+  if(memo) item.memo = memo;
   todoState.doc.items.push(item);
   todoState.doc.updatedAt = now;
 
   dateEl.value = item.date;
   textEl.value = "";
+  if(memoEl) memoEl.value = "";
   $("#todoDone").checked = false;
   todoSaveLocal();
   todoRender();
