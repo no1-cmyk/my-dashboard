@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T16:40:16+00:00",
- "generatedAtKst": "2026-12-10T01:40:16+09:00",
+ "generatedAt": "2026-12-09T18:15:29+00:00",
+ "generatedAtKst": "2026-12-10T03:15:29+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -16,8 +16,8 @@
    "change": 36.9401,
    "changePercent": 0.707,
    "marketTime": 1796814340,
-   "dayHigh": 5309.76,
-   "dayLow": 5227.81,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     5018.8501,
     5239.1299,
@@ -53,8 +53,8 @@
    "change": 17.36,
    "changePercent": 2.455,
    "marketTime": 1796814340,
-   "dayHigh": 735.4,
-   "dayLow": 715.51,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     638.97,
     667.61,
@@ -85,11 +85,11 @@
    "symbol": "^GSPC",
    "name": "S&P 500",
    "currency": "USD",
-   "price": 7259.04,
+   "price": 7237.26,
    "prevClose": 7257.0801,
-   "change": 1.9599,
-   "changePercent": 0.027,
-   "marketTime": 1796834415,
+   "change": -19.8201,
+   "changePercent": -0.273,
+   "marketTime": 1796840128,
    "dayHigh": 7287.51,
    "dayLow": 7230.92,
    "spark": [
@@ -114,7 +114,7 @@
     7297.0698,
     7222.54,
     7257.0801,
-    7259.04
+    7237.2598
    ],
    "provider": "yahoo"
   },
@@ -122,11 +122,11 @@
    "symbol": "^IXIC",
    "name": "나스닥",
    "currency": "USD",
-   "price": 24069.516,
+   "price": 23985.05,
    "prevClose": 24026.1094,
-   "change": 43.4066,
-   "changePercent": 0.181,
-   "marketTime": 1796834411,
+   "change": -41.0594,
+   "changePercent": -0.171,
+   "marketTime": 1796840127,
    "dayHigh": 24159.428,
    "dayLow": 23913.51,
    "spark": [
@@ -151,7 +151,7 @@
     24186.7793,
     23826.0391,
     24026.1094,
-    24069.5156
+    23985.0508
    ],
    "provider": "yahoo"
   },
@@ -159,11 +159,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 50714.98,
+   "price": 50615.29,
    "prevClose": 50738.8008,
-   "change": -23.8208,
-   "changePercent": -0.047,
-   "marketTime": 1796834416,
+   "change": -123.5108,
+   "changePercent": -0.243,
+   "marketTime": 1796840129,
    "dayHigh": 50979.72,
    "dayLow": 50575.17,
    "spark": [
@@ -188,7 +188,7 @@
     50760.7891,
     50420.6094,
     50738.8008,
-    50714.9805
+    50615.2891
    ],
    "provider": "yahoo"
   },
@@ -196,11 +196,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1318.58,
+   "price": 1320.06,
    "prevClose": 1311.71,
-   "change": 6.87,
-   "changePercent": 0.524,
-   "marketTime": 1796834411,
+   "change": 8.35,
+   "changePercent": 0.637,
+   "marketTime": 1796840126,
    "dayHigh": 1325.48,
    "dayLow": 1316.98,
    "spark": [
@@ -226,7 +226,7 @@
     1316.39,
     1315.91,
     1311.71,
-    1318.58
+    1320.0601
    ],
    "provider": "yahoo"
   },
@@ -239,8 +239,8 @@
    "change": -3100.0,
    "changePercent": -1.671,
    "marketTime": 1796797827,
-   "dayHigh": 184200.0,
-   "dayLow": 181200.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     189900.0,
     198900.0,
@@ -276,8 +276,8 @@
    "change": -5000.0,
    "changePercent": -0.405,
    "marketTime": 1796797827,
-   "dayHigh": 1255000.0,
-   "dayLow": 1226000.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     1136000.0,
     1212000.0,
@@ -308,13 +308,13 @@
    "symbol": "TSLA",
    "name": "테슬라",
    "currency": "USD",
-   "price": 356.319,
+   "price": 355.51,
    "prevClose": 364.7,
-   "change": -8.381,
-   "changePercent": -2.298,
-   "marketTime": 1796834416,
+   "change": -9.19,
+   "changePercent": -2.52,
+   "marketTime": 1796840126,
    "dayHigh": 361.2,
-   "dayLow": 355.66,
+   "dayLow": 354.66,
    "spark": [
     378.05,
     379.78,
@@ -337,7 +337,7 @@
     410.65,
     368.12,
     364.7,
-    356.3188
+    355.51
    ],
    "provider": "yahoo"
   },
@@ -345,11 +345,11 @@
    "symbol": "NVDA",
    "name": "엔비디아",
    "currency": "USD",
-   "price": 133.36,
+   "price": 132.215,
    "prevClose": 129.86,
-   "change": 3.5,
-   "changePercent": 2.695,
-   "marketTime": 1796834416,
+   "change": 2.355,
+   "changePercent": 1.813,
+   "marketTime": 1796840129,
    "dayHigh": 134.37,
    "dayLow": 129.71,
    "spark": [
@@ -374,7 +374,7 @@
     138.81,
     130.87,
     129.86,
-    133.3601
+    132.215
    ],
    "provider": "yahoo"
   },
@@ -382,13 +382,13 @@
    "symbol": "AAPL",
    "name": "애플",
    "currency": "USD",
-   "price": 352.348,
+   "price": 351.04,
    "prevClose": 354.05,
-   "change": -1.702,
-   "changePercent": -0.481,
-   "marketTime": 1796834416,
+   "change": -3.01,
+   "changePercent": -0.85,
+   "marketTime": 1796840129,
    "dayHigh": 353.845,
-   "dayLow": 351.17,
+   "dayLow": 350.71,
    "spark": [
     350.69,
     348.51,
@@ -411,7 +411,7 @@
     345.87,
     349.46,
     354.05,
-    352.3475
+    351.04
    ],
    "provider": "yahoo"
   },
@@ -419,13 +419,13 @@
    "symbol": "MSFT",
    "name": "마이크로소프트",
    "currency": "USD",
-   "price": 459.595,
+   "price": 458.635,
    "prevClose": 476.88,
-   "change": -17.285,
-   "changePercent": -3.625,
-   "marketTime": 1796834416,
+   "change": -18.245,
+   "changePercent": -3.826,
+   "marketTime": 1796840129,
    "dayHigh": 470.88,
-   "dayLow": 458.61,
+   "dayLow": 457.128,
    "spark": [
     545.18,
     533.16,
@@ -448,7 +448,7 @@
     450.0,
     458.57,
     476.88,
-    459.595
+    458.635
    ],
    "provider": "yahoo"
   },
@@ -456,13 +456,13 @@
    "symbol": "GOOGL",
    "name": "구글(알파벳)",
    "currency": "USD",
-   "price": 282.1,
+   "price": 281.2,
    "prevClose": 284.55,
-   "change": -2.45,
-   "changePercent": -0.861,
-   "marketTime": 1796834416,
+   "change": -3.35,
+   "changePercent": -1.177,
+   "marketTime": 1796840130,
    "dayHigh": 285.12,
-   "dayLow": 281.431,
+   "dayLow": 279.9,
    "spark": [
     288.15,
     287.38,
@@ -485,7 +485,7 @@
     285.39,
     287.75,
     284.55,
-    282.1
+    281.2
    ],
    "provider": "yahoo"
   },
@@ -493,11 +493,11 @@
    "symbol": "AMZN",
    "name": "아마존",
    "currency": "USD",
-   "price": 258.89,
+   "price": 258.565,
    "prevClose": 259.43,
-   "change": -0.54,
-   "changePercent": -0.208,
-   "marketTime": 1796834417,
+   "change": -0.865,
+   "changePercent": -0.333,
+   "marketTime": 1796840130,
    "dayHigh": 260.8,
    "dayLow": 257.86,
    "spark": [
@@ -522,7 +522,7 @@
     254.52,
     255.26,
     259.43,
-    258.89
+    258.565
    ],
    "provider": "yahoo"
   },
@@ -530,13 +530,13 @@
    "symbol": "META",
    "name": "메타",
    "currency": "USD",
-   "price": 649.175,
+   "price": 647.7,
    "prevClose": 660.62,
-   "change": -11.445,
-   "changePercent": -1.732,
-   "marketTime": 1796834417,
+   "change": -12.92,
+   "changePercent": -1.956,
+   "marketTime": 1796840128,
    "dayHigh": 662.64,
-   "dayLow": 648.08,
+   "dayLow": 644.53,
    "spark": [
     641.37,
     641.39,
@@ -559,7 +559,7 @@
     625.7,
     650.6,
     660.62,
-    649.175
+    647.7
    ],
    "provider": "yahoo"
   },
@@ -567,11 +567,11 @@
    "symbol": "TQQQ",
    "name": "TQQQ",
    "currency": "USD",
-   "price": 48.938,
+   "price": 48.425,
    "prevClose": 48.19,
-   "change": 0.748,
-   "changePercent": 1.552,
-   "marketTime": 1796834417,
+   "change": 0.235,
+   "changePercent": 0.488,
+   "marketTime": 1796840130,
    "dayHigh": 49.46,
    "dayLow": 47.492,
    "spark": [
@@ -596,7 +596,7 @@
     49.39,
     47.02,
     48.19,
-    48.9384
+    48.425
    ],
    "provider": "yahoo"
   },
@@ -604,11 +604,11 @@
    "symbol": "SOXL",
    "name": "SOXL",
    "currency": "USD",
-   "price": 35.057,
+   "price": 34.535,
    "prevClose": 32.65,
-   "change": 2.407,
-   "changePercent": 7.372,
-   "marketTime": 1796834418,
+   "change": 1.885,
+   "changePercent": 5.773,
+   "marketTime": 1796840131,
    "dayHigh": 35.658,
    "dayLow": 32.01,
    "spark": [
@@ -633,7 +633,7 @@
     38.2,
     33.36,
     32.65,
-    35.057
+    34.535
    ],
    "provider": "yahoo"
   },
@@ -641,12 +641,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 50773.68,
+   "price": 50849.86,
    "prevClose": 47297.5195,
-   "change": 3476.1605,
-   "changePercent": 7.35,
-   "marketTime": 1796834416,
-   "dayHigh": 50773.65,
+   "change": 3552.3405,
+   "changePercent": 7.511,
+   "marketTime": 1796840127,
+   "dayHigh": 50937.14,
    "dayLow": 46837.734,
    "spark": [
     64855.8438,
@@ -672,23 +672,29 @@
     46408.9492,
     47403.4336,
     47297.5195,
-    50773.6797
+    50849.8594
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "미국증시 나스닥100 '상승'..스페이스X·보안주 '활짝', 반도체주 '혼조'",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ERGdERnE1eEM1OW5VZGZSbUtjaWVSWElTaVRGTXE4WW9jWlMxVWNqZy1aVXZqUWNUQjFVMXBhTVVrTEd3eU9MeFN4LWVUQlYxUkRSTXBINGtmRkdibGYxSTRBa1ktNG9wOTZ0NXU4T0jSAXNBVV95cUxPZzAzNjNtZUVqam1ZVTNESWZWdTRzLUpxYmVSelFCTVhFbnZoUmNic19Qd0tOUGtfemNqc09tbHNzNElnc2Etcy1EVjZuVzI2VEtrX0tSUHdGalpRbzdORFBiUmFqM2toQU5Gb3AyRTFmaXA4?oc=5",
-   "source": "초이스경제",
-   "published": "2026-12-08T22:37:44+00:00"
+   "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-09T17:04:55+00:00"
   },
   {
-   "title": "미국증시, 빅테크 반등에도 테슬라 3.81% 하락",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44ZC02YVpsejRGYWNLblA0b29wSE1pTXQ4LWhlWkJUTmF0LWxqZHp0akR6N2xPOURYWlFuT3dZQ0JHS0gtaGZmWUNfb254Mm1yZk1PQWZXNm5oOG1pdXpnTFBxdUZqdkhFcVNEUHQ0ZVp6dw?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-08T14:39:40+00:00"
+   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-08T20:27:12+00:00"
+  },
+  {
+   "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vYlg5RnJzOF9HUHYyWF9uWUg4ZUVGb3pJNWxXQjRmQWo0QUhCR2RsMGpUcDVXY2Y1Y3h0cDM0NmtxV1ZyUlBTVGY0cTVJcjhRVG1RTQ?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-08T02:28:43+00:00"
   },
   {
    "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
@@ -703,28 +709,22 @@
    "published": "2026-12-07T21:39:21+00:00"
   },
   {
-   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
-   "source": "매일경제",
-   "published": "2026-08-02T07:00:00+00:00"
-  },
-  {
-   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-07-23T07:00:00+00:00"
-  },
-  {
-   "title": "서학개미 베팅 통했다…S&P 3배·나스닥 2배 수익률",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNUo4UWxhTk5SY0huSGNoM3NZWE90bHlFcS04X1VVOHhyOXhPOVNDbFVPaHJwemMyTFpzOFAwakdHdU5IS2VwWk4wMS02TXJ5WHo4QW56RHB5QQ?oc=5",
+   "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT1lucENNZkNZYWc2V09NVWhTcHkydHNMaF9GS2ZFb2JJZDNRVXlJSkdoNUJBTkVGY0I5R3BtbWhRcTRJQWxZZXM1TTJWWkdkMUt0NjI5QzY5QQ?oc=5",
    "source": "한국경제",
-   "published": "2025-09-17T07:00:00+00:00"
+   "published": "2026-12-07T10:46:31+00:00"
   },
   {
-   "title": "테슬라·구글 실적 우려 충격에 미국 증시 급락…나스닥 3.6%↓",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96c3Utb1k2THJNUXVBc1B4NVhtd2Y4N2U4bkZqY3l2Ql9BUlNkdHRUbWdCQnZGN2J3N3lqeFVlTWpYMGk2MUtyQkdQX0dVcjhsRW1GWnlXb0RpSGs?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2024-07-25T07:00:00+00:00"
+   "title": "[집중취재] 나스닥 '하루 23시간' 거래…서학개미 영향은?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ob0xyZUdZX1Jvbk5SRm5KczR3WEtSUGhGQklBblJrTDZTVHk4dUg2SVNJNXJMWno0OUpuejA0MmloY0FacUpvYUh0NURwdktCRHc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-07T08:17:23+00:00"
+  },
+  {
+   "title": "엔비디아 낮에도 사고판다…美 증시 23시간 거래에 아시아 긴장",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMWnJFTTBFSWR0SVYyTXQzRUlHbkJxSC1KTlBDbDQwWDMyTjk4RnpUWk1IUGlaWDIxNnBQZUMyRUlIUTBETTJOUVlMVk1DZERLUUHSAVNBVV95cUxNOWJtOXd3ZUEtdkJ1WjFGaGFTYkc0ZEo3T0ZOYmxsYTJ2czZsNldmbWNDRk04dEtnOEhUYXFVaC0xSE9ESmdLOXVDZGtXekhEcXJ3Zw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-07T07:12:12+00:00"
   }
  ]
 }
