@@ -1862,29 +1862,27 @@ document.addEventListener("visibilitychange", function(){
   }else{
     pull(false);
   }
-})();
 
-})();
-</script>
-
-<script>
-/* 임시 확인용 스텁 — 실제 데이터 아님 (확인 후 이 파일 삭제) */
-(function(){
+  /* 임시 확인용 스텁 — 실제 데이터 아님 (확인 후 이 파일 삭제) */
   var now = new Date().toISOString();
-  function mk(id, kind, date, text, memo, done){
+  function pv(id, kind, date, text, memo, done){
     var it = { id:id, kind:kind, date:date, text:text, done:!!done, createdAt:now, updatedAt:now, doneAt: done?now:null, deleted:false };
     if(memo) it.memo = memo;
     return it;
   }
   state.priv = { syncedAt: "12/10 08:30", todos: { items: [
-    mk("pv1","업무","12/10","국가산단 예타 관련 담당자 협의","기획재정부 사업심의과 044-215-0000 · 오전 통화",false),
-    mk("pv2","개인","12/11","동탄 집 주차 등록 문의","관리사무소 031-8003-0000 — 방문 전 오전에 연락하고 등록 서류 지참",false),
-    mk("pv3","업무","12/12","2026년 본예산 집행계획 제출","",false),
-    mk("pv4","개인","12/09","정기 건강검진 예약","진주 OO병원 055-000-0000 (오전 9시 이후)",true)
+    pv("pv1","업무","12/10","국가산단 예타 관련 담당자 협의","기획재정부 사업심의과 044-215-0000 · 오전 통화",false),
+    pv("pv2","개인","12/11","동탄 집 주차 등록 문의","관리사무소 031-8003-0000 — 방문 전 오전에 연락하고 등록 서류 지참",false),
+    pv("pv3","업무","12/12","2026년 본예산 집행계획 제출","",false),
+    pv("pv4","개인","12/09","정기 건강검진 예약","진주 OO병원 055-000-0000 (오전 9시 이후)",true)
   ] } };
   state.doneOpen = true;
   renderTodo();
 })();
+
+})();
 </script>
+
+
 </body>
 </html>
