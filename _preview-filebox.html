@@ -234,7 +234,9 @@ textarea{min-height:148px;resize:vertical;line-height:1.55}
 .fbtn.arm{background:color-mix(in srgb,var(--up) 12%,transparent);border-color:var(--up);color:var(--up)}
 .fbtn[disabled]{opacity:.55}
 .connok{display:flex;align-items:center;gap:8px;justify-content:space-between;font-size:13.5px;font-weight:650;color:var(--good)}
-.connok .who2{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;color:var(--text2);font-size:12.5px}
+.connok .who2{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-weight:600;color:var(--text2);font-size:12.5px;text-align:left}
+.connok .btn.sm{padding:6px 10px;font-size:12.5px}
 .conntip{font-size:12.5px;color:var(--text2);margin:0 0 8px;line-height:1.55}
 .crow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
 .lightbox{position:fixed;inset:0;z-index:60;background:rgba(8,11,17,.95);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
@@ -1393,11 +1395,9 @@ function renderConn(){
   var body = $("#connBody"), meta = $("#connMeta");
   if(fstate.configured){
     meta.textContent = "연결됨";
-    body.innerHTML = '<div class="connok"><span>✔ GitHub에 연결되어 있습니다</span></div>' +
-      '<div class="fmeta" style="margin-top:4px"><span>' + escapeHtml(GH_REPO_TXT) + '</span><span>·</span><span>' +
-      escapeHtml(fstate.login || "repo") + '</span></div>' +
-      '<div class="crow" style="margin-top:8px"><span></span><button type="button" class="btn sm" id="connOff">' +
-      (offArm ? "정말 해제?" : "연결 해제") + '</button></div>';
+    body.innerHTML = '<div class="connok"><span>✔ 연결됨</span>' +
+      '<span class="who2">' + escapeHtml(fstate.login || "no1-cmyk") + '</span>' +
+      '<button type="button" class="btn sm" id="connOff">' + (offArm ? "정말 해제?" : "해제") + '</button></div>';
     var off = $("#connOff");
     if(off) off.addEventListener("click", function(){
       if(!offArm){
@@ -1451,7 +1451,7 @@ function renderFiles(){
     var got = blobUrls[it.id];
     var save = got
       ? '<a class="fbtn save" href="' + got.url + '" download="' + escapeHtml(got.name) + '">저장</a>'
-      : '<button type="button" class="fbtn" data-act="get">' + (it.pending ? "보기" : "받기") + '</button>';
+      : '<button type="button" class="fbtn" data-act="get">받기</button>';
     var del = delArm === it.id
       ? '<button type="button" class="fbtn arm" data-act="del">확인</button>'
       : '<button type="button" class="fbtn" data-act="del">삭제</button>';
