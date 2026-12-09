@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T10:43:30+00:00",
- "generatedAtKst": "2026-12-09T19:43:30+09:00",
+ "generatedAt": "2026-12-09T12:31:47+00:00",
+ "generatedAtKst": "2026-12-09T21:31:47+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -15,7 +15,7 @@
    "prevClose": 5328.4102,
    "change": -67.5302,
    "changePercent": -1.267,
-   "marketTime": 1796797970,
+   "marketTime": 1796814340,
    "dayHigh": 5309.76,
    "dayLow": 5227.81,
    "spark": [
@@ -53,7 +53,7 @@
    "prevClose": 729.53,
    "change": -4.9,
    "changePercent": -0.672,
-   "marketTime": 1796797980,
+   "marketTime": 1796814340,
    "dayHigh": 735.4,
    "dayLow": 715.51,
    "spark": [
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1320.95,
+   "price": 1321.08,
    "prevClose": 1311.71,
-   "change": 9.24,
-   "changePercent": 0.704,
-   "marketTime": 1796813003,
+   "change": 9.37,
+   "changePercent": 0.714,
+   "marketTime": 1796819503,
    "dayHigh": 1325.48,
    "dayLow": 1316.98,
    "spark": [
@@ -225,7 +225,7 @@
     1316.39,
     1315.91,
     1311.71,
-    1320.95
+    1321.08
    ],
    "provider": "yahoo"
   },
@@ -633,12 +633,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 48549.14,
+   "price": 48898.65,
    "prevClose": 47297.5195,
-   "change": 1251.6205,
-   "changePercent": 2.646,
-   "marketTime": 1796813011,
-   "dayHigh": 48764.973,
+   "change": 1601.1305,
+   "changePercent": 3.385,
+   "marketTime": 1796819507,
+   "dayHigh": 48853.805,
    "dayLow": 46837.734,
    "spark": [
     64855.8438,
@@ -664,7 +664,7 @@
     46408.9492,
     47403.4336,
     47297.5195,
-    48549.1406
+    48898.6484
    ],
    "provider": "yahoo"
   }
@@ -701,6 +701,12 @@
    "published": "2026-12-07T21:39:21+00:00"
   },
   {
+   "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT1lucENNZkNZYWc2V09NVWhTcHkydHNMaF9GS2ZFb2JJZDNRVXlJSkdoNUJBTkVGY0I5R3BtbWhRcTRJQWxZZXM1TTJWWkdkMUt0NjI5QzY5QQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-07T10:46:31+00:00"
+  },
+  {
    "title": "[집중취재] 나스닥 '하루 23시간' 거래…서학개미 영향은?",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ob0xyZUdZX1Jvbk5SRm5KczR3WEtSUGhGQklBblJrTDZTVHk4dUg2SVNJNXJMWno0OUpuejA0MmloY0FacUpvYUh0NURwdktCRHc?oc=5",
    "source": "매일경제 마켓",
@@ -711,12 +717,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMWnJFTTBFSWR0SVYyTXQzRUlHbkJxSC1KTlBDbDQwWDMyTjk4RnpUWk1IUGlaWDIxNnBQZUMyRUlIUTBETTJOUVlMVk1DZERLUUHSAVNBVV95cUxNOWJtOXd3ZUEtdkJ1WjFGaGFTYkc0ZEo3T0ZOYmxsYTJ2czZsNldmbWNDRk04dEtnOEhUYXFVaC0xSE9ESmdLOXVDZGtXekhEcXJ3Zw?oc=5",
    "source": "서울경제",
    "published": "2026-12-07T07:12:12+00:00"
-  },
-  {
-   "title": "iM증권, 미국 주식 하루 23시간 거래 서비스 개시",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RaHNzemJXWW9TaGl5Q0VKc3lCSEJraDFJYi1iaFVyem1xRTU1X2l3c200TTM5V2hQY2o3S0g3WXBRbFA0bmgtRDFkb2s0M3AzU1U5bXpiQ2g5Zw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-07T05:21:41+00:00"
   }
  ]
 }
