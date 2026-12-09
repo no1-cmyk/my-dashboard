@@ -717,7 +717,10 @@ footer a{text-decoration:underline;text-underline-offset:2px}
         <h2>📋 게시판</h2>
         <p class="sub"><span class="dot" id="boardDot"></span><span>글 제목을 누르면 내용이 열립니다 · 아래 <b>글쓰기</b>로 새 글</span></p>
       </div>
-      <a class="btn primary" id="boardNew" href="board.html?new=1" title="새 글 쓰기">✏️ 글쓰기</a>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <a class="btn" id="filesLink" href="files.html" title="사진·파일함">📁 파일함</a>
+        <a class="btn primary" id="boardNew" href="board.html?new=1" title="새 글 쓰기">✏️ 글쓰기</a>
+      </div>
     </div>
     <div class="card board-panel">
       <ul class="board-list" id="boardList"></ul>
