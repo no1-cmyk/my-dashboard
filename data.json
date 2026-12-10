@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T21:49:28+00:00",
- "generatedAtKst": "2026-12-11T06:49:28+09:00",
+ "generatedAt": "2026-12-10T23:12:03+00:00",
+ "generatedAtKst": "2026-12-11T08:12:03+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -125,7 +125,7 @@
    "prevClose": 24063.3809,
    "change": -729.0409,
    "changePercent": -3.03,
-   "marketTime": 1796939365,
+   "marketTime": 1796940959,
    "dayHigh": 24194.922,
    "dayLow": 23303.293,
    "spark": [
@@ -193,13 +193,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1330.1,
+   "price": 1327.54,
    "prevClose": 1317.26,
-   "change": 12.84,
-   "changePercent": 0.975,
-   "marketTime": 1796939360,
-   "dayHigh": 1332.08,
-   "dayLow": 1315.58,
+   "change": 10.28,
+   "changePercent": 0.78,
+   "marketTime": 1796944135,
+   "dayHigh": 1329.39,
+   "dayLow": 1327.54,
    "spark": [
     1343.84,
     1341.91,
@@ -223,7 +223,7 @@
     1315.91,
     1311.71,
     1317.26,
-    1330.1
+    1327.54
    ],
    "provider": "yahoo"
   },
@@ -631,13 +631,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47355.15,
+   "price": 47127.15,
    "prevClose": 50420.1289,
-   "change": -3064.9789,
-   "changePercent": -6.079,
-   "marketTime": 1796939368,
+   "change": -3292.9789,
+   "changePercent": -6.531,
+   "marketTime": 1796944321,
    "dayHigh": 50426.25,
-   "dayLow": 47209.37,
+   "dayLow": 46940.145,
    "spark": [
     64893.9453,
     62987.2656,
@@ -662,17 +662,23 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    47355.1484
+    47127.1484
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "미국 vs 한국, 어디 주식 사야할까…\"분산 효과 높이려면 '미국'\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ0RGMURET180RUxaeTg1aUVqcGJ5NG54ZS0yMTE5OU5yTHNGcElndFVGMVlsTVRKNVA3NEg1U25PeWxJVFY0VUNBSTZ0LWdyNklnbndrV0pEQQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-10T22:32:40+00:00"
+  },
+  {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
-   "published": "2026-12-10T21:03:53+00:00"
+   "published": "2026-12-10T20:00:00+00:00"
   },
   {
    "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
@@ -709,12 +715,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
    "source": "아시아경제",
    "published": "2026-12-07T21:47:42+00:00"
-  },
-  {
-   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-07T21:39:21+00:00"
   }
  ]
 }
