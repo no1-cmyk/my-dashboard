@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T07:47:23+00:00",
- "generatedAtKst": "2026-12-10T16:47:23+09:00",
+ "generatedAt": "2026-12-10T09:58:57+00:00",
+ "generatedAtKst": "2026-12-10T18:58:57+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,12 +195,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1320.08,
+   "price": 1321.21,
    "prevClose": 1317.26,
-   "change": 2.82,
-   "changePercent": 0.214,
-   "marketTime": 1796888840,
-   "dayHigh": 1321.88,
+   "change": 3.95,
+   "changePercent": 0.3,
+   "marketTime": 1796896718,
+   "dayHigh": 1321.94,
    "dayLow": 1315.58,
    "spark": [
     1343.84,
@@ -225,7 +225,7 @@
     1315.91,
     1311.71,
     1317.26,
-    1320.08
+    1321.21
    ],
    "provider": "yahoo"
   },
@@ -633,13 +633,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 48530.33,
+   "price": 47703.68,
    "prevClose": 50420.1289,
-   "change": -1889.7989,
-   "changePercent": -3.748,
-   "marketTime": 1796888839,
+   "change": -2716.4489,
+   "changePercent": -5.388,
+   "marketTime": 1796896641,
    "dayHigh": 50426.25,
-   "dayLow": 48454.176,
+   "dayLow": 47498.36,
    "spark": [
     64893.9453,
     62987.2656,
@@ -664,12 +664,24 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    48530.3281
+    47703.6797
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "‘정말 모르겠네’ 코스피 왜 오르는거야?…미국 고금리 악재였는데, “불확실성 해소 무게” [투자360]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yaEhWMm93VTJOVzJncEJpTjJRbzF4aFRfZ2JwUU14d1Exa19nai0xY2U4bWRReURtTDFLd3lNRFlhdUZVRzVMOU1vcHpWcmdkckpMV1J3?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-10T09:40:00+00:00"
+  },
+  {
+   "title": "매파적 연준 버텼지만 …\"금리 인상 2번이면 증시 20% 급락?\"[오미주]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83UXVkYlNlTk9RNVdFZDZLeF85MXpiaHZHck0wdGc2OElPTzJWYmFwMTdSV2dpM0ZsQWN0YzIzMTVFV1o3cGQxR0pZc2hidmczUVNNUjF4eGMtYWNkeHE4NFZZZ1lPMzAy?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-10T08:36:35+00:00"
+  },
   {
    "title": "\"주가등락에 집중안해\"…워시, '연준 풋' 월가 기대에 찬물",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2U1ZIblczYm1VcTRNSzFSMXpLVXhySVJfcWZ4RXE1NElpNnVxS1d0VXVmakM0YUl2NnphSmcxcDZicWRYcU9zTk56TThaWmw3UWVzY3BHWU1BaHk4NkpmMHdQV1I0YlpWaVMzZHRHY1o5N3l3?oc=5",
@@ -683,10 +695,10 @@
    "published": "2026-12-10T03:06:43+00:00"
   },
   {
-   "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-10T02:16:24+00:00"
+   "title": "하나증권 美증시 23시간 거래 도입, 유동성 분산 의미하지 않아",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raU1Jd1FOU3N4VkNvYW1HaWpWNUk5b0dGd3U5NWlpb2ttMnhrODNDLTItdjk1SU05N1dqSFdBMllJZFhDWmZRTGRaV1BlQXhMTGtr0gFYQVVfeXFMT2RJV25MWng5UTBnaE5FX1dlWTRKRDc5aE83VlBES0FZM0lJYV84RFRKNUVKWGcyMkNhc3pzdzQ1bGUxSXFYRFI0eGs0N0JSRE50azByeGIwWg?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-10T01:09:00+00:00"
   },
   {
    "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
@@ -705,18 +717,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
    "source": "뉴시스",
    "published": "2026-12-07T21:39:21+00:00"
-  },
-  {
-   "title": "나스닥 1.5%↓…\"AI 악재 끝없다\" vs \"포기 이르다\" 갈린 월가[월스트리트in]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2xTeUZra3hjZWJXVmZNd0toSmRlQW5Za3NvMlAxeHFHRnY0Ymc0bFB2N3hjYWgwTF9fVTc3bndWX0VEOTlCTmd1OXFEUWNkVlZLWGdYN2FwdmlqVm5qbFZIbXMxT1RJR1ZnSzNoUlRLVmZRZWtIcFZTT1JDUHptcQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-07T21:34:05+00:00"
-  },
-  {
-   "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT1lucENNZkNZYWc2V09NVWhTcHkydHNMaF9GS2ZFb2JJZDNRVXlJSkdoNUJBTkVGY0I5R3BtbWhRcTRJQWxZZXM1TTJWWkdkMUt0NjI5QzY5QQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-07T10:46:31+00:00"
   }
  ]
 }
