@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T05:39:13+00:00",
- "generatedAtKst": "2026-12-10T14:39:13+09:00",
+ "generatedAt": "2026-12-10T07:47:23+00:00",
+ "generatedAtKst": "2026-12-10T16:47:23+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5360.74,
+   "price": 5351.09,
    "prevClose": 5260.8799,
-   "change": 99.8601,
-   "changePercent": 1.898,
-   "marketTime": 1796879950,
+   "change": 90.2101,
+   "changePercent": 1.715,
+   "marketTime": 1796884370,
    "dayHigh": 5445.97,
    "dayLow": 5292.49,
    "spark": [
@@ -41,7 +41,7 @@
     5223.9399,
     5328.4102,
     5260.8799,
-    5360.7402
+    5351.0898
    ],
    "provider": "yahoo"
   },
@@ -49,11 +49,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 733.01,
+   "price": 733.78,
    "prevClose": 724.63,
-   "change": 8.38,
-   "changePercent": 1.156,
-   "marketTime": 1796879950,
+   "change": 9.15,
+   "changePercent": 1.263,
+   "marketTime": 1796884360,
    "dayHigh": 746.43,
    "dayLow": 721.36,
    "spark": [
@@ -79,7 +79,7 @@
     707.27,
     729.53,
     724.63,
-    733.01
+    733.78
    ],
    "provider": "yahoo"
   },
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1320.88,
+   "price": 1320.08,
    "prevClose": 1317.26,
-   "change": 3.62,
-   "changePercent": 0.275,
-   "marketTime": 1796881148,
+   "change": 2.82,
+   "changePercent": 0.214,
+   "marketTime": 1796888840,
    "dayHigh": 1321.88,
    "dayLow": 1315.58,
    "spark": [
@@ -225,7 +225,7 @@
     1315.91,
     1311.71,
     1317.26,
-    1320.88
+    1320.08
    ],
    "provider": "yahoo"
   },
@@ -233,11 +233,11 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 187300.0,
+   "price": 186900.0,
    "prevClose": 182400.0,
-   "change": 4900.0,
-   "changePercent": 2.686,
-   "marketTime": 1796879953,
+   "change": 4500.0,
+   "changePercent": 2.467,
+   "marketTime": 1796884210,
    "dayHigh": 191700.0,
    "dayLow": 184100.0,
    "spark": [
@@ -263,7 +263,7 @@
     185500.0,
     187000.0,
     182400.0,
-    187300.0
+    186900.0
    ],
    "provider": "yahoo"
   },
@@ -271,11 +271,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1279000.0,
+   "price": 1268000.0,
    "prevClose": 1229000.0,
-   "change": 50000.0,
-   "changePercent": 4.068,
-   "marketTime": 1796879952,
+   "change": 39000.0,
+   "changePercent": 3.173,
+   "marketTime": 1796884210,
    "dayHigh": 1312000.0,
    "dayLow": 1250000.0,
    "spark": [
@@ -301,7 +301,7 @@
     1234000.0,
     1270000.0,
     1229000.0,
-    1279000.0
+    1268000.0
    ],
    "provider": "yahoo"
   },
@@ -315,7 +315,7 @@
    "changePercent": -4.299,
    "marketTime": 1796850000,
    "dayHigh": 361.2,
-   "dayLow": 348.18,
+   "dayLow": 348.17,
    "spark": [
     379.78,
     390.84,
@@ -633,15 +633,14 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 48608.91,
-   "prevClose": 47297.5195,
-   "change": 1311.3905,
-   "changePercent": 2.773,
-   "marketTime": 1796881149,
+   "price": 48530.33,
+   "prevClose": 50420.1289,
+   "change": -1889.7989,
+   "changePercent": -3.748,
+   "marketTime": 1796888839,
    "dayHigh": 50426.25,
-   "dayLow": 48549.42,
+   "dayLow": 48454.176,
    "spark": [
-    64855.8438,
     64893.9453,
     62987.2656,
     61901.8203,
@@ -664,12 +663,19 @@
     46408.9492,
     47403.4336,
     47297.5195,
-    48608.9102
+    50420.1289,
+    48530.3281
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "\"주가등락에 집중안해\"…워시, '연준 풋' 월가 기대에 찬물",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2U1ZIblczYm1VcTRNSzFSMXpLVXhySVJfcWZ4RXE1NElpNnVxS1d0VXVmakM0YUl2NnphSmcxcDZicWRYcU9zTk56TThaWmw3UWVzY3BHWU1BaHk4NkpmMHdQV1I0YlpWaVMzZHRHY1o5N3l3?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-10T06:34:44+00:00"
+  },
   {
    "title": "도쿄증권거래소도 거래시간 연장 논의…\"미국은 23시간\"",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqc1o2a1hReEsxWWZEVWRUM2hESW1qLUd5aEI4d2JQbU9hcW8tdTZ3dEgwS3QxQVpKQ3JMeUF0NnNXUERLcTFNZGdydGtmWkpNZ2pENTRNcjBuTzTSAWBBVV95cUxQT0xCaUNfdWNmeS0wT1R3bDFFcFhPc2RmZm1ndzlNT2ZqOENqYy1IUVlDQnlPcXQzb01QM0RBbTJZYjRHc1hrNE43Y3lVb3RKWS1GdkxzSUM3YlNfYzRYRE0?oc=5",
@@ -681,12 +687,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
    "source": "머니투데이",
    "published": "2026-12-10T02:16:24+00:00"
-  },
-  {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-08T20:27:12+00:00"
   },
   {
    "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
@@ -707,16 +707,16 @@
    "published": "2026-12-07T21:39:21+00:00"
   },
   {
+   "title": "나스닥 1.5%↓…\"AI 악재 끝없다\" vs \"포기 이르다\" 갈린 월가[월스트리트in]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2xTeUZra3hjZWJXVmZNd0toSmRlQW5Za3NvMlAxeHFHRnY0Ymc0bFB2N3hjYWgwTF9fVTc3bndWX0VEOTlCTmd1OXFEUWNkVlZLWGdYN2FwdmlqVm5qbFZIbXMxT1RJR1ZnSzNoUlRLVmZRZWtIcFZTT1JDUHptcQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-07T21:34:05+00:00"
+  },
+  {
    "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT1lucENNZkNZYWc2V09NVWhTcHkydHNMaF9GS2ZFb2JJZDNRVXlJSkdoNUJBTkVGY0I5R3BtbWhRcTRJQWxZZXM1TTJWWkdkMUt0NjI5QzY5QQ?oc=5",
    "source": "한국경제",
    "published": "2026-12-07T10:46:31+00:00"
-  },
-  {
-   "title": "[집중취재] 나스닥 '하루 23시간' 거래…서학개미 영향은?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ob0xyZUdZX1Jvbk5SRm5KczR3WEtSUGhGQklBblJrTDZTVHk4dUg2SVNJNXJMWno0OUpuejA0MmloY0FacUpvYUh0NURwdktCRHc?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-07T08:17:23+00:00"
   }
  ]
 }
