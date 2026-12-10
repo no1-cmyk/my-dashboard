@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T11:44:59+00:00",
- "generatedAtKst": "2026-12-10T20:44:59+09:00",
+ "generatedAt": "2026-12-10T13:37:17+00:00",
+ "generatedAtKst": "2026-12-10T22:37:17+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,12 +195,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1321.54,
+   "price": 1322.15,
    "prevClose": 1317.26,
-   "change": 4.28,
-   "changePercent": 0.325,
-   "marketTime": 1796903092,
-   "dayHigh": 1322.08,
+   "change": 4.89,
+   "changePercent": 0.371,
+   "marketTime": 1796909835,
+   "dayHigh": 1323.08,
    "dayLow": 1315.58,
    "spark": [
     1343.84,
@@ -225,7 +225,7 @@
     1315.91,
     1311.71,
     1317.26,
-    1321.54
+    1322.15
    ],
    "provider": "yahoo"
   },
@@ -315,7 +315,7 @@
    "changePercent": -4.299,
    "marketTime": 1796850000,
    "dayHigh": 361.2,
-   "dayLow": 348.17,
+   "dayLow": 348.18,
    "spark": [
     379.78,
     390.84,
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 48148.17,
+   "price": 48136.28,
    "prevClose": 50420.1289,
-   "change": -2271.9589,
-   "changePercent": -4.506,
-   "marketTime": 1796903096,
+   "change": -2283.8489,
+   "changePercent": -4.53,
+   "marketTime": 1796909837,
    "dayHigh": 50426.25,
    "dayLow": 47498.36,
    "spark": [
@@ -664,17 +664,17 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    48148.1719
+    48136.2812
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "‘정말 모르겠네’ 코스피 왜 오르는거야?…미국 고금리 악재였는데, “불확실성 해소 무게” [투자360]",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yaEhWMm93VTJOVzJncEJpTjJRbzF4aFRfZ2JwUU14d1Exa19nai0xY2U4bWRReURtTDFLd3lNRFlhdUZVRzVMOU1vcHpWcmdkckpMV1J3?oc=5",
+   "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GQzJ4MmJyZHlVd3F0NksxQlg1bmFRNkJnZ3NkV2lqSkJ4RXNfNkE5YkNDMndiYnpZaVdQVUVSR2dYT3YwdEFiMWhVRHQtY1JrLTdhTlhR?oc=5",
    "source": "헤럴드경제",
-   "published": "2026-12-10T09:40:00+00:00"
+   "published": "2026-12-10T11:57:35+00:00"
   },
   {
    "title": "매파적 연준 버텼지만 …\"금리 인상 2번이면 증시 20% 급락?\"[오미주]",
