@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T10:38:44+00:00",
- "generatedAtKst": "2026-12-11T19:38:44+09:00",
+ "generatedAt": "2026-12-11T12:21:00+00:00",
+ "generatedAtKst": "2026-12-11T21:21:00+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -15,7 +15,7 @@
    "prevClose": 5351.0898,
    "change": -286.7698,
    "changePercent": -5.359,
-   "marketTime": 1796970750,
+   "marketTime": 1796987140,
    "dayHigh": 5192.66,
    "dayLow": 5064.08,
    "spark": [
@@ -53,7 +53,7 @@
    "prevClose": 733.78,
    "change": -25.9,
    "changePercent": -3.53,
-   "marketTime": 1796970780,
+   "marketTime": 1796987140,
    "dayHigh": 721.08,
    "dayLow": 702.59,
    "spark": [
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1324.55,
+   "price": 1323.54,
    "prevClose": 1317.1,
-   "change": 7.45,
-   "changePercent": 0.566,
-   "marketTime": 1796985521,
+   "change": 6.44,
+   "changePercent": 0.489,
+   "marketTime": 1796991652,
    "dayHigh": 1335.18,
    "dayLow": 1320.98,
    "spark": [
@@ -225,7 +225,7 @@
     1311.71,
     1317.26,
     1317.1,
-    1324.55
+    1323.54
    ],
    "provider": "yahoo"
   },
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46727.89,
+   "price": 46831.3,
    "prevClose": 46876.6289,
-   "change": -148.7389,
-   "changePercent": -0.317,
-   "marketTime": 1796985520,
+   "change": -45.3289,
+   "changePercent": -0.097,
+   "marketTime": 1796991657,
    "dayHigh": 47393.344,
    "dayLow": 46239.51,
    "spark": [
@@ -664,18 +664,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46727.8906
+    46831.3008
    ],
    "provider": "yahoo"
   }
  },
  "news": [
-  {
-   "title": "연준 의장 \"증시 크게 신경 안 써\"…이튿날 3% 급락, 트럼프 \"금리정책 미쳤다\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFRUdqTUUxZnZwYldwZV9SdnlYeDdWVUdXNGxNQnI0d3hmVkg3T3hjdExRRzZ6c241NG9aeGlHODJRa243Z0lTMWx1d0xVUmZuNWh4R2s0ZEN3NTJCNmxfWdIBeEFVX3lxTE83SHI3VmJrZ3ZSQWxPbHd6VzBRSGJYcjZyOUlwWm1fOE1HZFd6MkFYeEJSakJFckdoYnphV21COHhsTVhjbG5ZbkJSRFNBTVhGSm8tQVJfOGZfVXM3cDN4MGFET3VSOFExRjlSQ044WXN1MjVDZEdXcQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-11T06:13:09+00:00"
-  },
   {
    "title": "미국 주식 급락에 월가 조언 \"단기 투자자들 현금 늘려라\"",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1ckEzVEtETVU4d3ZmLU82OGZwNC1OUm0xRm01XzJ4Y2ZRZmpRd2pJU3p0MGR4SUU5WG84eWh4RGdES2xtSVFaWnRVN1NnRjFaRExSeVRCUnV4Xy1PQk1lbjVjWkJZUGZM0gFuQVVfeXFMTVk3Ynd5R1JzRVgxdE1ielFCb2xRd2dwNGpkU1NNcWtmZ0plaUxZQTZpMFFRVlpkWFF3WVZKSlNEak9vYVVYWE5KczFfT1NCREVlRjZlWnhTLVpRWEhXX3VDTGNJbzZOaW5zRC15elE?oc=5",
@@ -707,16 +701,22 @@
    "published": "2026-12-10T20:00:00+00:00"
   },
   {
-   "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GQzJ4MmJyZHlVd3F0NksxQlg1bmFRNkJnZ3NkV2lqSkJ4RXNfNkE5YkNDMndiYnpZaVdQVUVSR2dYT3YwdEFiMWhVRHQtY1JrLTdhTlhR?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-10T11:57:35+00:00"
-  },
-  {
    "title": "하나증권 美증시 23시간 거래 도입, 유동성 분산 의미하지 않아",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raU1Jd1FOU3N4VkNvYW1HaWpWNUk5b0dGd3U5NWlpb2ttMnhrODNDLTItdjk1SU05N1dqSFdBMllJZFhDWmZRTGRaV1BlQXhMTGtr0gFYQVVfeXFMT2RJV25MWng5UTBnaE5FX1dlWTRKRDc5aE83VlBES0FZM0lJYV84RFRKNUVKWGcyMkNhc3pzdzQ1bGUxSXFYRFI0eGs0N0JSRE50azByeGIwWg?oc=5",
    "source": "SBS Biz",
    "published": "2026-12-10T01:09:00+00:00"
+  },
+  {
+   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-08T20:27:00+00:00"
+  },
+  {
+   "title": "미국 주식 '23시간' 개장...한국 투자자 영향은? [자막뉴스]",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWEczNUtuTGQzUHB6UHFXZmtmdWR0d3o4dXZHSEtwQUZMSDd3X2R3OUlfVnV6VHM4NGlCbm56WEpGZDRoSk5kakhZcW5ZaTBSN3otaERnTkVPUHJLN2wwbzJuVFJjYUNzaGhKWDhnS3lLM2ZZQ0E?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T01:32:00+00:00"
   }
  ]
 }
