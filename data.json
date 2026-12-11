@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T04:36:41+00:00",
- "generatedAtKst": "2026-12-11T13:36:41+09:00",
+ "generatedAt": "2026-12-11T06:34:02+00:00",
+ "generatedAtKst": "2026-12-11T15:34:02+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5117.21,
+   "price": 5071.94,
    "prevClose": 5351.0898,
-   "change": -233.8798,
-   "changePercent": -4.371,
-   "marketTime": 1796962590,
+   "change": -279.1498,
+   "changePercent": -5.217,
+   "marketTime": 1796969640,
    "dayHigh": 5192.66,
-   "dayLow": 5095.62,
+   "dayLow": 5069.97,
    "spark": [
     5375.3599,
     5342.73,
@@ -41,7 +41,7 @@
     5328.4102,
     5260.8799,
     5351.0898,
-    5117.21
+    5071.9399
    ],
    "provider": "yahoo"
   },
@@ -49,11 +49,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 713.26,
+   "price": 708.47,
    "prevClose": 733.78,
-   "change": -20.52,
-   "changePercent": -2.796,
-   "marketTime": 1796962600,
+   "change": -25.31,
+   "changePercent": -3.449,
+   "marketTime": 1796969640,
    "dayHigh": 721.08,
    "dayLow": 702.59,
    "spark": [
@@ -79,7 +79,7 @@
     729.53,
     724.63,
     733.78,
-    713.26
+    708.47
    ],
    "provider": "yahoo"
   },
@@ -91,7 +91,7 @@
    "prevClose": 7258.0698,
    "change": -211.4998,
    "changePercent": -2.914,
-   "marketTime": 1796936400,
+   "marketTime": 1796938007,
    "dayHigh": 7266.13,
    "dayLow": 7038.67,
    "spark": [
@@ -159,11 +159,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 49148.6,
+   "price": 49148.59,
    "prevClose": 50735.1719,
-   "change": -1586.5719,
+   "change": -1586.5819,
    "changePercent": -3.127,
-   "marketTime": 1796936400,
+   "marketTime": 1796938274,
    "dayHigh": 50480.35,
    "dayLow": 49106.27,
    "spark": [
@@ -187,7 +187,7 @@
     50420.6094,
     50738.8008,
     50735.1719,
-    49148.6016
+    49148.5898
    ],
    "provider": "yahoo"
   },
@@ -195,13 +195,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1331.68,
+   "price": 1327.43,
    "prevClose": 1317.1,
-   "change": 14.58,
-   "changePercent": 1.107,
-   "marketTime": 1796963800,
+   "change": 10.33,
+   "changePercent": 0.784,
+   "marketTime": 1796970838,
    "dayHigh": 1335.18,
-   "dayLow": 1327.32,
+   "dayLow": 1326.68,
    "spark": [
     1341.91,
     1336.26,
@@ -225,7 +225,7 @@
     1311.71,
     1317.26,
     1317.1,
-    1331.6801
+    1327.4301
    ],
    "provider": "yahoo"
   },
@@ -233,11 +233,11 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 177200.0,
+   "price": 176400.0,
    "prevClose": 186900.0,
-   "change": -9700.0,
-   "changePercent": -5.19,
-   "marketTime": 1796962601,
+   "change": -10500.0,
+   "changePercent": -5.618,
+   "marketTime": 1796969642,
    "dayHigh": 179300.0,
    "dayLow": 176100.0,
    "spark": [
@@ -263,7 +263,7 @@
     187000.0,
     182400.0,
     186900.0,
-    177200.0
+    176400.0
    ],
    "provider": "yahoo"
   },
@@ -271,13 +271,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1177000.0,
+   "price": 1165000.0,
    "prevClose": 1268000.0,
-   "change": -91000.0,
-   "changePercent": -7.177,
-   "marketTime": 1796962601,
+   "change": -103000.0,
+   "changePercent": -8.123,
+   "marketTime": 1796969642,
    "dayHigh": 1198000.0,
-   "dayLow": 1169000.0,
+   "dayLow": 1165000.0,
    "spark": [
     1277000.0,
     1254000.0,
@@ -301,7 +301,7 @@
     1270000.0,
     1229000.0,
     1268000.0,
-    1177000.0
+    1165000.0
    ],
    "provider": "yahoo"
   },
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46907.38,
+   "price": 46711.43,
    "prevClose": 50420.1289,
-   "change": -3512.7489,
-   "changePercent": -6.967,
-   "marketTime": 1796963797,
+   "change": -3708.6989,
+   "changePercent": -7.356,
+   "marketTime": 1796970839,
    "dayHigh": 47393.344,
    "dayLow": 46462.082,
    "spark": [
@@ -664,7 +664,7 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    46907.3789
+    46711.4297
    ],
    "provider": "yahoo"
   }
@@ -677,8 +677,14 @@
    "published": "2026-12-11T03:40:39+00:00"
   },
   {
+   "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMlFidkVObk0ydUU5MXI4OEJHQzRwZGJLNjZFTWsyMTd0Wm85a0pCLURyWlpFa0N2R0JBdmdtOExTZFE1RFlvR3JsaTM0SVA4SkE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-11T00:05:21+00:00"
+  },
+  {
    "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53aU12ZTRlT1gzVnV2QzZGT0JfZG8zSnhrTXdUbG1weGFtdDNTOFM1RUgtNnhlMENVOVR0Y2cwM1RVQ0hQazgzQVd5Rzd6UWcxZEw1NXZudHVEQ0HSAWBBVV95cUxQNTdIRFNUU1djTEtqVHJTMTRTeWV4NklqQ1FEU1lOMGFXSWJ1MXhZamI1dWdMbkN4ZEJqeS1rdkNOQzdidi1CZDFkRXVNS290WE4xamNMMTZBNVZKSzN4Rkw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1N0hEU1RTV2NMS2pUclMxNFN5ZXg2SWpDUURTWU4wYVdJYnUxeFlqYjV1Z0xuQ3hkQmp5LWt2Q05DN2J2LUJkMWRFdU1Lb3RYTjFqY0wxNkE1VkpLM3hGTNIBYEFVX3lxTFA1N0hEU1RTV2NMS2pUclMxNFN5ZXg2SWpDUURTWU4wYVdJYnUxeFlqYjV1Z0xuQ3hkQmp5LWt2Q05DN2J2LUJkMWRFdU1Lb3RYTjFqY0wxNkE1VkpLM3hGTA?oc=5",
    "source": "연합뉴스",
    "published": "2026-12-10T22:56:49+00:00"
   },
@@ -689,22 +695,10 @@
    "published": "2026-12-10T22:32:40+00:00"
   },
   {
-   "title": "나스닥, 내년 2분기 '상장사 동의 전제' 토큰화주식 전용시장 개설",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUJWVmdJTHJ3S0VLeWtrdFFYbGdDZko0cy0zb0xpVGhiZEtpaWpDS1MxNHVwLUVzOGsyYkdXbFB5S21yRldUekxZbnl4X3NoQldhTjRLZEZQQ3JJZlVqMm1IdEhfV0lSU0pocEFycFJCZUlfNXdwa214UGdINmplSw?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-10T22:26:43+00:00"
-  },
-  {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
    "published": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "매파적 FOMC에도 오른 증시…전문가가 꼽은 내년 투자 기회는",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80UHdCOUNjQjZEekdsSEtyVGJDY0s2SGZadG5JV2VSWVZpeFV1bjhCcWpMWS1GWE5sZ0RyVGozWUw2aTQ0WVh1cHVnNHdQUHBZQWhSdHZZTUVEZ29DS3d3VtIBeEFVX3lxTE9vaGZZUzZ3aDVKVmlUSExmSkFQeG5oUGVLeDIyZnpjR1JMZFdybnRxWGcxeF9YeXVIMlZKbkZZM0pNTi1TMUs2TUtMV3hxY2g5Z1FLTExDUDNQaDgyYk5qM1lCR01wTzRrTnZBc0s4b29hSXBhek5vNg?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-10T15:10:00+00:00"
   },
   {
    "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
@@ -717,6 +711,12 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
    "source": "연합뉴스 한민족센터",
    "published": "2026-12-08T20:27:12+00:00"
+  },
+  {
+   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-07T21:47:42+00:00"
   }
  ]
 }
