@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T05:26:20+00:00",
- "generatedAtKst": "2026-12-12T14:26:20+09:00",
+ "generatedAt": "2026-12-12T06:54:20+00:00",
+ "generatedAtKst": "2026-12-12T15:54:20+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47511.48,
+   "price": 47587.84,
    "prevClose": 46876.6289,
-   "change": 634.8511,
-   "changePercent": 1.354,
-   "marketTime": 1797053179,
+   "change": 711.2111,
+   "changePercent": 1.517,
+   "marketTime": 1797058457,
    "dayHigh": 47627.67,
    "dayLow": 46934.47,
    "spark": [
@@ -665,23 +665,23 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    47511.4805
+    47587.8398
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-11T23:02:58+00:00"
+  },
+  {
    "title": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yRm1YUUNpalJJb1VvbTFzN05tUFNmZlRCcmlFNldIdU1JYWh1WjlsTnV0RFN1Q3Nmd19zZUh1aTdWd0dxeXpMaEJNbHR5a1hVckN5akp4NkFZR0nSAWBBVV95cUxQUzM1Q2dURDNUeER0Y3o5VnM0eXBSWVZZMFIzaXE2RHRhRW5ESU9nc3ByLVdfemE4X1RVTlYxMWRjaEtDLXN2WWNOc21wblFFMmJsaV83OFdXWDkyZ0NVMHU?oc=5",
    "source": "연합뉴스",
    "published": "2026-12-11T23:00:07+00:00"
-  },
-  {
-   "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-11T15:24:00+00:00"
   },
   {
    "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’",
