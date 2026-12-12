@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:15:36+00:00",
- "generatedAtKst": "2026-12-12T19:15:36+09:00",
+ "generatedAt": "2026-12-12T11:36:58+00:00",
+ "generatedAtKst": "2026-12-12T20:36:58+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,12 +634,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47632.98,
+   "price": 47721.07,
    "prevClose": 46930.4453,
-   "change": 702.5347,
-   "changePercent": 1.497,
-   "marketTime": 1797070534,
-   "dayHigh": 47686.29,
+   "change": 790.6247,
+   "changePercent": 1.685,
+   "marketTime": 1797075415,
+   "dayHigh": 47753.51,
    "dayLow": 46934.47,
    "spark": [
     61901.8203,
@@ -665,7 +665,7 @@
     50420.1289,
     46876.6289,
     46930.4453,
-    47632.9805
+    47721.0703
    ],
    "provider": "yahoo"
   }
@@ -709,9 +709,9 @@
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-08T20:27:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-08T20:27:12+00:00"
   },
   {
    "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
