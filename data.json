@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T06:54:20+00:00",
- "generatedAtKst": "2026-12-12T15:54:20+09:00",
+ "generatedAt": "2026-12-12T08:44:18+00:00",
+ "generatedAtKst": "2026-12-12T17:44:18+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -159,11 +159,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 48993.88,
+   "price": 48993.9,
    "prevClose": 49148.5898,
-   "change": -154.7098,
+   "change": -154.6898,
    "changePercent": -0.315,
-   "marketTime": 1797025200,
+   "marketTime": 1797022800,
    "dayHigh": 49501.76,
    "dayLow": 48968.95,
    "spark": [
@@ -634,15 +634,14 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47587.84,
-   "prevClose": 46876.6289,
-   "change": 711.2111,
-   "changePercent": 1.517,
-   "marketTime": 1797058457,
-   "dayHigh": 47627.67,
+   "price": 47456.72,
+   "prevClose": 46930.4453,
+   "change": 526.2747,
+   "changePercent": 1.121,
+   "marketTime": 1797065057,
+   "dayHigh": 47677.688,
    "dayLow": 46934.47,
    "spark": [
-    62987.2656,
     61901.8203,
     58798.9805,
     60094.0898,
@@ -665,35 +664,36 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    47587.8398
+    46930.4453,
+    47456.7188
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-11T23:02:58+00:00"
-  },
-  {
    "title": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yRm1YUUNpalJJb1VvbTFzN05tUFNmZlRCcmlFNldIdU1JYWh1WjlsTnV0RFN1Q3Nmd19zZUh1aTdWd0dxeXpMaEJNbHR5a1hVckN5akp4NkFZR0nSAWBBVV95cUxQUzM1Q2dURDNUeER0Y3o5VnM0eXBSWVZZMFIzaXE2RHRhRW5ESU9nc3ByLVdfemE4X1RVTlYxMWRjaEtDLXN2WWNOc21wblFFMmJsaV83OFdXWDkyZ0NVMHU?oc=5",
-   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RejRzMVk1Y21USU4tOHhYUVZMSm9mVFpfZS10REExeXdWc1F3U1FwWHdiWnpoNG5HUmhodEpTR2FTeXVLb3lSSFlaUW1JSUFaQlE?oc=5",
+   "source": "매일경제 마켓",
    "published": "2026-12-11T23:00:07+00:00"
   },
   {
-   "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMlFidkVObk0ydUU5MXI4OEJHQzRwZGJLNjZFTWsyMTd0Wm85a0pCLURyWlpFa0N2R0JBdmdtOExTZFE1RFlvR3JsaTM0SVA4SkE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-11T00:05:21+00:00"
+   "title": "연준 의장 \"증시 크게 신경 안 써\"…이튿날 3% 급락, 트럼프 \"금리정책 미쳤다\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFRUdqTUUxZnZwYldwZV9SdnlYeDdWVUdXNGxNQnI0d3hmVkg3T3hjdExRRzZ6c241NG9aeGlHODJRa243Z0lTMWx1d0xVUmZuNWh4R2s0ZEN3NTJCNmxfWdIBeEFVX3lxTE83SHI3VmJrZ3ZSQWxPbHd6VzBRSGJYcjZyOUlwWm1fOE1HZFd6MkFYeEJSakJFckdoYnphV21COHhsTVhjbG5ZbkJSRFNBTVhGSm8tQVJfOGZfVXM3cDN4MGFET3VSOFExRjlSQ044WXN1MjVDZEdXcQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-11T06:13:09+00:00"
   },
   {
-   "title": "미국 vs 한국, 어디 주식 사야할까…\"분산 효과 높이려면 '미국'\"",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ0RGMURET180RUxaeTg1aUVqcGJ5NG54ZS0yMTE5OU5yTHNGcElndFVGMVlsTVRKNVA3NEg1U25PeWxJVFY0VUNBSTZ0LWdyNklnbndrV0pEQQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-10T22:32:40+00:00"
+   "title": "미국 주식 급락에 월가 조언 \"단기 투자자들 현금 늘려라\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1ckEzVEtETVU4d3ZmLU82OGZwNC1OUm0xRm01XzJ4Y2ZRZmpRd2pJU3p0MGR4SUU5WG84eWh4RGdES2xtSVFaWnRVN1NnRjFaRExSeVRCUnV4Xy1PQk1lbjVjWkJZUGZM0gFuQVVfeXFMTVk3Ynd5R1JzRVgxdE1ielFCb2xRd2dwNGpkU1NNcWtmZ0plaUxZQTZpMFFRVlpkWFF3WVZKSlNEak9vYVVYWE5KczFfT1NCREVlRjZlWnhTLVpRWEhXX3VDTGNJbzZOaW5zRC15elE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-11T03:40:39+00:00"
+  },
+  {
+   "title": "불안한 美증시에 코스피 속수무책…업종 불문 하락에 4%대 급락",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pVW5fTVNPRElXelg0dkZQM3RDamt5NEFhRC1MWndGN3AwMkNTZFhTV0xDUUk5a01kU2IyOEpqSmpmTkp6NE1EQnVoZU5VQWo5NkFMOXlpNUlYYWfSAWBBVV95cUxOSDVIQzFjQjVkRzBCd010N0h0TVJKMmEwS1NpY3AwUzJndDBLWjV3VWRKUEl1ZVRHMWFsN2ZaXy1yTnNKOGZ3TE43dUx6bzZtZmt4Vm9VLVRxcDUwdnRkZWI?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-11T02:23:31+00:00"
   },
   {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
