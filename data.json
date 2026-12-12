@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T03:59:06+00:00",
- "generatedAtKst": "2026-12-12T12:59:06+09:00",
+ "generatedAt": "2026-12-12T05:26:20+00:00",
+ "generatedAtKst": "2026-12-12T14:26:20+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,12 +634,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47435.4,
+   "price": 47511.48,
    "prevClose": 46876.6289,
-   "change": 558.7711,
-   "changePercent": 1.192,
-   "marketTime": 1797047945,
-   "dayHigh": 47541.18,
+   "change": 634.8511,
+   "changePercent": 1.354,
+   "marketTime": 1797053179,
+   "dayHigh": 47627.67,
    "dayLow": 46934.47,
    "spark": [
     62987.2656,
@@ -665,7 +665,7 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    47435.3984
+    47511.4805
    ],
    "provider": "yahoo"
   }
@@ -702,10 +702,10 @@
    "published": "2026-12-10T20:00:00+00:00"
   },
   {
-   "title": "일본 증시, FOMC 불확실성 해소에 3대 지수 일제히 상승",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UM2p4OU5mazRkbmFxSGdBNzk5M2ZXODkwaVRGM3BXNzl2VFdxSFZTdWRMNG9BZ2Y2ZHJqMGhDMm43NThWeW5ld185eG5FMFQyWWFuUHQ5M2hTaTNIZmIxU9IBeEFVX3lxTE9ESFFOUTQyZXE1U1F2cDRkRXRWdjFETE1ka0tOV1Yta002alAyNUJJTkdVa1FrVHh4anU3dEhTT1NNVzA2bVh3aUppN3c0elBXZndUMjh0YU1Bcndvak01NmVLVzF2aGxQbXFVWkZTOFRhOWNURmNKXw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-10T07:12:02+00:00"
+   "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GQzJ4MmJyZHlVd3F0NksxQlg1bmFRNkJnZ3NkV2lqSkJ4RXNfNkE5YkNDMndiYnpZaVdQVUVSR2dYT3YwdEFiMWhVRHQtY1JrLTdhTlhR?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-10T11:57:35+00:00"
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
