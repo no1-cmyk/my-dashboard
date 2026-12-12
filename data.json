@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T00:26:37+00:00",
- "generatedAtKst": "2026-12-12T09:26:37+09:00",
+ "generatedAt": "2026-12-12T02:16:56+00:00",
+ "generatedAtKst": "2026-12-12T11:16:56+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -308,9 +308,9 @@
    "name": "테슬라",
    "currency": "USD",
    "price": 349.17,
-   "prevClose": 347.87,
-   "change": 1.3,
-   "changePercent": 0.374,
+   "prevClose": 349.02,
+   "change": 0.15,
+   "changePercent": 0.043,
    "marketTime": 1797022801,
    "dayHigh": 352.95,
    "dayLow": 343.6,
@@ -334,8 +334,7 @@
     368.12,
     364.7,
     349.02,
-    347.87,
-    349.17
+    347.87
    ],
    "provider": "yahoo"
   },
@@ -344,9 +343,9 @@
    "name": "엔비디아",
    "currency": "USD",
    "price": 127.53,
-   "prevClose": 125.57,
-   "change": 1.96,
-   "changePercent": 1.561,
+   "prevClose": 132.82,
+   "change": -5.29,
+   "changePercent": -3.983,
    "marketTime": 1797022800,
    "dayHigh": 128.92,
    "dayLow": 123.88,
@@ -370,8 +369,7 @@
     130.87,
     129.86,
     132.82,
-    125.57,
-    127.53
+    125.57
    ],
    "provider": "yahoo"
   },
@@ -380,9 +378,9 @@
    "name": "애플",
    "currency": "USD",
    "price": 338.65,
-   "prevClose": 341.43,
-   "change": -2.78,
-   "changePercent": -0.814,
+   "prevClose": 352.27,
+   "change": -13.62,
+   "changePercent": -3.866,
    "marketTime": 1797022801,
    "dayHigh": 342.353,
    "dayLow": 338.17,
@@ -406,8 +404,7 @@
     349.46,
     354.05,
     352.27,
-    341.43,
-    338.65
+    341.43
    ],
    "provider": "yahoo"
   },
@@ -416,9 +413,9 @@
    "name": "마이크로소프트",
    "currency": "USD",
    "price": 439.91,
-   "prevClose": 441.6,
-   "change": -1.69,
-   "changePercent": -0.383,
+   "prevClose": 457.89,
+   "change": -17.98,
+   "changePercent": -3.927,
    "marketTime": 1797022801,
    "dayHigh": 443.25,
    "dayLow": 435.701,
@@ -442,8 +439,7 @@
     458.57,
     476.88,
     457.89,
-    441.6,
-    439.91
+    441.6
    ],
    "provider": "yahoo"
   },
@@ -452,9 +448,9 @@
    "name": "구글(알파벳)",
    "currency": "USD",
    "price": 268.85,
-   "prevClose": 271.98,
-   "change": -3.13,
-   "changePercent": -1.151,
+   "prevClose": 282.54,
+   "change": -13.69,
+   "changePercent": -4.845,
    "marketTime": 1797022800,
    "dayHigh": 269.72,
    "dayLow": 262.07,
@@ -478,8 +474,7 @@
     287.75,
     284.55,
     282.54,
-    271.98,
-    268.85
+    271.98
    ],
    "provider": "yahoo"
   },
@@ -488,9 +483,9 @@
    "name": "아마존",
    "currency": "USD",
    "price": 252.39,
-   "prevClose": 249.89,
-   "change": 2.5,
-   "changePercent": 1.0,
+   "prevClose": 257.55,
+   "change": -5.16,
+   "changePercent": -2.003,
    "marketTime": 1797022801,
    "dayHigh": 255.895,
    "dayLow": 250.6,
@@ -514,8 +509,7 @@
     255.26,
     259.43,
     257.55,
-    249.89,
-    252.39
+    249.89
    ],
    "provider": "yahoo"
   },
@@ -524,11 +518,11 @@
    "name": "메타",
    "currency": "USD",
    "price": 687.34,
-   "prevClose": 649.34,
-   "change": 38.0,
-   "changePercent": 5.852,
+   "prevClose": 651.17,
+   "change": 36.17,
+   "changePercent": 5.555,
    "marketTime": 1797022801,
-   "dayHigh": 687.93,
+   "dayHigh": 688.0,
    "dayLow": 660.53,
    "spark": [
     623.61,
@@ -550,8 +544,7 @@
     650.6,
     660.62,
     651.17,
-    649.34,
-    687.34
+    649.34
    ],
    "provider": "yahoo"
   },
@@ -560,9 +553,9 @@
    "name": "TQQQ",
    "currency": "USD",
    "price": 45.92,
-   "prevClose": 44.38,
-   "change": 1.54,
-   "changePercent": 3.47,
+   "prevClose": 49.12,
+   "change": -3.2,
+   "changePercent": -6.515,
    "marketTime": 1797022801,
    "dayHigh": 46.93,
    "dayLow": 44.08,
@@ -586,8 +579,7 @@
     47.02,
     48.19,
     49.12,
-    44.38,
-    45.92
+    44.38
    ],
    "provider": "yahoo"
   },
@@ -596,9 +588,9 @@
    "name": "SOXL",
    "currency": "USD",
    "price": 33.73,
-   "prevClose": 30.56,
-   "change": 3.17,
-   "changePercent": 10.373,
+   "prevClose": 36.05,
+   "change": -2.32,
+   "changePercent": -6.436,
    "marketTime": 1797022800,
    "dayHigh": 34.76,
    "dayLow": 30.54,
@@ -622,8 +614,7 @@
     33.36,
     32.65,
     36.05,
-    30.56,
-    33.73
+    30.56
    ],
    "provider": "yahoo"
   },
@@ -631,12 +622,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47211.57,
+   "price": 47383.95,
    "prevClose": 46876.6289,
-   "change": 334.9411,
-   "changePercent": 0.715,
-   "marketTime": 1797035197,
-   "dayHigh": 47234.81,
+   "change": 507.3211,
+   "changePercent": 1.082,
+   "marketTime": 1797041814,
+   "dayHigh": 47541.18,
    "dayLow": 46934.47,
    "spark": [
     62987.2656,
@@ -662,7 +653,7 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    47211.5703
+    47383.9492
    ],
    "provider": "yahoo"
   }
@@ -681,12 +672,6 @@
    "published": "2026-12-11T15:24:00+00:00"
   },
   {
-   "title": "연준 의장 \"증시 크게 신경 안 써\"…이튿날 3% 급락, 트럼프 \"금리정책 미쳤다\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFRUdqTUUxZnZwYldwZV9SdnlYeDdWVUdXNGxNQnI0d3hmVkg3T3hjdExRRzZ6c241NG9aeGlHODJRa243Z0lTMWx1d0xVUmZuNWh4R2s0ZEN3NTJCNmxfWdIBeEFVX3lxTE83SHI3VmJrZ3ZSQWxPbHd6VzBRSGJYcjZyOUlwWm1fOE1HZFd6MkFYeEJSakJFckdoYnphV21COHhsTVhjbG5ZbkJSRFNBTVhGSm8tQVJfOGZfVXM3cDN4MGFET3VSOFExRjlSQ044WXN1MjVDZEdXcQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-11T06:13:09+00:00"
-  },
-  {
    "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMlFidkVObk0ydUU5MXI4OEJHQzRwZGJLNjZFTWsyMTd0Wm85a0pCLURyWlpFa0N2R0JBdmdtOExTZFE1RFlvR3JsaTM0SVA4SkE?oc=5",
    "source": "매일경제 마켓",
@@ -703,6 +688,12 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
    "published": "2026-12-10T20:00:00+00:00"
+  },
+  {
+   "title": "일본 증시, FOMC 불확실성 해소에 3대 지수 일제히 상승",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UM2p4OU5mazRkbmFxSGdBNzk5M2ZXODkwaVRGM3BXNzl2VFdxSFZTdWRMNG9BZ2Y2ZHJqMGhDMm43NThWeW5ld185eG5FMFQyWWFuUHQ5M2hTaTNIZmIxU9IBeEFVX3lxTE9ESFFOUTQyZXE1U1F2cDRkRXRWdjFETE1ka0tOV1Yta002alAyNUJJTkdVa1FrVHh4anU3dEhTT1NNVzA2bVh3aUppN3c0elBXZndUMjh0YU1Bcndvak01NmVLVzF2aGxQbXFVWkZTOFRhOWNURmNKXw?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-10T07:12:02+00:00"
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
