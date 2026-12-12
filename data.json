@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T23:01:10+00:00",
- "generatedAtKst": "2026-12-12T08:01:10+09:00",
+ "generatedAt": "2026-12-12T00:26:37+00:00",
+ "generatedAtKst": "2026-12-12T09:26:37+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -223,7 +223,7 @@
     1311.71,
     1317.26,
     1317.1,
-    1324.97
+    1325.91
    ],
    "provider": "yahoo"
   },
@@ -631,13 +631,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46783.82,
+   "price": 47211.57,
    "prevClose": 46876.6289,
-   "change": -92.8089,
-   "changePercent": -0.198,
-   "marketTime": 1797030068,
-   "dayHigh": 47393.344,
-   "dayLow": 45677.113,
+   "change": 334.9411,
+   "changePercent": 0.715,
+   "marketTime": 1797035197,
+   "dayHigh": 47234.81,
+   "dayLow": 46934.47,
    "spark": [
     62987.2656,
     61901.8203,
@@ -662,12 +662,18 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46783.8203
+    47211.5703
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yRm1YUUNpalJJb1VvbTFzN05tUFNmZlRCcmlFNldIdU1JYWh1WjlsTnV0RFN1Q3Nmd19zZUh1aTdWd0dxeXpMaEJNbHR5a1hVckN5akp4NkFZR0nSAWBBVV95cUxQUzM1Q2dURDNUeER0Y3o5VnM0eXBSWVZZMFIzaXE2RHRhRW5ESU9nc3ByLVdfemE4X1RVTlYxMWRjaEtDLXN2WWNOc21wblFFMmJsaV83OFdXWDkyZ0NVMHU?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-11T23:00:07+00:00"
+  },
   {
    "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
@@ -687,12 +693,6 @@
    "published": "2026-12-11T00:05:21+00:00"
   },
   {
-   "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1N0hEU1RTV2NMS2pUclMxNFN5ZXg2SWpDUURTWU4wYVdJYnUxeFlqYjV1Z0xuQ3hkQmp5LWt2Q05DN2J2LUJkMWRFdU1Lb3RYTjFqY0wxNkE1VkpLM3hGTNIBYEFVX3lxTFA1N0hEU1RTV2NMS2pUclMxNFN5ZXg2SWpDUURTWU4wYVdJYnUxeFlqYjV1Z0xuQ3hkQmp5LWt2Q05DN2J2LUJkMWRFdU1Lb3RYTjFqY0wxNkE1VkpLM3hGTA?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-10T22:56:49+00:00"
-  },
-  {
    "title": "미국 vs 한국, 어디 주식 사야할까…\"분산 효과 높이려면 '미국'\"",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ0RGMURET180RUxaeTg1aUVqcGJ5NG54ZS0yMTE5OU5yTHNGcElndFVGMVlsTVRKNVA3NEg1U25PeWxJVFY0VUNBSTZ0LWdyNklnbndrV0pEQQ?oc=5",
    "source": "한국경제",
@@ -705,16 +705,16 @@
    "published": "2026-12-10T20:00:00+00:00"
   },
   {
-   "title": "하나증권 美증시 23시간 거래 도입, 유동성 분산 의미하지 않아",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raU1Jd1FOU3N4VkNvYW1HaWpWNUk5b0dGd3U5NWlpb2ttMnhrODNDLTItdjk1SU05N1dqSFdBMllJZFhDWmZRTGRaV1BlQXhMTGtr0gFYQVVfeXFMT2RJV25MWng5UTBnaE5FX1dlWTRKRDc5aE83VlBES0FZM0lJYV84RFRKNUVKWGcyMkNhc3pzdzQ1bGUxSXFYRFI0eGs0N0JSRE50azByeGIwWg?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-10T01:09:00+00:00"
+   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-08T20:27:12+00:00"
   },
   {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-08T20:27:00+00:00"
+   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-07T21:47:42+00:00"
   }
  ]
 }
