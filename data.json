@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T11:49:10+00:00",
- "generatedAtKst": "2026-12-13T20:49:10+09:00",
+ "generatedAt": "2026-12-13T13:08:16+00:00",
+ "generatedAtKst": "2026-12-13T22:08:16+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,13 +634,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47654.75,
+   "price": 47696.46,
    "prevClose": 47602.0625,
-   "change": 52.6875,
-   "changePercent": 0.111,
-   "marketTime": 1797162549,
+   "change": 94.3975,
+   "changePercent": 0.198,
+   "marketTime": 1797167292,
    "dayHigh": 48631.35,
-   "dayLow": 47595.426,
+   "dayLow": 47534.83,
    "spark": [
     58798.9805,
     60094.0898,
@@ -665,7 +665,7 @@
     46876.6289,
     46930.4453,
     47602.0625,
-    47654.75
+    47696.4609
    ],
    "provider": "yahoo"
   }
@@ -696,12 +696,6 @@
    "published": "2026-12-10T20:00:00+00:00"
   },
   {
-   "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GQzJ4MmJyZHlVd3F0NksxQlg1bmFRNkJnZ3NkV2lqSkJ4RXNfNkE5YkNDMndiYnpZaVdQVUVSR2dYT3YwdEFiMWhVRHQtY1JrLTdhTlhR?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-10T11:57:35+00:00"
-  },
-  {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
    "source": "연합뉴스 한민족센터",
@@ -718,6 +712,12 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
    "source": "뉴시스",
    "published": "2026-12-07T21:39:21+00:00"
+  },
+  {
+   "title": "'합병 무산' 테슬라 10% 폭락, 엔비디아도 5.7%↓…나스닥 1.5%↓[월스트리트in]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2xTeUZra3hjZWJXVmZNd0toSmRlQW5Za3NvMlAxeHFHRnY0Ymc0bFB2N3hjYWgwTF9fVTc3bndWX0VEOTlCTmd1OXFEUWNkVlZLWGdYN2FwdmlqVm5qbFZIbXMxT1RJR1ZnSzNoUlRLVmZRZWtIcFZTT1JDUHptcQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-07T21:34:05+00:00"
   }
  ]
 }
