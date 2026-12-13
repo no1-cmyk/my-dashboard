@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T17:09:30+00:00",
- "generatedAtKst": "2026-12-14T02:09:30+09:00",
+ "generatedAt": "2026-12-13T18:22:54+00:00",
+ "generatedAtKst": "2026-12-14T03:22:54+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -16,8 +16,8 @@
    "change": -286.7698,
    "changePercent": -5.359,
    "marketTime": 1796987140,
-   "dayHigh": 5192.66,
-   "dayLow": 5064.08,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     5375.3599,
     5342.73,
@@ -54,8 +54,8 @@
    "change": -25.9,
    "changePercent": -3.53,
    "marketTime": 1796987140,
-   "dayHigh": 721.08,
-   "dayLow": 702.59,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     705.1,
     696.53,
@@ -195,12 +195,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1323.7,
+   "price": 1324.97,
    "prevClose": 1325.91,
-   "change": -2.21,
-   "changePercent": -0.167,
-   "marketTime": 1797132635,
-   "dayHigh": 1323.7,
+   "change": -0.94,
+   "changePercent": -0.071,
+   "marketTime": 1797183575,
+   "dayHigh": 1324.97,
    "dayLow": 1323.7,
    "spark": [
     1341.91,
@@ -226,7 +226,7 @@
     1317.26,
     1317.1,
     1325.91,
-    1323.7
+    1324.97
    ],
    "provider": "yahoo"
   },
@@ -239,8 +239,8 @@
    "change": -11000.0,
    "changePercent": -5.886,
    "marketTime": 1796970612,
-   "dayHigh": 179300.0,
-   "dayLow": 175900.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     206000.0,
     208000.0,
@@ -277,8 +277,8 @@
    "change": -103000.0,
    "changePercent": -8.123,
    "marketTime": 1796970623,
-   "dayHigh": 1198000.0,
-   "dayLow": 1163000.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     1277000.0,
     1254000.0,
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47619.46,
+   "price": 47963.77,
    "prevClose": 47602.0625,
-   "change": 17.3975,
-   "changePercent": 0.037,
-   "marketTime": 1797181768,
+   "change": 361.7075,
+   "changePercent": 0.76,
+   "marketTime": 1797186170,
    "dayHigh": 48631.35,
    "dayLow": 47504.684,
    "spark": [
@@ -665,7 +665,7 @@
     46876.6289,
     46930.4453,
     47602.0625,
-    47619.4609
+    47963.7695
    ],
    "provider": "yahoo"
   }
