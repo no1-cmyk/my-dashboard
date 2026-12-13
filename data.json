@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T04:45:13+00:00",
- "generatedAtKst": "2026-12-13T13:45:13+09:00",
+ "generatedAt": "2026-12-13T06:59:31+00:00",
+ "generatedAtKst": "2026-12-13T15:59:31+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,12 +634,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47990.09,
+   "price": 48326.3,
    "prevClose": 46930.4453,
-   "change": 1059.6447,
-   "changePercent": 2.258,
-   "marketTime": 1797137109,
-   "dayHigh": 48075.38,
+   "change": 1395.8547,
+   "changePercent": 2.974,
+   "marketTime": 1797145170,
+   "dayHigh": 48558.12,
    "dayLow": 47595.426,
    "spark": [
     61901.8203,
@@ -665,7 +665,7 @@
     50420.1289,
     46876.6289,
     46930.4453,
-    47990.0898
+    48326.3008
    ],
    "provider": "yahoo"
   }
@@ -696,16 +696,16 @@
    "published": "2026-12-10T20:00:00+00:00"
   },
   {
-   "title": "하나증권 美증시 23시간 거래 도입, 유동성 분산 의미하지 않아",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raU1Jd1FOU3N4VkNvYW1HaWpWNUk5b0dGd3U5NWlpb2ttMnhrODNDLTItdjk1SU05N1dqSFdBMllJZFhDWmZRTGRaV1BlQXhMTGtr0gFYQVVfeXFMT2RJV25MWng5UTBnaE5FX1dlWTRKRDc5aE83VlBES0FZM0lJYV84RFRKNUVKWGcyMkNhc3pzdzQ1bGUxSXFYRFI0eGs0N0JSRE50azByeGIwWg?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-10T01:09:00+00:00"
+   "title": "하루 5시간 반으론 안 된다…일본 증시 조조·야간 거래 검토",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GQzJ4MmJyZHlVd3F0NksxQlg1bmFRNkJnZ3NkV2lqSkJ4RXNfNkE5YkNDMndiYnpZaVdQVUVSR2dYT3YwdEFiMWhVRHQtY1JrLTdhTlhR?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-10T11:57:35+00:00"
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-08T20:27:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-08T20:27:12+00:00"
   },
   {
    "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
