@@ -2565,17 +2565,18 @@ function scrapRender(){
     return;
   }
   const items = (scrapState.doc && scrapState.doc.items) || [];
+  const visible = items.filter(it => it.status !== "done");   /* 완료된 스크랩은 목록에서 제외 */
   const list = $("#scrapList");
   if(!list) return;
   const frag = document.createDocumentFragment();
-  for(const it of items.slice(0, SCRAP_MAX_SHOWN)) frag.appendChild(scrapRow(it));
+  for(const it of visible.slice(0, SCRAP_MAX_SHOWN)) frag.appendChild(scrapRow(it));
   list.innerHTML = "";
   list.appendChild(frag);
-  list.hidden = items.length === 0;
+  list.hidden = visible.length === 0;
 
   const empty = $("#scrapEmpty");
   if(empty){
-    empty.hidden = items.length > 0;
+    empty.hidden = visible.length > 0;
     empty.textContent = scrapSyncEnabled()
       ? "아직 스크랩한 글이 없습니다 · 위에 주소를 붙여넣어 보세요"
       : TOKEN_HELP;
@@ -2587,15 +2588,15 @@ function scrapRender(){
   const sub = $("#scrapSub");
   if(sub){
     sub.textContent = items.length
-      ? "저장 " + done + " · 대기 " + pending + (failed ? " · 실패 " + failed : "") + " · 1시간마다 확인 · 저장이 끝나면 목록에서 자동 삭제"
-      : "주소를 붙여넣으면 피클이 원문 전체를 노션 「자료모음」에 저장하고, 저장이 끝난 항목은 목록에서 자동 삭제합니다";
+      ? "저장 " + done + " · 대기 " + pending + (failed ? " · 실패 " + failed : "") + " · 완료된 항목은 목록에서 제외"
+      : "주소를 붙여넣으면 원문 전체를 노션 「자료모음」에 저장하고, 완료된 항목은 목록에서 제외합니다";
   }
   const count = $("#scrapCount");
-  if(count) count.textContent = items.length ? items.length + "건" : "";
+  if(count) count.textContent = visible.length ? visible.length + "건" : "";
   const store = $("#scrapStore");
   if(store){
     if(scrapState.error) store.textContent = "GitHub 연결 오류 · 저장이 되지 않을 수 있습니다";
-    else if(scrapSyncEnabled()) store.textContent = "비공개 저장소와 동기화 · 피클이 1시간마다 노션에 저장하고 완료된 항목은 자동 삭제";
+    else if(scrapSyncEnabled()) store.textContent = "비공개 저장소와 동기화 · 추가하면 곧 노션에 저장되고 완료된 항목은 목록에서 제외";
     else store.textContent = "동기화 설정에서 GitHub 토큰을 연결하세요";
   }
   const dot = $("#scrapDot");
@@ -2725,7 +2726,7 @@ async function scrapAdd(ev){
     noteIn.value = "";
     input.focus();
     if(dup.status === "pending") scrapSetStatus("이미 대기 중인 주소입니다 · 곧 저장됩니다", false, false);
-    else if(dup.status === "done") scrapSetStatus("이미 노션에 저장된 주소입니다 · 아래 ✅ 항목에서 열 수 있습니다", false, false);
+    else if(dup.status === "done") scrapSetStatus("이미 노션에 저장된 주소입니다", false, false);
     else scrapSetStatus("이미 목록에 있는 주소입니다 · 아래 ⚠️ 항목의 [↻ 재시도]를 눌러 주세요", true, false);
     return;
   }
