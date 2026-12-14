@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T02:24:57+00:00",
- "generatedAtKst": "2026-12-14T11:24:57+09:00",
+ "generatedAt": "2026-12-14T04:13:02+00:00",
+ "generatedAtKst": "2026-12-14T13:13:02+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5126.35,
+   "price": 5167.21,
    "prevClose": 5064.3198,
-   "change": 62.0302,
-   "changePercent": 1.225,
-   "marketTime": 1797213890,
+   "change": 102.8902,
+   "changePercent": 2.032,
+   "marketTime": 1797220380,
    "dayHigh": 5192.72,
    "dayLow": 5120.71,
    "spark": [
@@ -39,7 +39,7 @@
     5260.8799,
     5351.0898,
     5064.3198,
-    5126.3501
+    5167.21
    ],
    "provider": "yahoo"
   },
@@ -47,11 +47,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 729.32,
+   "price": 735.3,
    "prevClose": 707.88,
-   "change": 21.44,
-   "changePercent": 3.029,
-   "marketTime": 1797213890,
+   "change": 27.42,
+   "changePercent": 3.874,
+   "marketTime": 1797220380,
    "dayHigh": 735.45,
    "dayLow": 720.87,
    "spark": [
@@ -75,7 +75,7 @@
     724.63,
     733.78,
     707.88,
-    729.32
+    735.3
    ],
    "provider": "yahoo"
   },
@@ -191,11 +191,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1319.48,
+   "price": 1320.39,
    "prevClose": 1325.91,
-   "change": -6.43,
-   "changePercent": -0.485,
-   "marketTime": 1797215092,
+   "change": -5.52,
+   "changePercent": -0.416,
+   "marketTime": 1797221570,
    "dayHigh": 1326.66,
    "dayLow": 1318.08,
    "spark": [
@@ -219,7 +219,7 @@
     1317.26,
     1317.1,
     1325.91,
-    1319.48
+    1320.39
    ],
    "provider": "yahoo"
   },
@@ -227,11 +227,11 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 176400.0,
+   "price": 177700.0,
    "prevClose": 175900.0,
-   "change": 500.0,
-   "changePercent": 0.284,
-   "marketTime": 1797213896,
+   "change": 1800.0,
+   "changePercent": 1.023,
+   "marketTime": 1797220382,
    "dayHigh": 180300.0,
    "dayLow": 176200.0,
    "spark": [
@@ -255,7 +255,7 @@
     182400.0,
     186900.0,
     175900.0,
-    176400.0
+    177700.0
    ],
    "provider": "yahoo"
   },
@@ -263,11 +263,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1200000.0,
+   "price": 1216000.0,
    "prevClose": 1165000.0,
-   "change": 35000.0,
-   "changePercent": 3.004,
-   "marketTime": 1797213897,
+   "change": 51000.0,
+   "changePercent": 4.378,
+   "marketTime": 1797220382,
    "dayHigh": 1223000.0,
    "dayLow": 1195000.0,
    "spark": [
@@ -291,7 +291,7 @@
     1229000.0,
     1268000.0,
     1165000.0,
-    1200000.0
+    1216000.0
    ],
    "provider": "yahoo"
   },
@@ -623,11 +623,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47677.33,
+   "price": 47297.34,
    "prevClose": 47602.0625,
-   "change": 75.2675,
-   "changePercent": 0.158,
-   "marketTime": 1797215092,
+   "change": -304.7225,
+   "changePercent": -0.64,
+   "marketTime": 1797221581,
    "dayHigh": 47920.723,
    "dayLow": 47140.348,
    "spark": [
@@ -654,23 +654,29 @@
     46876.6289,
     46930.4453,
     47602.0625,
-    47677.3281
+    47297.3398
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는 게 가장 싸\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xcm5ZVzAtVXJhTjlhN1hvMXZQT0l3d2dHalBodFFrT1RENkJTbms1SHhnblUwQzduQWdZSUhmYUxHWGdVWmFwZHNJWHVkaWI5bV83ZTQ3alJ1UQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-14T04:08:05+00:00"
+  },
+  {
+   "title": "기술주 반등에 환호한 亞증시…日 2% 상승 [Asia오전]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FX3gwNVpvZUU1Y01PVFlXVmlHUGFfMW1TMnltd1ZpODl3MkRfdUJxS2sxTldGQUk2VGRzV2ctSlZ6UnZQSmlzVFQ4S0lUNFBhYjQyRXlHZnlKTEV1SzFDSFZBVktUZ0da0gFuQVVfeXFMTXVyLVZKT0NxRzFnWVhScXdDRGZRWE14RkQwSzAtcWVmT1ctaVZ6QmVVeDhveHV4SzFQNkd1ZXJ4RXVuZUJBVlBBSjB4WDdqX2ZXM3hzRDAyWUFyRGZ1VjRDbURMRGE0QzJyR1hTZnc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-14T02:43:11+00:00"
+  },
+  {
    "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"(종합)",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OdHZINGZCN21QQ05lR0lfczRMUjBMeGlXZEZUbnlPQUJ1UnlBNmFINjR1ell2OEVsaHBhSFdZbV9wU2tFM0lUYUdEWnA0WEpRX0JydVpXZ1Z2YXVGazc5YU1fMmptQXVRcDJpSTdCX09iWUFu?oc=5",
    "source": "연합뉴스 한민족센터",
    "published": "2026-12-14T01:49:09+00:00"
-  },
-  {
-   "title": "李대통령 韓 주식시장 저평가 여전…지금 가장 저렴",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40NHBBalMxRC1tWHlyQUZiS3g3Uk90a0VXZ2JJemlxREpidTIwdTZFcC1hOUFhY0JwZGFhamRTU2d2Z0pqZE42R1drQVllQWxqMXVJ0gFYQVVfeXFMUFg5OWRxZ0czMGFFSnhXYzN0SDU5UHJUanFsQzN5N2QwbE9VZm00T2hubV8zNERDaWpqVVgxbXNQZHdXZXRZTmNjcnJBbFRnbThkcnk5cUczNw?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-14T00:42:00+00:00"
   },
   {
    "title": "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
@@ -683,12 +689,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RejRzMVk1Y21USU4tOHhYUVZMSm9mVFpfZS10REExeXdWc1F3U1FwWHdiWnpoNG5HUmhodEpTR2FTeXVLb3lSSFlaUW1JSUFaQlE?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-11T23:00:07+00:00"
-  },
-  {
-   "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-11T02:57:28+00:00"
   },
   {
    "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망",
