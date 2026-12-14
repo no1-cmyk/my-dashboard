@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T00:26:34+00:00",
- "generatedAtKst": "2026-12-14T09:26:34+09:00",
+ "generatedAt": "2026-12-14T02:24:57+00:00",
+ "generatedAtKst": "2026-12-14T11:24:57+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5161.97,
+   "price": 5126.35,
    "prevClose": 5064.3198,
-   "change": 97.6502,
-   "changePercent": 1.928,
-   "marketTime": 1797206790,
-   "dayHigh": 5165.8,
-   "dayLow": 5147.33,
+   "change": 62.0302,
+   "changePercent": 1.225,
+   "marketTime": 1797213890,
+   "dayHigh": 5192.72,
+   "dayLow": 5120.71,
    "spark": [
     5100.5,
     4968.48,
@@ -39,7 +39,7 @@
     5260.8799,
     5351.0898,
     5064.3198,
-    5161.9702
+    5126.3501
    ],
    "provider": "yahoo"
   },
@@ -47,13 +47,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 722.33,
+   "price": 729.32,
    "prevClose": 707.88,
-   "change": 14.45,
-   "changePercent": 2.041,
-   "marketTime": 1797206790,
-   "dayHigh": 724.03,
-   "dayLow": 721.23,
+   "change": 21.44,
+   "changePercent": 3.029,
+   "marketTime": 1797213890,
+   "dayHigh": 735.45,
+   "dayLow": 720.87,
    "spark": [
     665.65,
     650.06,
@@ -75,7 +75,7 @@
     724.63,
     733.78,
     707.88,
-    722.33
+    729.32
    ],
    "provider": "yahoo"
   },
@@ -191,13 +191,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1323.38,
+   "price": 1319.48,
    "prevClose": 1325.91,
-   "change": -2.53,
-   "changePercent": -0.191,
-   "marketTime": 1797207990,
+   "change": -6.43,
+   "changePercent": -0.485,
+   "marketTime": 1797215092,
    "dayHigh": 1326.66,
-   "dayLow": 1322.18,
+   "dayLow": 1318.08,
    "spark": [
     1333.25,
     1335.67,
@@ -219,7 +219,7 @@
     1317.26,
     1317.1,
     1325.91,
-    1323.38
+    1319.48
    ],
    "provider": "yahoo"
   },
@@ -227,13 +227,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 178800.0,
+   "price": 176400.0,
    "prevClose": 175900.0,
-   "change": 2900.0,
-   "changePercent": 1.649,
-   "marketTime": 1797206794,
+   "change": 500.0,
+   "changePercent": 0.284,
+   "marketTime": 1797213896,
    "dayHigh": 180300.0,
-   "dayLow": 178300.0,
+   "dayLow": 176200.0,
    "spark": [
     196800.0,
     190300.0,
@@ -255,7 +255,7 @@
     182400.0,
     186900.0,
     175900.0,
-    178800.0
+    176400.0
    ],
    "provider": "yahoo"
   },
@@ -263,13 +263,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1208000.0,
+   "price": 1200000.0,
    "prevClose": 1165000.0,
-   "change": 43000.0,
-   "changePercent": 3.691,
-   "marketTime": 1797206794,
-   "dayHigh": 1212000.0,
-   "dayLow": 1197000.0,
+   "change": 35000.0,
+   "changePercent": 3.004,
+   "marketTime": 1797213897,
+   "dayHigh": 1223000.0,
+   "dayLow": 1195000.0,
    "spark": [
     1120000.0,
     1098000.0,
@@ -291,7 +291,7 @@
     1229000.0,
     1268000.0,
     1165000.0,
-    1208000.0
+    1200000.0
    ],
    "provider": "yahoo"
   },
@@ -623,13 +623,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47988.98,
+   "price": 47677.33,
    "prevClose": 47602.0625,
-   "change": 386.9175,
-   "changePercent": 0.813,
-   "marketTime": 1797207989,
-   "dayHigh": 47954.367,
-   "dayLow": 47582.46,
+   "change": 75.2675,
+   "changePercent": 0.158,
+   "marketTime": 1797215092,
+   "dayHigh": 47920.723,
+   "dayLow": 47140.348,
    "spark": [
     58798.9805,
     60094.0898,
@@ -654,12 +654,30 @@
     46876.6289,
     46930.4453,
     47602.0625,
-    47988.9805
+    47677.3281
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"(종합)",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OdHZINGZCN21QQ05lR0lfczRMUjBMeGlXZEZUbnlPQUJ1UnlBNmFINjR1ell2OEVsaHBhSFdZbV9wU2tFM0lUYUdEWnA0WEpRX0JydVpXZ1Z2YXVGazc5YU1fMmptQXVRcDJpSTdCX09iWUFu?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-14T01:49:09+00:00"
+  },
+  {
+   "title": "李대통령 韓 주식시장 저평가 여전…지금 가장 저렴",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40NHBBalMxRC1tWHlyQUZiS3g3Uk90a0VXZ2JJemlxREpidTIwdTZFcC1hOUFhY0JwZGFhamRTU2d2Z0pqZE42R1drQVllQWxqMXVJ0gFYQVVfeXFMUFg5OWRxZ0czMGFFSnhXYzN0SDU5UHJUanFsQzN5N2QwbE9VZm00T2hubV8zNERDaWpqVVgxbXNQZHdXZXRZTmNjcnJBbFRnbThkcnk5cUczNw?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-14T00:42:00+00:00"
+  },
+  {
+   "title": "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBocG9BV2wtd05GVXBSYTJsMEZMTlVGbnJqM1NJMC1wM3M1UjVsYU56cFY2d0FPQ1EyQk9OSEJKR3V2V2NiVmpJN2IxQV82T2xQcFHSAVNBVV95cUxOcXNJamtiNmJLSjFZYXNFTjRZRmFQYmlmVTJmdUo5UnJhRU1sVThwSlZ4cXBiUTRZcC16di02TEpEaDFnWU1qWUlkTklzOGh0SzV5QQ?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-14T00:17:12+00:00"
+  },
   {
    "title": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RejRzMVk1Y21USU4tOHhYUVZMSm9mVFpfZS10REExeXdWc1F3U1FwWHdiWnpoNG5HUmhodEpTR2FTeXVLb3lSSFlaUW1JSUFaQlE?oc=5",
@@ -667,16 +685,16 @@
    "published": "2026-12-11T23:00:07+00:00"
   },
   {
-   "title": "미국 주식 급락에 월가 조언 \"단기 투자자들 현금 늘려라\"",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1ckEzVEtETVU4d3ZmLU82OGZwNC1OUm0xRm01XzJ4Y2ZRZmpRd2pJU3p0MGR4SUU5WG84eWh4RGdES2xtSVFaWnRVN1NnRjFaRExSeVRCUnV4Xy1PQk1lbjVjWkJZUGZM0gFuQVVfeXFMTVk3Ynd5R1JzRVgxdE1ielFCb2xRd2dwNGpkU1NNcWtmZ0plaUxZQTZpMFFRVlpkWFF3WVZKSlNEak9vYVVYWE5KczFfT1NCREVlRjZlWnhTLVpRWEhXX3VDTGNJbzZOaW5zRC15elE?oc=5",
+   "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
    "source": "머니투데이",
-   "published": "2026-12-11T03:40:39+00:00"
+   "published": "2026-12-11T02:57:28+00:00"
   },
   {
-   "title": "불안한 美증시에 코스피 속수무책…업종 불문 하락에 4%대 급락",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pVW5fTVNPRElXelg0dkZQM3RDamt5NEFhRC1MWndGN3AwMkNTZFhTV0xDUUk5a01kU2IyOEpqSmpmTkp6NE1EQnVoZU5VQWo5NkFMOXlpNUlYYWfSAWBBVV95cUxOSDVIQzFjQjVkRzBCd010N0h0TVJKMmEwS1NpY3AwUzJndDBLWjV3VWRKUEl1ZVRHMWFsN2ZaXy1yTnNKOGZ3TE43dUx6bzZtZmt4Vm9VLVRxcDUwdnRkZWI?oc=5",
+   "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1N0hEU1RTV2NMS2pUclMxNFN5ZXg2SWpDUURTWU4wYVdJYnUxeFlqYjV1Z0xuQ3hkQmp5LWt2Q05DN2J2LUJkMWRFdU1Lb3RYTjFqY0wxNkE1VkpLM3hGTNIBYEFVX3lxTFA1N0hEU1RTV2NMS2pUclMxNFN5ZXg2SWpDUURTWU4wYVdJYnUxeFlqYjV1Z0xuQ3hkQmp5LWt2Q05DN2J2LUJkMWRFdU1Lb3RYTjFqY0wxNkE1VkpLM3hGTA?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-11T02:23:31+00:00"
+   "published": "2026-12-10T22:56:49+00:00"
   },
   {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
@@ -689,24 +707,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-08T20:27:00+00:00"
-  },
-  {
-   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-07T21:47:42+00:00"
-  },
-  {
-   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-07T21:39:21+00:00"
-  },
-  {
-   "title": "'합병 무산' 테슬라 10% 폭락, 엔비디아도 5.7%↓…나스닥 1.5%↓[월스트리트in]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2xTeUZra3hjZWJXVmZNd0toSmRlQW5Za3NvMlAxeHFHRnY0Ymc0bFB2N3hjYWgwTF9fVTc3bndWX0VEOTlCTmd1OXFEUWNkVlZLWGdYN2FwdmlqVm5qbFZIbXMxT1RJR1ZnSzNoUlRLVmZRZWtIcFZTT1JDUHptcQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-07T21:34:05+00:00"
   }
  ]
 }
