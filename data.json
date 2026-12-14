@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T04:13:02+00:00",
- "generatedAtKst": "2026-12-14T13:13:02+09:00",
+ "generatedAt": "2026-12-14T06:32:18+00:00",
+ "generatedAtKst": "2026-12-14T15:32:18+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5167.21,
+   "price": 5138.25,
    "prevClose": 5064.3198,
-   "change": 102.8902,
-   "changePercent": 2.032,
-   "marketTime": 1797220380,
+   "change": 73.9302,
+   "changePercent": 1.46,
+   "marketTime": 1797228730,
    "dayHigh": 5192.72,
-   "dayLow": 5120.71,
+   "dayLow": 5115.62,
    "spark": [
     5100.5,
     4968.48,
@@ -39,7 +39,7 @@
     5260.8799,
     5351.0898,
     5064.3198,
-    5167.21
+    5138.25
    ],
    "provider": "yahoo"
   },
@@ -47,12 +47,12 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 735.3,
+   "price": 732.13,
    "prevClose": 707.88,
-   "change": 27.42,
-   "changePercent": 3.874,
-   "marketTime": 1797220380,
-   "dayHigh": 735.45,
+   "change": 24.25,
+   "changePercent": 3.426,
+   "marketTime": 1797228730,
+   "dayHigh": 736.87,
    "dayLow": 720.87,
    "spark": [
     665.65,
@@ -75,7 +75,7 @@
     724.63,
     733.78,
     707.88,
-    735.3
+    732.13
    ],
    "provider": "yahoo"
   },
@@ -191,11 +191,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1320.39,
+   "price": 1321.4,
    "prevClose": 1325.91,
-   "change": -5.52,
-   "changePercent": -0.416,
-   "marketTime": 1797221570,
+   "change": -4.51,
+   "changePercent": -0.34,
+   "marketTime": 1797229932,
    "dayHigh": 1326.66,
    "dayLow": 1318.08,
    "spark": [
@@ -219,7 +219,7 @@
     1317.26,
     1317.1,
     1325.91,
-    1320.39
+    1321.4
    ],
    "provider": "yahoo"
   },
@@ -227,13 +227,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 177700.0,
+   "price": 176000.0,
    "prevClose": 175900.0,
-   "change": 1800.0,
-   "changePercent": 1.023,
-   "marketTime": 1797220382,
+   "change": 100.0,
+   "changePercent": 0.057,
+   "marketTime": 1797228739,
    "dayHigh": 180300.0,
-   "dayLow": 176200.0,
+   "dayLow": 174800.0,
    "spark": [
     196800.0,
     190300.0,
@@ -255,7 +255,7 @@
     182400.0,
     186900.0,
     175900.0,
-    177700.0
+    176000.0
    ],
    "provider": "yahoo"
   },
@@ -263,13 +263,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1216000.0,
+   "price": 1195000.0,
    "prevClose": 1165000.0,
-   "change": 51000.0,
-   "changePercent": 4.378,
-   "marketTime": 1797220382,
+   "change": 30000.0,
+   "changePercent": 2.575,
+   "marketTime": 1797228738,
    "dayHigh": 1223000.0,
-   "dayLow": 1195000.0,
+   "dayLow": 1185000.0,
    "spark": [
     1120000.0,
     1098000.0,
@@ -291,7 +291,7 @@
     1229000.0,
     1268000.0,
     1165000.0,
-    1216000.0
+    1195000.0
    ],
    "provider": "yahoo"
   },
@@ -623,11 +623,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47297.34,
+   "price": 47525.6,
    "prevClose": 47602.0625,
-   "change": -304.7225,
-   "changePercent": -0.64,
-   "marketTime": 1797221581,
+   "change": -76.4625,
+   "changePercent": -0.161,
+   "marketTime": 1797229935,
    "dayHigh": 47920.723,
    "dayLow": 47140.348,
    "spark": [
@@ -654,12 +654,18 @@
     46876.6289,
     46930.4453,
     47602.0625,
-    47297.3398
+    47525.6016
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-14T05:55:16+00:00"
+  },
   {
    "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는 게 가장 싸\"",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xcm5ZVzAtVXJhTjlhN1hvMXZQT0l3d2dHalBodFFrT1RENkJTbms1SHhnblUwQzduQWdZSUhmYUxHWGdVWmFwZHNJWHVkaWI5bV83ZTQ3alJ1UQ?oc=5",
@@ -667,16 +673,16 @@
    "published": "2026-12-14T04:08:05+00:00"
   },
   {
-   "title": "기술주 반등에 환호한 亞증시…日 2% 상승 [Asia오전]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FX3gwNVpvZUU1Y01PVFlXVmlHUGFfMW1TMnltd1ZpODl3MkRfdUJxS2sxTldGQUk2VGRzV2ctSlZ6UnZQSmlzVFQ4S0lUNFBhYjQyRXlHZnlKTEV1SzFDSFZBVktUZ0da0gFuQVVfeXFMTXVyLVZKT0NxRzFnWVhScXdDRGZRWE14RkQwSzAtcWVmT1ctaVZ6QmVVeDhveHV4SzFQNkd1ZXJ4RXVuZUJBVlBBSjB4WDdqX2ZXM3hzRDAyWUFyRGZ1VjRDbURMRGE0QzJyR1hTZnc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-14T02:43:11+00:00"
-  },
-  {
    "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"(종합)",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OdHZINGZCN21QQ05lR0lfczRMUjBMeGlXZEZUbnlPQUJ1UnlBNmFINjR1ell2OEVsaHBhSFdZbV9wU2tFM0lUYUdEWnA0WEpRX0JydVpXZ1Z2YXVGazc5YU1fMmptQXVRcDJpSTdCX09iWUFu?oc=5",
    "source": "연합뉴스 한민족센터",
    "published": "2026-12-14T01:49:09+00:00"
+  },
+  {
+   "title": "李대통령 韓 주식시장 저평가 여전…지금 가장 저렴",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40NHBBalMxRC1tWHlyQUZiS3g3Uk90a0VXZ2JJemlxREpidTIwdTZFcC1hOUFhY0JwZGFhamRTU2d2Z0pqZE42R1drQVllQWxqMXVJ0gFYQVVfeXFMUFg5OWRxZ0czMGFFSnhXYzN0SDU5UHJUanFsQzN5N2QwbE9VZm00T2hubV8zNERDaWpqVVgxbXNQZHdXZXRZTmNjcnJBbFRnbThkcnk5cUczNw?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-14T00:42:00+00:00"
   },
   {
    "title": "李대통령 “한국 주가 어디까지 오를지 상상에 맡기겠다”",
@@ -701,12 +707,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
    "published": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-08T20:27:00+00:00"
   }
  ]
 }
