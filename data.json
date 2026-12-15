@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T02:39:55+00:00",
- "generatedAtKst": "2026-12-15T11:39:55+09:00",
+ "generatedAt": "2026-12-15T04:32:19+00:00",
+ "generatedAtKst": "2026-12-15T13:32:19+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 4963.86,
+   "price": 4921.43,
    "prevClose": 5131.2402,
-   "change": -167.3802,
-   "changePercent": -3.262,
-   "marketTime": 1797301190,
+   "change": -209.8102,
+   "changePercent": -4.089,
+   "marketTime": 1797307930,
    "dayHigh": 5105.4,
-   "dayLow": 4947.49,
+   "dayLow": 4921.43,
    "spark": [
     5100.5,
     4968.48,
@@ -40,7 +40,7 @@
     5351.0898,
     5064.3198,
     5131.2402,
-    4963.8599
+    4921.4302
    ],
    "provider": "yahoo"
   },
@@ -48,13 +48,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 724.07,
+   "price": 721.05,
    "prevClose": 734.17,
-   "change": -10.1,
-   "changePercent": -1.376,
-   "marketTime": 1797301190,
+   "change": -13.12,
+   "changePercent": -1.787,
+   "marketTime": 1797307930,
    "dayHigh": 738.58,
-   "dayLow": 721.71,
+   "dayLow": 721.05,
    "spark": [
     665.65,
     650.06,
@@ -77,7 +77,7 @@
     733.78,
     707.88,
     734.17,
-    724.07
+    721.05
    ],
    "provider": "yahoo"
   },
@@ -89,7 +89,7 @@
    "prevClose": 7066.1699,
    "change": -81.5899,
    "changePercent": -1.155,
-   "marketTime": 1797285211,
+   "marketTime": 1797282000,
    "dayHigh": 7126.6,
    "dayLow": 6983.69,
    "spark": [
@@ -155,11 +155,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 48499.55,
+   "price": 48499.6,
    "prevClose": 48993.8789,
-   "change": -494.3289,
+   "change": -494.2789,
    "changePercent": -1.009,
-   "marketTime": 1797285216,
+   "marketTime": 1797282000,
    "dayHigh": 49144.18,
    "dayLow": 48495.06,
    "spark": [
@@ -182,7 +182,7 @@
     50735.1719,
     49148.5898,
     48993.8789,
-    48499.5508
+    48499.6016
    ],
    "provider": "yahoo"
   },
@@ -190,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1331.08,
+   "price": 1337.29,
    "prevClose": 1323.3199,
-   "change": 7.7601,
-   "changePercent": 0.586,
-   "marketTime": 1797302388,
-   "dayHigh": 1332.08,
+   "change": 13.9701,
+   "changePercent": 1.056,
+   "marketTime": 1797309131,
+   "dayHigh": 1338.08,
    "dayLow": 1322.88,
    "spark": [
     1333.25,
@@ -219,7 +219,7 @@
     1317.1,
     1325.91,
     1323.3199,
-    1331.08
+    1337.29
    ],
    "provider": "yahoo"
   },
@@ -227,13 +227,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 172300.0,
+   "price": 170200.0,
    "prevClose": 175500.0,
-   "change": -3200.0,
-   "changePercent": -1.823,
-   "marketTime": 1797301195,
+   "change": -5300.0,
+   "changePercent": -3.02,
+   "marketTime": 1797307939,
    "dayHigh": 176400.0,
-   "dayLow": 171300.0,
+   "dayLow": 170100.0,
    "spark": [
     196800.0,
     190300.0,
@@ -256,7 +256,7 @@
     186900.0,
     175900.0,
     175500.0,
-    172300.0
+    170200.0
    ],
    "provider": "yahoo"
   },
@@ -264,13 +264,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1144000.0,
+   "price": 1126000.0,
    "prevClose": 1191000.0,
-   "change": -47000.0,
-   "changePercent": -3.946,
-   "marketTime": 1797301194,
+   "change": -65000.0,
+   "changePercent": -5.458,
+   "marketTime": 1797307939,
    "dayHigh": 1187000.0,
-   "dayLow": 1131000.0,
+   "dayLow": 1126000.0,
    "spark": [
     1120000.0,
     1098000.0,
@@ -293,7 +293,7 @@
     1268000.0,
     1165000.0,
     1191000.0,
-    1144000.0
+    1126000.0
    ],
    "provider": "yahoo"
   },
@@ -412,7 +412,7 @@
    "changePercent": -2.664,
    "marketTime": 1797282001,
    "dayHigh": 443.05,
-   "dayLow": 427.95,
+   "dayLow": 427.98,
    "spark": [
     517.99,
     506.24,
@@ -616,13 +616,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45410.0,
+   "price": 44813.8,
    "prevClose": 47585.7734,
-   "change": -2175.7734,
-   "changePercent": -4.572,
-   "marketTime": 1797302391,
+   "change": -2771.9734,
+   "changePercent": -5.825,
+   "marketTime": 1797309137,
    "dayHigh": 45833.2,
-   "dayLow": 45459.484,
+   "dayLow": 44719.91,
    "spark": [
     60094.0898,
     61161.9102,
@@ -647,7 +647,7 @@
     46930.4453,
     47602.0625,
     47585.7734,
-    45410.0
+    44813.8008
    ],
    "provider": "yahoo"
   }
@@ -672,10 +672,10 @@
    "published": "2026-12-14T08:12:44+00:00"
   },
   {
-   "title": "AI발 사이버 위협에 보안주 주목…국장·미장 동반 매수",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zR0p0czhuS29keWppbkJNLXdTbjNZQllUVzVnTm1yUmhFVDE5R2Zld0VlSEJkVUhhS3htQS1LZFo1LS02eGxTbFNUX28tUzRoREZsNEw5YjVKVU3SAWBBVV95cUxNMkRGQ3lPS0c4RGFXUlZpb01aXy12SGYwTTlUQVV6WWRsUlVycG5CNGFscFFybk14YnM5UnhpeTViUlNadkJDbTFuYUUyMDYzeUd5SVFnT085NnV6Z1BCaTI?oc=5",
+   "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EYlBuTk9Pei1yckNQLW5TUW01VlNfcDZ1X2NpQ3NCOVZSX1B4aEJYWW0wTzBvdDBhclQ1UXJ1Uk1IQTF1NHBZUkM4RXN4RU0yN2pzQkJud3J4Z0XSAWBBVV95cUxQeWJtWURDdXNnNkZzajJER20taE14Rlp2ZGswb0lwZnJRQ1NaNzlUZS1rbGZnbU5MQ3c1V0xYU1JLanZFQXAxRlFkTy1HaXVDcVA2U3gxcVUxdFJwV1NhN2k?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-14T05:31:11+00:00"
+   "published": "2026-12-14T01:49:09+00:00"
   },
   {
    "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황",
