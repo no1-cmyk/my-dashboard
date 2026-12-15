@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T00:41:40+00:00",
- "generatedAtKst": "2026-12-15T09:41:40+09:00",
+ "generatedAt": "2026-12-15T02:39:55+00:00",
+ "generatedAtKst": "2026-12-15T11:39:55+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5053.3,
-   "prevClose": 5064.3198,
-   "change": -11.0198,
-   "changePercent": -0.218,
-   "marketTime": 1797294090,
+   "price": 4963.86,
+   "prevClose": 5131.2402,
+   "change": -167.3802,
+   "changePercent": -3.262,
+   "marketTime": 1797301190,
    "dayHigh": 5105.4,
-   "dayLow": 5053.3,
+   "dayLow": 4947.49,
    "spark": [
     5100.5,
     4968.48,
@@ -39,7 +39,8 @@
     5260.8799,
     5351.0898,
     5064.3198,
-    5053.2998
+    5131.2402,
+    4963.8599
    ],
    "provider": "yahoo"
   },
@@ -47,13 +48,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 733.18,
-   "prevClose": 707.88,
-   "change": 25.3,
-   "changePercent": 3.574,
-   "marketTime": 1797294090,
+   "price": 724.07,
+   "prevClose": 734.17,
+   "change": -10.1,
+   "changePercent": -1.376,
+   "marketTime": 1797301190,
    "dayHigh": 738.58,
-   "dayLow": 731.76,
+   "dayLow": 721.71,
    "spark": [
     665.65,
     650.06,
@@ -75,7 +76,8 @@
     724.63,
     733.78,
     707.88,
-    733.18
+    734.17,
+    724.07
    ],
    "provider": "yahoo"
   },
@@ -188,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1326.1,
+   "price": 1331.08,
    "prevClose": 1323.3199,
-   "change": 2.7801,
-   "changePercent": 0.21,
-   "marketTime": 1797295298,
-   "dayHigh": 1327.69,
+   "change": 7.7601,
+   "changePercent": 0.586,
+   "marketTime": 1797302388,
+   "dayHigh": 1332.08,
    "dayLow": 1322.88,
    "spark": [
     1333.25,
@@ -217,7 +219,7 @@
     1317.1,
     1325.91,
     1323.3199,
-    1326.1
+    1331.08
    ],
    "provider": "yahoo"
   },
@@ -225,13 +227,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 173650.0,
+   "price": 172300.0,
    "prevClose": 175500.0,
-   "change": -1850.0,
-   "changePercent": -1.054,
-   "marketTime": 1797294100,
-   "dayHigh": 175300.0,
-   "dayLow": 172700.0,
+   "change": -3200.0,
+   "changePercent": -1.823,
+   "marketTime": 1797301195,
+   "dayHigh": 176400.0,
+   "dayLow": 171300.0,
    "spark": [
     196800.0,
     190300.0,
@@ -254,7 +256,7 @@
     186900.0,
     175900.0,
     175500.0,
-    173650.0
+    172300.0
    ],
    "provider": "yahoo"
   },
@@ -262,13 +264,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1157000.0,
+   "price": 1144000.0,
    "prevClose": 1191000.0,
-   "change": -34000.0,
-   "changePercent": -2.855,
-   "marketTime": 1797294101,
+   "change": -47000.0,
+   "changePercent": -3.946,
+   "marketTime": 1797301194,
    "dayHigh": 1187000.0,
-   "dayLow": 1156000.0,
+   "dayLow": 1131000.0,
    "spark": [
     1120000.0,
     1098000.0,
@@ -291,7 +293,7 @@
     1268000.0,
     1165000.0,
     1191000.0,
-    1157000.0
+    1144000.0
    ],
    "provider": "yahoo"
   },
@@ -614,13 +616,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45766.97,
+   "price": 45410.0,
    "prevClose": 47585.7734,
-   "change": -1818.8034,
-   "changePercent": -3.822,
-   "marketTime": 1797295297,
+   "change": -2175.7734,
+   "changePercent": -4.572,
+   "marketTime": 1797302391,
    "dayHigh": 45833.2,
-   "dayLow": 45601.027,
+   "dayLow": 45459.484,
    "spark": [
     60094.0898,
     61161.9102,
@@ -645,29 +647,29 @@
     46930.4453,
     47602.0625,
     47585.7734,
-    45766.9688
+    45410.0
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90M2JTSHYxa0R1UjBTN3k5bGRNWldUNEFLM2xpRmhoenBLSlFUVEpCa0h3TXk1V2x3M0huZzNuUmp6WU10cHpOUVN0czJpV1RXbWEzUkZPZ1AxUQ?oc=5",
+   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-15T00:55:29+00:00"
+  },
+  {
+   "title": "기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' [뉴욕증시 브리핑]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yVlFKVDlJRlhLMDhoLVpkTlp2UmRuUnBaTjBkVktJWHdnZkNGakgtQ1hZQWdJZzBzX1NfSW56Z015NUl0TENvdHVwQjdLQld5U3IwLVZfbDJaQQ?oc=5",
    "source": "한국경제",
-   "published": "2026-12-14T10:44:55+00:00"
+   "published": "2026-12-14T22:12:08+00:00"
   },
   {
    "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-14T08:12:44+00:00"
-  },
-  {
-   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-14T05:55:16+00:00"
   },
   {
    "title": "AI발 사이버 위협에 보안주 주목…국장·미장 동반 매수",
