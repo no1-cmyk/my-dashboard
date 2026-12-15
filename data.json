@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T10:44:12+00:00",
- "generatedAtKst": "2026-12-15T19:44:12+09:00",
+ "generatedAt": "2026-12-15T12:25:03+00:00",
+ "generatedAtKst": "2026-12-15T21:25:03+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -15,7 +15,7 @@
    "prevClose": 5131.2402,
    "change": -121.2002,
    "changePercent": -2.362,
-   "marketTime": 1797316350,
+   "marketTime": 1797332740,
    "dayHigh": 5105.4,
    "dayLow": 4899.99,
    "spark": [
@@ -52,7 +52,7 @@
    "prevClose": 734.17,
    "change": 6.35,
    "changePercent": 0.865,
-   "marketTime": 1797316370,
+   "marketTime": 1797332740,
    "dayHigh": 740.66,
    "dayLow": 715.98,
    "spark": [
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1339.29,
+   "price": 1342.83,
    "prevClose": 1323.3199,
-   "change": 15.9701,
-   "changePercent": 1.207,
-   "marketTime": 1797331450,
+   "change": 19.5101,
+   "changePercent": 1.474,
+   "marketTime": 1797337498,
    "dayHigh": 1344.98,
    "dayLow": 1322.88,
    "spark": [
@@ -219,7 +219,7 @@
     1317.1,
     1325.91,
     1323.3199,
-    1339.29
+    1342.83
    ],
    "provider": "yahoo"
   },
@@ -616,11 +616,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45310.63,
+   "price": 45424.5,
    "prevClose": 45696.6406,
-   "change": -386.0106,
-   "changePercent": -0.845,
-   "marketTime": 1797331451,
+   "change": -272.1406,
+   "changePercent": -0.596,
+   "marketTime": 1797337499,
    "dayHigh": 45833.2,
    "dayLow": 43655.395,
    "spark": [
@@ -647,7 +647,7 @@
     47602.0625,
     47585.7734,
     45696.6406,
-    45310.6289
+    45424.5
    ],
    "provider": "yahoo"
   }
@@ -673,9 +673,9 @@
   },
   {
    "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXZoYi1CN2xNQmFNVHBidGIxdHBtWGJNZEFnejNkQS1jT0JhUkZ4QVdrdU1JSy14VXgwYkFSX0dxdzEyVkRGNDJIR0l1U2JfbkhibVFzMmZ5UEotb3FuM1pkYTdDR3R4MHc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-15T06:24:45+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RUFpxTE5VclNQelVELUhpT0RueVZpRmVRS3lHMWxhbjZZMFRxSm5WWkczQjBYQ1pyelpTZEJ0WE5TTWxfOUlMVVNFeWlpRXJTYUpYTkJraVpQMGZoR2tYNEdIV3hFQQ?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-15T06:24:00+00:00"
   },
   {
    "title": "기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' [뉴욕증시 브리핑]",
@@ -690,10 +690,10 @@
    "published": "2026-12-14T08:12:44+00:00"
   },
   {
-   "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EYlBuTk9Pei1yckNQLW5TUW01VlNfcDZ1X2NpQ3NCOVZSX1B4aEJYWW0wTzBvdDBhclQ1UXJ1Uk1IQTF1NHBZUkM4RXN4RU0yN2pzQkJud3J4Z0XSAWBBVV95cUxQeWJtWURDdXNnNkZzajJER20taE14Rlp2ZGswb0lwZnJRQ1NaNzlUZS1rbGZnbU5MQ3c1V0xYU1JLanZFQXAxRlFkTy1HaXVDcVA2U3gxcVUxdFJwV1NhN2k?oc=5",
+   "title": "AI발 사이버 위협에 보안주 주목…국장·미장 동반 매수",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zR0p0czhuS29keWppbkJNLXdTbjNZQllUVzVnTm1yUmhFVDE5R2Zld0VlSEJkVUhhS3htQS1LZFo1LS02eGxTbFNUX28tUzRoREZsNEw5YjVKVU3SAWBBVV95cUxNMkRGQ3lPS0c4RGFXUlZpb01aXy12SGYwTTlUQVV6WWRsUlVycG5CNGFscFFybk14YnM5UnhpeTViUlNadkJDbTFuYUUyMDYzeUd5SVFnT085NnV6Z1BCaTI?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-14T01:49:09+00:00"
+   "published": "2026-12-14T05:31:11+00:00"
   },
   {
    "title": "전쟁 리스크 완화에 반도체 '활짝'…전문가가 짚은 미국 증권시장 현황",
