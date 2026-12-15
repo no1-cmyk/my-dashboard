@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T23:19:37+00:00",
- "generatedAtKst": "2026-12-15T08:19:37+09:00",
+ "generatedAt": "2026-12-15T00:41:40+00:00",
+ "generatedAtKst": "2026-12-15T09:41:40+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5131.24,
-   "prevClose": 5351.0898,
-   "change": -219.8498,
-   "changePercent": -4.109,
-   "marketTime": 1797246340,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 5053.3,
+   "prevClose": 5064.3198,
+   "change": -11.0198,
+   "changePercent": -0.218,
+   "marketTime": 1797294090,
+   "dayHigh": 5105.4,
+   "dayLow": 5053.3,
    "spark": [
     5100.5,
     4968.48,
@@ -38,7 +38,8 @@
     5328.4102,
     5260.8799,
     5351.0898,
-    5064.3198
+    5064.3198,
+    5053.2998
    ],
    "provider": "yahoo"
   },
@@ -46,13 +47,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 734.17,
-   "prevClose": 733.78,
-   "change": 0.39,
-   "changePercent": 0.053,
-   "marketTime": 1797246340,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 733.18,
+   "prevClose": 707.88,
+   "change": 25.3,
+   "changePercent": 3.574,
+   "marketTime": 1797294090,
+   "dayHigh": 738.58,
+   "dayLow": 731.76,
    "spark": [
     665.65,
     650.06,
@@ -73,7 +74,8 @@
     729.53,
     724.63,
     733.78,
-    707.88
+    707.88,
+    733.18
    ],
    "provider": "yahoo"
   },
@@ -186,13 +188,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1323.98,
-   "prevClose": 1325.91,
-   "change": -1.93,
-   "changePercent": -0.146,
-   "marketTime": 1797290377,
-   "dayHigh": 1324.22,
-   "dayLow": 1323.49,
+   "price": 1326.1,
+   "prevClose": 1323.3199,
+   "change": 2.7801,
+   "changePercent": 0.21,
+   "marketTime": 1797295298,
+   "dayHigh": 1327.69,
+   "dayLow": 1322.88,
    "spark": [
     1333.25,
     1335.67,
@@ -214,7 +216,8 @@
     1317.26,
     1317.1,
     1325.91,
-    1323.98
+    1323.3199,
+    1326.1
    ],
    "provider": "yahoo"
   },
@@ -222,13 +225,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 175500.0,
-   "prevClose": 175900.0,
-   "change": -400.0,
-   "changePercent": -0.227,
-   "marketTime": 1797229828,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 173650.0,
+   "prevClose": 175500.0,
+   "change": -1850.0,
+   "changePercent": -1.054,
+   "marketTime": 1797294100,
+   "dayHigh": 175300.0,
+   "dayLow": 172700.0,
    "spark": [
     196800.0,
     190300.0,
@@ -250,7 +253,8 @@
     182400.0,
     186900.0,
     175900.0,
-    175500.0
+    175500.0,
+    173650.0
    ],
    "provider": "yahoo"
   },
@@ -258,13 +262,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1191000.0,
-   "prevClose": 1165000.0,
-   "change": 26000.0,
-   "changePercent": 2.232,
-   "marketTime": 1797229802,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 1157000.0,
+   "prevClose": 1191000.0,
+   "change": -34000.0,
+   "changePercent": -2.855,
+   "marketTime": 1797294101,
+   "dayHigh": 1187000.0,
+   "dayLow": 1156000.0,
    "spark": [
     1120000.0,
     1098000.0,
@@ -286,7 +290,8 @@
     1229000.0,
     1268000.0,
     1165000.0,
-    1191000.0
+    1191000.0,
+    1157000.0
    ],
    "provider": "yahoo"
   },
@@ -405,7 +410,7 @@
    "changePercent": -2.664,
    "marketTime": 1797282001,
    "dayHigh": 443.05,
-   "dayLow": 427.98,
+   "dayLow": 427.95,
    "spark": [
     517.99,
     506.24,
@@ -609,13 +614,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45408.2,
+   "price": 45766.97,
    "prevClose": 47585.7734,
-   "change": -2177.5734,
-   "changePercent": -4.576,
-   "marketTime": 1797290377,
-   "dayHigh": 47920.723,
-   "dayLow": 45194.914,
+   "change": -1818.8034,
+   "changePercent": -3.822,
+   "marketTime": 1797295297,
+   "dayHigh": 45833.2,
+   "dayLow": 45601.027,
    "spark": [
     60094.0898,
     61161.9102,
@@ -640,7 +645,7 @@
     46930.4453,
     47602.0625,
     47585.7734,
-    45408.1992
+    45766.9688
    ],
    "provider": "yahoo"
   }
