@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T08:57:50+00:00",
- "generatedAtKst": "2026-12-15T17:57:50+09:00",
+ "generatedAt": "2026-12-15T10:44:12+00:00",
+ "generatedAtKst": "2026-12-15T19:44:12+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1338.9,
+   "price": 1339.29,
    "prevClose": 1323.3199,
-   "change": 15.5801,
-   "changePercent": 1.177,
-   "marketTime": 1797325065,
+   "change": 15.9701,
+   "changePercent": 1.207,
+   "marketTime": 1797331450,
    "dayHigh": 1344.98,
    "dayLow": 1322.88,
    "spark": [
@@ -219,7 +219,7 @@
     1317.1,
     1325.91,
     1323.3199,
-    1338.9
+    1339.29
    ],
    "provider": "yahoo"
   },
@@ -412,7 +412,7 @@
    "changePercent": -2.664,
    "marketTime": 1797282001,
    "dayHigh": 443.05,
-   "dayLow": 427.95,
+   "dayLow": 427.98,
    "spark": [
     517.99,
     506.24,
@@ -616,11 +616,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44548.85,
+   "price": 45310.63,
    "prevClose": 45696.6406,
-   "change": -1147.7906,
-   "changePercent": -2.512,
-   "marketTime": 1797325071,
+   "change": -386.0106,
+   "changePercent": -0.845,
+   "marketTime": 1797331451,
    "dayHigh": 45833.2,
    "dayLow": 43655.395,
    "spark": [
@@ -647,12 +647,18 @@
     47602.0625,
     47585.7734,
     45696.6406,
-    44548.8516
+    45310.6289
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-15T10:02:14+00:00"
+  },
   {
    "title": "[단독] 美 주식 주말 거래 시작…서학개미는 내년 상반기에나 [거래시간 전쟁 ①]",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LYzNtZWVZQUxIakJ5TlpWZzJfYnlscHZKRmlza09LV01aZURsX01DR28xN29pUHZGSlhFbEExNkJVaHNQRmxzZUNaQUY0dW1BYjRrcTFaRnlsa0xHSzhn?oc=5",
@@ -664,12 +670,6 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ja19WUy02b294THFsekJhYk56YjI0eWhpbmhTMzJ3MlFKV1Ytakg5dmNSd0hhLUVVOFFYRjk5eEp2b2hxWGN6Z05mSjlDNml4NHBjWE5nWEV0eS01Zkl5cmd1bmFTOXM3TTk5RE1qV215andT?oc=5",
    "source": "연합뉴스 한민족센터",
    "published": "2026-12-15T07:13:48+00:00"
-  },
-  {
-   "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-15T06:59:28+00:00"
   },
   {
    "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
