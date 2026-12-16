@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T11:40:08+00:00",
- "generatedAtKst": "2026-12-16T20:40:08+09:00",
+ "generatedAt": "2026-12-16T12:45:00+00:00",
+ "generatedAtKst": "2026-12-16T21:45:00+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1353.28,
+   "price": 1352.49,
    "prevClose": 1323.24,
-   "change": 30.04,
-   "changePercent": 2.27,
-   "marketTime": 1797421207,
+   "change": 29.25,
+   "changePercent": 2.21,
+   "marketTime": 1797425094,
    "dayHigh": 1359.41,
    "dayLow": 1339.04,
    "spark": [
@@ -220,7 +220,7 @@
     1325.91,
     1323.3199,
     1323.24,
-    1353.28
+    1352.49
    ],
    "provider": "yahoo"
   },
@@ -380,7 +380,7 @@
    "changePercent": -3.239,
    "marketTime": 1797368401,
    "dayHigh": 333.37,
-   "dayLow": 327.65,
+   "dayLow": 327.63,
    "spark": [
     352.78,
     351.91,
@@ -619,11 +619,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 43939.29,
+   "price": 44164.99,
    "prevClose": 44234.3945,
-   "change": -295.1045,
-   "changePercent": -0.667,
-   "marketTime": 1797421203,
+   "change": -69.4045,
+   "changePercent": -0.157,
+   "marketTime": 1797425098,
    "dayHigh": 45093.348,
    "dayLow": 43568.59,
    "spark": [
@@ -650,59 +650,59 @@
     47585.7734,
     45696.6406,
     44234.3945,
-    43939.2891
+    44164.9883
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZR29ua0VUZWxSdnFMVGgyMUJrNW9lRGxvY1Z1bFBWOEhIM21zV0g3UnZpRU15blVPZWdHVjdPMXZZODMwbWI2VDRNR3V5WUdlSXR6a1dfX1FCdy11QVhv?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-12-16T08:38:52+00:00"
+   "title": "비트코인, 나스닥·테슬라 폭락에도 버텼다…연준 금리 인상 충격도 이겨낼까?",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1YzZnd2xUaUd5bnZzQ05CaElaZDdodG1pQWxwQV9HTUg1Q2hTRllVUDRkUEZZZVJHZHVSclZmODA2bXZJS3pnTHFB?oc=5",
+   "source": "코인리더스",
+   "published": "2026-12-08T08:28:00+00:00"
   },
   {
-   "title": "하락세 이어지는 亞 증시…日 1.23% 하락 [Asia오전]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44R0dNZG94NXN3UmR3bFlBSzZYZzUySkhuU2kwT0FKSWhOc1lkRk4xTjdVZ19FMzF0UDR1NFp0dFo5VHp2UVUxRWJxUlc0d2ZhaEpCVmxkc1dFeDMxTWxDTmNwN2NRV0xM0gFuQVVfeXFMTWlTMUd6aWxVSXZlekJzYkNSZlZCSWRuaVo3VW9CSTd4dmxqcGxlYTl3RzZPa25iVllLVkt5bEhLaldDeVZTVTl3VEZZX0t3eDZpaVhnSUFlZ2xQSEc5OTF3SjhQTnYzVFMyNFVUN2c?oc=5",
+   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-07T21:47:42+00:00"
+  },
+  {
+   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-07T21:39:21+00:00"
+  },
+  {
+   "title": "AI 자금 조달 우려에 기술주 급락…메타·테슬라 실적에 쏠린 눈[이번주 美 증시는]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xeTdzSHFTby1WaGVSZWJQMFdOVnRQLXltdi0xamhzY3NvVlJvMnJtUGJ6N1hpRzFScnU4RktGODBTR05Ca3JQOXpfdVJLZ280NjE4TUo5d0RmSzhrVWdVd1FqYVJmUklk0gFuQVVfeXFMT09PS2ZmYUNzLUZmSmVqNzNpamhNb3djSlBzLXd3NU9NcVFZTVp1NW13S3RXc3RrYTF6dEM0QWY5Wkl6STdnNmhzQ2otbEVwbjFjUk5keXc1S0ExM1VhZ3ZaQ0l5Yjdtd0tsVlRsQkE?oc=5",
    "source": "머니투데이",
-   "published": "2026-12-16T04:23:11+00:00"
+   "published": "2026-10-19T07:00:00+00:00"
   },
   {
-   "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ja19WUy02b294THFsekJhYk56YjI0eWhpbmhTMzJ3MlFKV1Ytakg5dmNSd0hhLUVVOFFYRjk5eEp2b2hxWGN6Z05mSjlDNml4NHBjWE5nWEV0eS01Zkl5cmd1bmFTOXM3TTk5RE1qV215andT?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-15T07:13:48+00:00"
-  },
-  {
-   "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RUFpxTE5VclNQelVELUhpT0RueVZpRmVRS3lHMWxhbjZZMFRxSm5WWkczQjBYQ1pyelpTZEJ0WE5TTWxfOUlMVVNFeWlpRXJTYUpYTkJraVpQMGZoR2tYNEdIV3hFQQ?oc=5",
-   "source": "news.sbs.co.kr",
-   "published": "2026-12-15T06:24:00+00:00"
-  },
-  {
-   "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-14T08:12:44+00:00"
-  },
-  {
-   "title": "AI발 사이버 위협에 보안주 주목…국장·미장 동반 매수",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zR0p0czhuS29keWppbkJNLXdTbjNZQllUVzVnTm1yUmhFVDE5R2Zld0VlSEJkVUhhS3htQS1LZFo1LS02eGxTbFNUX28tUzRoREZsNEw5YjVKVU3SAWBBVV95cUxNMkRGQ3lPS0c4RGFXUlZpb01aXy12SGYwTTlUQVV6WWRsUlVycG5CNGFscFFybk14YnM5UnhpeTViUlNadkJDbTFuYUUyMDYzeUd5SVFnT085NnV6Z1BCaTI?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-14T05:31:11+00:00"
-  },
-  {
-   "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
+   "title": "“테슬라 너마저”...국장 피해 미장 갔다 50조원 날린 서학개미",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00c3QtNEJEUUVSMy1pYVFzVm9oclBTelZ2MW9KMUZRbTh2U3VqdU5GSXl6NlNDS2JpS1ljRC11dWRiV244RERSbTlEM2oyejl0ME01RA?oc=5",
    "source": "매일경제",
-   "published": "2026-12-10T20:00:00+00:00"
+   "published": "2026-08-02T07:00:00+00:00"
   },
   {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-08T20:27:00+00:00"
+   "title": "유가 급등·알파벳 테슬라 급락…뉴욕증시 하락 출발",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYWJMdDZkOXdSaFlURUxNTC1JOFJqbnBpSDJhUzFmQ1FlcGtoWjh2N2ZGV2QxekUwSUxwU2ZuYmEyMzJ0SS1mNUxSRzhfcHdFaTltcV9xNDdfYXV4Mm1wbjR3ZTI?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-07-23T07:00:00+00:00"
+  },
+  {
+   "title": "나스닥·테슬라 24시간 거래한다…코인판 덮친 ‘新 서학개미’ 돌풍",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yM2ZuRWpNOUFISnBMWGNjNWdCRkdHMG1oVGZQMWlybWFlNy14dnFBaGtqQ0FmSzhaRUtoTFk2bEVWeUpaeGJXSkthQlJmMGJKdnc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-04-24T07:00:00+00:00"
+  },
+  {
+   "title": "서학개미 베팅 통했다…S&P 3배·나스닥 2배 수익률",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNUo4UWxhTk5SY0huSGNoM3NZWE90bHlFcS04X1VVOHhyOXhPOVNDbFVPaHJwemMyTFpzOFAwakdHdU5IS2VwWk4wMS02TXJ5WHo4QW56RHB5QQ?oc=5",
+   "source": "한국경제",
+   "published": "2025-09-17T07:00:00+00:00"
   }
  ]
 }
