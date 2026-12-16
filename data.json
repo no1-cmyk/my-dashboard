@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T23:04:42+00:00",
- "generatedAtKst": "2026-12-17T08:04:42+09:00",
+ "generatedAt": "2026-12-16T23:59:08+00:00",
+ "generatedAtKst": "2026-12-17T08:59:08+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -193,13 +193,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1354.63,
+   "price": 1354.27,
    "prevClose": 1323.24,
-   "change": 31.39,
-   "changePercent": 2.372,
-   "marketTime": 1797462282,
-   "dayHigh": 1354.68,
-   "dayLow": 1354.59,
+   "change": 31.03,
+   "changePercent": 2.345,
+   "marketTime": 1797465547,
+   "dayHigh": 1355.3,
+   "dayLow": 1353.18,
    "spark": [
     1333.25,
     1335.67,
@@ -223,7 +223,7 @@
     1325.91,
     1323.3199,
     1323.24,
-    1354.63
+    1354.27
    ],
    "provider": "yahoo"
   },
@@ -313,7 +313,7 @@
    "changePercent": -0.715,
    "marketTime": 1797454801,
    "dayHigh": 371.61,
-   "dayLow": 358.955,
+   "dayLow": 358.93,
    "spark": [
     380.11,
     383.72,
@@ -492,7 +492,7 @@
    "change": -0.58,
    "changePercent": -0.231,
    "marketTime": 1797454800,
-   "dayHigh": 251.01,
+   "dayHigh": 250.88,
    "dayLow": 245.56,
    "spark": [
     257.89,
@@ -528,7 +528,7 @@
    "change": 20.19,
    "changePercent": 3.07,
    "marketTime": 1797454801,
-   "dayHigh": 681.27,
+   "dayHigh": 681.31,
    "dayLow": 661.551,
    "spark": [
     618.87,
@@ -631,11 +631,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 43935.59,
+   "price": 43981.08,
    "prevClose": 44234.3945,
-   "change": -298.8045,
-   "changePercent": -0.676,
-   "marketTime": 1797462280,
+   "change": -253.3145,
+   "changePercent": -0.573,
+   "marketTime": 1797465547,
    "dayHigh": 45093.348,
    "dayLow": 42559.08,
    "spark": [
@@ -662,7 +662,7 @@
     47585.7734,
     45696.6406,
     44234.3945,
-    43935.5898
+    43981.0781
    ],
    "provider": "yahoo"
   }
@@ -705,16 +705,16 @@
    "published": "2026-12-14T08:12:44+00:00"
   },
   {
+   "title": "AI발 사이버 위협에 보안주 주목…국장·미장 동반 매수",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zR0p0czhuS29keWppbkJNLXdTbjNZQllUVzVnTm1yUmhFVDE5R2Zld0VlSEJkVUhhS3htQS1LZFo1LS02eGxTbFNUX28tUzRoREZsNEw5YjVKVU3SAWBBVV95cUxNMkRGQ3lPS0c4RGFXUlZpb01aXy12SGYwTTlUQVV6WWRsUlVycG5CNGFscFFybk14YnM5UnhpeTViUlNadkJDbTFuYUUyMDYzeUd5SVFnT085NnV6Z1BCaTI?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-14T05:31:11+00:00"
+  },
+  {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
    "published": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-08T20:27:00+00:00"
   }
  ]
 }
