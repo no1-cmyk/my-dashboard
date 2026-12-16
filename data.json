@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T08:50:33+00:00",
- "generatedAtKst": "2026-12-16T17:50:33+09:00",
+ "generatedAt": "2026-12-16T09:46:16+00:00",
+ "generatedAtKst": "2026-12-16T18:46:16+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,12 +190,12 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1353.77,
+   "price": 1356.98,
    "prevClose": 1323.24,
-   "change": 30.53,
-   "changePercent": 2.307,
-   "marketTime": 1797411029,
-   "dayHigh": 1356.56,
+   "change": 33.74,
+   "changePercent": 2.55,
+   "marketTime": 1797414370,
+   "dayHigh": 1359.41,
    "dayLow": 1339.04,
    "spark": [
     1333.25,
@@ -220,7 +220,7 @@
     1325.91,
     1323.3199,
     1323.24,
-    1353.77
+    1356.98
    ],
    "provider": "yahoo"
   },
@@ -619,13 +619,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44349.59,
+   "price": 43793.29,
    "prevClose": 44234.3945,
-   "change": 115.1955,
-   "changePercent": 0.26,
-   "marketTime": 1797411031,
+   "change": -441.1045,
+   "changePercent": -0.997,
+   "marketTime": 1797414373,
    "dayHigh": 45093.348,
-   "dayLow": 43898.043,
+   "dayLow": 43568.59,
    "spark": [
     61210.9844,
     59747.7656,
@@ -650,7 +650,7 @@
     47585.7734,
     45696.6406,
     44234.3945,
-    44349.5898
+    43793.2891
    ],
    "provider": "yahoo"
   }
@@ -699,10 +699,10 @@
    "published": "2026-12-08T20:27:00+00:00"
   },
   {
-   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-07T21:47:42+00:00"
+   "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-07T08:00:00+00:00"
   }
  ]
 }
