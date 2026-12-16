@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T07:34:33+00:00",
- "generatedAtKst": "2026-12-16T16:34:33+09:00",
+ "generatedAt": "2026-12-16T08:50:33+00:00",
+ "generatedAtKst": "2026-12-16T17:50:33+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1348.38,
+   "price": 1353.77,
    "prevClose": 1323.24,
-   "change": 25.14,
-   "changePercent": 1.9,
-   "marketTime": 1797406463,
+   "change": 30.53,
+   "changePercent": 2.307,
+   "marketTime": 1797411029,
    "dayHigh": 1356.56,
    "dayLow": 1339.04,
    "spark": [
@@ -220,7 +220,7 @@
     1325.91,
     1323.3199,
     1323.24,
-    1348.38
+    1353.77
    ],
    "provider": "yahoo"
   },
@@ -619,11 +619,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44148.64,
+   "price": 44349.59,
    "prevClose": 44234.3945,
-   "change": -85.7545,
-   "changePercent": -0.194,
-   "marketTime": 1797406473,
+   "change": 115.1955,
+   "changePercent": 0.26,
+   "marketTime": 1797411031,
    "dayHigh": 45093.348,
    "dayLow": 43898.043,
    "spark": [
@@ -650,17 +650,17 @@
     47585.7734,
     45696.6406,
     44234.3945,
-    44148.6406
+    44349.5898
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "[단독] 美 주식 주말 거래 시작…서학개미는 내년 상반기에나 [거래시간 전쟁 ①]",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LYzNtZWVZQUxIakJ5TlpWZzJfYnlscHZKRmlza09LV01aZURsX01DR28xN29pUHZGSlhFbEExNkJVaHNQRmxzZUNaQUY0dW1BYjRrcTFaRnlsa0xHSzhn?oc=5",
+   "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZR29ua0VUZWxSdnFMVGgyMUJrNW9lRGxvY1Z1bFBWOEhIM21zV0g3UnZpRU15blVPZWdHVjdPMXZZODMwbWI2VDRNR3V5WUdlSXR6a1dfX1FCdy11QVhv?oc=5",
    "source": "MTN 머니투데이방송",
-   "published": "2026-12-15T08:39:33+00:00"
+   "published": "2026-12-16T08:38:52+00:00"
   },
   {
    "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
