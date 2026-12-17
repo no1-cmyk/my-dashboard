@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T09:42:10+00:00",
- "generatedAtKst": "2026-12-17T18:42:10+09:00",
+ "generatedAt": "2026-12-17T10:38:29+00:00",
+ "generatedAtKst": "2026-12-17T19:38:29+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1345.71,
+   "price": 1345.07,
    "prevClose": 1340.89,
-   "change": 4.82,
-   "changePercent": 0.359,
-   "marketTime": 1797500527,
+   "change": 4.18,
+   "changePercent": 0.312,
+   "marketTime": 1797503908,
    "dayHigh": 1355.3,
    "dayLow": 1344.18,
    "spark": [
@@ -225,7 +225,7 @@
     1323.3199,
     1323.24,
     1340.89,
-    1345.71
+    1345.0699
    ],
    "provider": "yahoo"
   },
@@ -633,12 +633,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44961.63,
+   "price": 45485.64,
    "prevClose": 43988.5391,
-   "change": 973.0909,
-   "changePercent": 2.212,
-   "marketTime": 1797500531,
-   "dayHigh": 45267.24,
+   "change": 1497.1009,
+   "changePercent": 3.403,
+   "marketTime": 1797503905,
+   "dayHigh": 45456.668,
    "dayLow": 43844.637,
    "spark": [
     59747.7656,
@@ -664,7 +664,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    44961.6289
+    45485.6406
    ],
    "provider": "yahoo"
   }
@@ -696,9 +696,9 @@
   },
   {
    "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXZoYi1CN2xNQmFNVHBidGIxdHBtWGJNZEFnejNkQS1jT0JhUkZ4QVdrdU1JSy14VXgwYkFSX0dxdzEyVkRGNDJIR0l1U2JfbkhibVFzMmZ5UEotb3FuM1pkYTdDR3R4MHc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-15T06:24:45+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RUFpxTE5VclNQelVELUhpT0RueVZpRmVRS3lHMWxhbjZZMFRxSm5WWkczQjBYQ1pyelpTZEJ0WE5TTWxfOUlMVVNFeWlpRXJTYUpYTkJraVpQMGZoR2tYNEdIV3hFQQ?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-15T06:24:00+00:00"
   },
   {
    "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
