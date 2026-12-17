@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T22:29:48+00:00",
- "generatedAtKst": "2026-12-18T07:29:48+09:00",
+ "generatedAt": "2026-12-17T23:03:21+00:00",
+ "generatedAtKst": "2026-12-18T08:03:21+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -193,13 +193,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1339.89,
+   "price": 1339.86,
    "prevClose": 1340.89,
-   "change": -1.0,
-   "changePercent": -0.075,
-   "marketTime": 1797546586,
-   "dayHigh": 1355.3,
-   "dayLow": 1338.97,
+   "change": -1.03,
+   "changePercent": -0.077,
+   "marketTime": 1797548599,
+   "dayHigh": 1339.92,
+   "dayLow": 1339.85,
    "spark": [
     1335.67,
     1333.01,
@@ -223,7 +223,7 @@
     1323.3199,
     1323.24,
     1340.89,
-    1339.89
+    1339.86
    ],
    "provider": "yahoo"
   },
@@ -312,7 +312,7 @@
    "change": 12.47,
    "changePercent": 3.43,
    "marketTime": 1797541200,
-   "dayHigh": 381.1,
+   "dayHigh": 381.11,
    "dayLow": 371.08,
    "spark": [
     383.72,
@@ -528,7 +528,7 @@
    "change": 25.89,
    "changePercent": 3.819,
    "marketTime": 1797541201,
-   "dayHigh": 712.32,
+   "dayHigh": 712.45,
    "dayLow": 687.5,
    "spark": [
     616.38,
@@ -631,11 +631,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45579.98,
+   "price": 45510.69,
    "prevClose": 43988.5391,
-   "change": 1591.4409,
-   "changePercent": 3.618,
-   "marketTime": 1797546583,
+   "change": 1522.1509,
+   "changePercent": 3.46,
+   "marketTime": 1797548599,
    "dayHigh": 46411.395,
    "dayLow": 43844.637,
    "spark": [
@@ -662,7 +662,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45579.9805
+    45510.6914
    ],
    "provider": "yahoo"
   }
@@ -705,16 +705,16 @@
    "published": "2026-12-15T06:24:00+00:00"
   },
   {
-   "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-14T08:12:44+00:00"
-  },
-  {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
    "published": "2026-12-10T20:00:00+00:00"
+  },
+  {
+   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-09T08:00:00+00:00"
   }
  ]
 }
