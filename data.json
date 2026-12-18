@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T22:01:38+00:00",
- "generatedAtKst": "2026-12-19T07:01:38+09:00",
+ "generatedAt": "2026-12-18T23:00:18+00:00",
+ "generatedAtKst": "2026-12-19T08:00:18+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -125,7 +125,7 @@
    "prevClose": 24420.1797,
    "change": 468.0003,
    "changePercent": 1.916,
-   "marketTime": 1797631296,
+   "marketTime": 1797632159,
    "dayHigh": 24897.027,
    "dayLow": 24312.744,
    "spark": [
@@ -193,11 +193,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1342.98,
+   "price": 1344.02,
    "prevClose": 1353.2,
-   "change": -10.22,
-   "changePercent": -0.755,
-   "marketTime": 1797631200,
+   "change": -9.18,
+   "changePercent": -0.678,
+   "marketTime": 1797634184,
    "dayHigh": 1349.68,
    "dayLow": 1335.27,
    "spark": [
@@ -223,7 +223,7 @@
     1323.24,
     1340.89,
     1353.2,
-    1342.98
+    1344.02
    ],
    "provider": "yahoo"
   },
@@ -631,12 +631,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45979.17,
+   "price": 45651.41,
    "prevClose": 44772.5352,
-   "change": 1206.6348,
-   "changePercent": 2.695,
-   "marketTime": 1797631296,
-   "dayHigh": 46006.63,
+   "change": 878.8748,
+   "changePercent": 1.963,
+   "marketTime": 1797634816,
+   "dayHigh": 46057.027,
    "dayLow": 43881.867,
    "spark": [
     60378.1992,
@@ -662,7 +662,7 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    45979.1719
+    45651.4102
    ],
    "provider": "yahoo"
   }
@@ -693,10 +693,10 @@
    "published": "2026-12-15T07:13:48+00:00"
   },
   {
-   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-14T05:55:16+00:00"
+   "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXZoYi1CN2xNQmFNVHBidGIxdHBtWGJNZEFnejNkQS1jT0JhUkZ4QVdrdU1JSy14VXgwYkFSX0dxdzEyVkRGNDJIR0l1U2JfbkhibVFzMmZ5UEotb3FuM1pkYTdDR3R4MHc?oc=5",
+   "source": "SBS 뉴스",
+   "published": "2026-12-15T06:24:45+00:00"
   },
   {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
@@ -711,10 +711,10 @@
    "published": "2026-12-09T08:00:00+00:00"
   },
   {
-   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
-   "source": "YTN",
-   "published": "2026-12-07T08:00:00+00:00"
+   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-07T21:47:42+00:00"
   }
  ]
 }
