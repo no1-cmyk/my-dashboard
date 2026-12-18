@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T21:05:10+00:00",
- "generatedAtKst": "2026-12-19T06:05:10+09:00",
+ "generatedAt": "2026-12-18T22:01:38+00:00",
+ "generatedAtKst": "2026-12-19T07:01:38+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -89,7 +89,7 @@
    "prevClose": 7196.6001,
    "change": 104.7299,
    "changePercent": 1.455,
-   "marketTime": 1797627909,
+   "marketTime": 1797630032,
    "dayHigh": 7317.13,
    "dayLow": 7181.06,
    "spark": [
@@ -125,7 +125,7 @@
    "prevClose": 24420.1797,
    "change": 468.0003,
    "changePercent": 1.916,
-   "marketTime": 1797627909,
+   "marketTime": 1797631296,
    "dayHigh": 24897.027,
    "dayLow": 24312.744,
    "spark": [
@@ -161,7 +161,7 @@
    "prevClose": 48973.7891,
    "change": 600.8409,
    "changePercent": 1.227,
-   "marketTime": 1797627909,
+   "marketTime": 1797630041,
    "dayHigh": 49850.11,
    "dayLow": 49019.63,
    "spark": [
@@ -193,11 +193,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1342.37,
+   "price": 1342.98,
    "prevClose": 1353.2,
-   "change": -10.83,
-   "changePercent": -0.8,
-   "marketTime": 1797627908,
+   "change": -10.22,
+   "changePercent": -0.755,
+   "marketTime": 1797631200,
    "dayHigh": 1349.68,
    "dayLow": 1335.27,
    "spark": [
@@ -223,7 +223,7 @@
     1323.24,
     1340.89,
     1353.2,
-    1342.37
+    1342.98
    ],
    "provider": "yahoo"
   },
@@ -232,9 +232,9 @@
    "name": "삼성전자",
    "currency": "KRW",
    "price": 178100.0,
-   "prevClose": 174000.0,
-   "change": 4100.0,
-   "changePercent": 2.356,
+   "prevClose": 179000.0,
+   "change": -900.0,
+   "changePercent": -0.503,
    "marketTime": 1797575426,
    "dayHigh": 180900.0,
    "dayLow": 175900.0,
@@ -260,7 +260,8 @@
     175500.0,
     171700.0,
     174000.0,
-    179000.0
+    179000.0,
+    178100.0
    ],
    "provider": "yahoo"
   },
@@ -269,9 +270,9 @@
    "name": "SK하이닉스",
    "currency": "KRW",
    "price": 1225000.0,
-   "prevClose": 1176000.0,
-   "change": 49000.0,
-   "changePercent": 4.167,
+   "prevClose": 1224000.0,
+   "change": 1000.0,
+   "changePercent": 0.082,
    "marketTime": 1797575429,
    "dayHigh": 1267000.0,
    "dayLow": 1194000.0,
@@ -297,7 +298,8 @@
     1191000.0,
     1155000.0,
     1176000.0,
-    1224000.0
+    1224000.0,
+    1225000.0
    ],
    "provider": "yahoo"
   },
@@ -593,10 +595,10 @@
    "symbol": "SOXL",
    "name": "SOXL",
    "currency": "USD",
-   "price": 45.3,
+   "price": 45.27,
    "prevClose": 45.1,
-   "change": 0.2,
-   "changePercent": 0.443,
+   "change": 0.17,
+   "changePercent": 0.377,
    "marketTime": 1797627600,
    "dayHigh": 45.47,
    "dayLow": 40.375,
@@ -621,7 +623,7 @@
     30.14,
     35.96,
     45.1,
-    45.3
+    45.27
    ],
    "provider": "yahoo"
   },
@@ -629,12 +631,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45544.19,
+   "price": 45979.17,
    "prevClose": 44772.5352,
-   "change": 771.6548,
-   "changePercent": 1.724,
-   "marketTime": 1797627908,
-   "dayHigh": 45884.19,
+   "change": 1206.6348,
+   "changePercent": 2.695,
+   "marketTime": 1797631296,
+   "dayHigh": 46006.63,
    "dayLow": 43881.867,
    "spark": [
     60378.1992,
@@ -660,7 +662,7 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    45544.1914
+    45979.1719
    ],
    "provider": "yahoo"
   }
@@ -691,12 +693,6 @@
    "published": "2026-12-15T07:13:48+00:00"
   },
   {
-   "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXZoYi1CN2xNQmFNVHBidGIxdHBtWGJNZEFnejNkQS1jT0JhUkZ4QVdrdU1JSy14VXgwYkFSX0dxdzEyVkRGNDJIR0l1U2JfbkhibVFzMmZ5UEotb3FuM1pkYTdDR3R4MHc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-15T06:24:45+00:00"
-  },
-  {
    "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
    "source": "머니투데이",
@@ -713,6 +709,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T08:00:00+00:00"
   }
  ]
 }
