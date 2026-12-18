@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T05:37:02+00:00",
- "generatedAtKst": "2026-12-18T14:37:02+09:00",
+ "generatedAt": "2026-12-18T06:47:56+00:00",
+ "generatedAtKst": "2026-12-18T15:47:56+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5160.37,
+   "price": 5130.4,
    "prevClose": 5153.6602,
-   "change": 6.7098,
-   "changePercent": 0.13,
-   "marketTime": 1797571020,
+   "change": -23.2602,
+   "changePercent": -0.451,
+   "marketTime": 1797575270,
    "dayHigh": 5236.44,
-   "dayLow": 5125.33,
+   "dayLow": 5113.76,
    "spark": [
     5067.4399,
     5137.8901,
@@ -41,7 +41,7 @@
     5010.04,
     5039.6899,
     5153.6602,
-    5160.3701
+    5130.3999
    ],
    "provider": "yahoo"
   },
@@ -49,11 +49,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 750.14,
-   "prevClose": 732.52,
-   "change": 17.62,
-   "changePercent": 2.405,
-   "marketTime": 1797571020,
+   "price": 745.89,
+   "prevClose": 743.46,
+   "change": 2.43,
+   "changePercent": 0.327,
+   "marketTime": 1797575270,
    "dayHigh": 756.89,
    "dayLow": 742.03,
    "spark": [
@@ -78,7 +78,8 @@
     734.17,
     740.52,
     732.52,
-    750.14
+    743.46,
+    745.89
    ],
    "provider": "yahoo"
   },
@@ -194,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1342.18,
+   "price": 1341.6,
    "prevClose": 1353.2,
-   "change": -11.02,
-   "changePercent": -0.814,
-   "marketTime": 1797572221,
+   "change": -11.6,
+   "changePercent": -0.857,
+   "marketTime": 1797576466,
    "dayHigh": 1345.9,
    "dayLow": 1335.27,
    "spark": [
@@ -224,7 +225,7 @@
     1323.24,
     1340.89,
     1353.2,
-    1342.1801
+    1341.6
    ],
    "provider": "yahoo"
   },
@@ -232,13 +233,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 178000.0,
+   "price": 176400.0,
    "prevClose": 179000.0,
-   "change": -1000.0,
-   "changePercent": -0.559,
-   "marketTime": 1797571022,
+   "change": -2600.0,
+   "changePercent": -1.453,
+   "marketTime": 1797574799,
    "dayHigh": 180900.0,
-   "dayLow": 176600.0,
+   "dayLow": 175900.0,
    "spark": [
     194700.0,
     196900.0,
@@ -262,7 +263,7 @@
     171700.0,
     174000.0,
     179000.0,
-    178000.0
+    176400.0
    ],
    "provider": "yahoo"
   },
@@ -270,11 +271,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1221000.0,
+   "price": 1218000.0,
    "prevClose": 1224000.0,
-   "change": -3000.0,
-   "changePercent": -0.245,
-   "marketTime": 1797571022,
+   "change": -6000.0,
+   "changePercent": -0.49,
+   "marketTime": 1797574799,
    "dayHigh": 1267000.0,
    "dayLow": 1194000.0,
    "spark": [
@@ -300,7 +301,7 @@
     1155000.0,
     1176000.0,
     1224000.0,
-    1221000.0
+    1218000.0
    ],
    "provider": "yahoo"
   },
@@ -525,9 +526,9 @@
    "name": "메타",
    "currency": "USD",
    "price": 703.8,
-   "prevClose": 657.72,
-   "change": 46.08,
-   "changePercent": 7.006,
+   "prevClose": 677.91,
+   "change": 25.89,
+   "changePercent": 3.819,
    "marketTime": 1797541201,
    "dayHigh": 712.32,
    "dayLow": 687.5,
@@ -551,7 +552,8 @@
     687.34,
     659.14,
     657.72,
-    677.91
+    677.91,
+    703.8
    ],
    "provider": "yahoo"
   },
@@ -631,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44800.38,
+   "price": 44804.96,
    "prevClose": 43988.5391,
-   "change": 811.8409,
-   "changePercent": 1.846,
-   "marketTime": 1797572216,
+   "change": 816.4209,
+   "changePercent": 1.856,
+   "marketTime": 1797576473,
    "dayHigh": 45415.117,
    "dayLow": 44324.973,
    "spark": [
@@ -662,7 +664,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    44800.3789
+    44804.9609
    ],
    "provider": "yahoo"
   }
@@ -694,9 +696,9 @@
   },
   {
    "title": "\"한·일·타이완 보유한 미국 주식 역대 최대…달러화에 잠재적 위험\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXZoYi1CN2xNQmFNVHBidGIxdHBtWGJNZEFnejNkQS1jT0JhUkZ4QVdrdU1JSy14VXgwYkFSX0dxdzEyVkRGNDJIR0l1U2JfbkhibVFzMmZ5UEotb3FuM1pkYTdDR3R4MHc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-15T06:24:45+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RUFpxTE5VclNQelVELUhpT0RueVZpRmVRS3lHMWxhbjZZMFRxSm5WWkczQjBYQ1pyelpTZEJ0WE5TTWxfOUlMVVNFeWlpRXJTYUpYTkJraVpQMGZoR2tYNEdIV3hFQQ?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-15T06:24:00+00:00"
   },
   {
    "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
