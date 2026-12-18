@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T11:33:04+00:00",
- "generatedAtKst": "2026-12-18T20:33:04+09:00",
+ "generatedAt": "2026-12-18T12:42:45+00:00",
+ "generatedAtKst": "2026-12-18T21:42:45+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -195,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1345.38,
+   "price": 1345.69,
    "prevClose": 1353.2,
-   "change": -7.82,
-   "changePercent": -0.578,
-   "marketTime": 1797593581,
+   "change": -7.51,
+   "changePercent": -0.555,
+   "marketTime": 1797597756,
    "dayHigh": 1349.68,
    "dayLow": 1335.27,
    "spark": [
@@ -225,7 +225,7 @@
     1323.24,
     1340.89,
     1353.2,
-    1345.38
+    1345.6899
    ],
    "provider": "yahoo"
   },
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44475.21,
+   "price": 44457.1,
    "prevClose": 44772.5352,
-   "change": -297.3252,
-   "changePercent": -0.664,
-   "marketTime": 1797593581,
+   "change": -315.4352,
+   "changePercent": -0.705,
+   "marketTime": 1797597763,
    "dayHigh": 45415.117,
    "dayLow": 44213.6,
    "spark": [
@@ -664,12 +664,18 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    44475.2109
+    44457.1016
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WUmNvM1BUZlZxOE1kblhTazZnenhrY0tGVnhESFdzRUlnazhfb2JRdFRjb0cydGZSLU9aZWhaM2tib09KeDFoTklDR2NnSmZmdEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-18T06:00:05+00:00"
+  },
   {
    "title": "美금융당국, 파생상품시장도 24시간·365일 거래 검토",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT0o5NENhbWFZYk1Oa3BsWmpYaS1HSkk1RWM0UFhDcjRUWllVZG4zYnhUVm1MUE1xUm5tNG4yWXdzWkNjY1NRdzJQNjdOZ1k5ZnkwZ2gxWUF0c3F5cXVyVkNSc1Q0eTd3SUh4eVNMZU5rUHRRNWUxdVRyd2t6VnRTaw?oc=5",
@@ -711,12 +717,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
    "published": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-09T08:00:00+00:00"
   }
  ]
 }
