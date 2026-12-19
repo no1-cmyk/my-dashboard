@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T20:58:09+00:00",
- "generatedAtKst": "2026-12-20T05:58:09+09:00",
+ "generatedAt": "2026-12-19T21:29:00+00:00",
+ "generatedAtKst": "2026-12-20T06:29:00+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46988.22,
+   "price": 47180.65,
    "prevClose": 45702.8281,
-   "change": 1285.3919,
-   "changePercent": 2.812,
-   "marketTime": 1797713885,
+   "change": 1477.8219,
+   "changePercent": 3.234,
+   "marketTime": 1797715737,
    "dayHigh": 47388.99,
    "dayLow": 45702.73,
    "spark": [
@@ -665,12 +665,18 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46988.2188
+    47180.6484
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qcW5WU2pza2V0YmtuakFsYVdPWHV6T0JrMkRKMGt5Z1BZRGY2NXdYT3NFOE16R3dMVk1EWjVfYkVDTW9YbEpPaUxaN2tpMVBydGVmRG5ITzhLRDDSAWBBVV95cUxNSzlocmZBMUNRUVRCUHlGTndFRUFHNkVKdW10MG1MOWJFSVFtSzY1Q2RQQ0xIZ2ZHekpNMmNZa1lhQTB0RDJJX29HYW1xb3p3OTZEeWZrV0x3OXl4MTZSNzA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-19T21:00:02+00:00"
+  },
   {
    "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzlkSjc2cUx1SnFYeExZUmFqMFpFOW5JYkc3Y0c3Z0VDZDZZXzQ2UTlBSXQwRmQzRXV3LVNYTTJ4UkJEM3RKRGhQTEM1SWx2NElIZWI0WGV6NWhveHhlaGtoRWpoLTJXaE9WYzFiV1pFUDVMcVNab0ZRbm5XM1ZJOA?oc=5",
@@ -709,15 +715,9 @@
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSMWlEUzV4R1lockRBeWp6UUZHSmhadTVZVnUtRjhSeFdwWWEzSm01a0pER0hsLTdzNXBBTWMzcVAzM2xQVTVEWVlIZlE0aWhBQlFocmVpTWxBUDN6dVEtUnFFZGlsVThDVUZpNGE3S3UzZmZz?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-08T20:27:12+00:00"
-  },
-  {
-   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-07T21:47:42+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-09T08:00:00+00:00"
   }
  ]
 }
