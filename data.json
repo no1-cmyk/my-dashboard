@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T12:37:10+00:00",
- "generatedAtKst": "2026-12-19T21:37:10+09:00",
+ "generatedAt": "2026-12-19T13:35:39+00:00",
+ "generatedAtKst": "2026-12-19T22:35:39+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47124.72,
+   "price": 47144.86,
    "prevClose": 45702.8281,
-   "change": 1421.8919,
-   "changePercent": 3.111,
-   "marketTime": 1797683828,
+   "change": 1442.0319,
+   "changePercent": 3.155,
+   "marketTime": 1797687338,
    "dayHigh": 47369.99,
    "dayLow": 45702.73,
    "spark": [
@@ -665,7 +665,7 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47124.7188
+    47144.8594
    ],
    "provider": "yahoo"
   }
@@ -699,7 +699,7 @@
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
-   "published": "2026-12-10T20:00:00+00:00"
+   "published": "2026-12-11T08:00:00+00:00"
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
