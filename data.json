@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T20:01:08+00:00",
- "generatedAtKst": "2026-12-20T05:01:08+09:00",
+ "generatedAt": "2026-12-19T20:58:09+00:00",
+ "generatedAtKst": "2026-12-20T05:58:09+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46891.03,
+   "price": 46988.22,
    "prevClose": 45702.8281,
-   "change": 1188.2019,
-   "changePercent": 2.6,
-   "marketTime": 1797710467,
+   "change": 1285.3919,
+   "changePercent": 2.812,
+   "marketTime": 1797713885,
    "dayHigh": 47388.99,
    "dayLow": 45702.73,
    "spark": [
@@ -665,7 +665,7 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46891.0312
+    46988.2188
    ],
    "provider": "yahoo"
   }
@@ -696,6 +696,12 @@
    "published": "2026-12-16T08:38:52+00:00"
   },
   {
+   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-14T05:55:16+00:00"
+  },
+  {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
@@ -712,12 +718,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
    "source": "아시아경제",
    "published": "2026-12-07T21:47:42+00:00"
-  },
-  {
-   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
-   "source": "YTN",
-   "published": "2026-12-07T08:00:00+00:00"
   }
  ]
 }
