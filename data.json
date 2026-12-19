@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T23:57:25+00:00",
- "generatedAtKst": "2026-12-19T08:57:25+09:00",
+ "generatedAt": "2026-12-19T00:52:09+00:00",
+ "generatedAtKst": "2026-12-19T09:52:09+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -194,10 +194,10 @@
    "name": "원/달러",
    "currency": "KRW",
    "price": 1344.02,
-   "prevClose": 1353.2,
-   "change": -9.18,
-   "changePercent": -0.678,
-   "marketTime": 1797637785,
+   "prevClose": 1338.8,
+   "change": 5.22,
+   "changePercent": 0.39,
+   "marketTime": 1797640761,
    "dayHigh": 1349.68,
    "dayLow": 1335.27,
    "spark": [
@@ -223,6 +223,7 @@
     1323.24,
     1340.89,
     1353.2,
+    1338.8,
     1344.02
    ],
    "provider": "yahoo"
@@ -631,13 +632,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45734.36,
+   "price": 46191.5,
    "prevClose": 44772.5352,
-   "change": 961.8248,
-   "changePercent": 2.148,
-   "marketTime": 1797638244,
-   "dayHigh": 46057.027,
-   "dayLow": 43881.867,
+   "change": 1418.9648,
+   "changePercent": 3.169,
+   "marketTime": 1797641526,
+   "dayHigh": 46243.023,
+   "dayLow": 45702.73,
    "spark": [
     60378.1992,
     60494.7109,
@@ -662,7 +663,7 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    45734.3594
+    46191.5
    ],
    "provider": "yahoo"
   }
@@ -699,6 +700,12 @@
    "published": "2026-12-15T06:24:45+00:00"
   },
   {
+   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-14T05:55:16+00:00"
+  },
+  {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
    "source": "매일경제",
@@ -709,12 +716,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-07T21:47:42+00:00"
   }
  ]
 }
