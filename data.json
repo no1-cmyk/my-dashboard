@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T08:09:23+00:00",
- "generatedAtKst": "2026-12-19T17:09:23+09:00",
+ "generatedAt": "2026-12-19T09:06:05+00:00",
+ "generatedAtKst": "2026-12-19T18:06:05+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -91,7 +91,7 @@
    "prevClose": 7196.6001,
    "change": 104.7299,
    "changePercent": 1.455,
-   "marketTime": 1797630032,
+   "marketTime": 1797627600,
    "dayHigh": 7317.13,
    "dayLow": 7181.06,
    "spark": [
@@ -159,11 +159,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 49574.63,
+   "price": 49574.6,
    "prevClose": 48973.7891,
-   "change": 600.8409,
+   "change": 600.8109,
    "changePercent": 1.227,
-   "marketTime": 1797630041,
+   "marketTime": 1797627600,
    "dayHigh": 49850.11,
    "dayLow": 49019.63,
    "spark": [
@@ -634,12 +634,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47282.8,
+   "price": 47024.31,
    "prevClose": 45702.8281,
-   "change": 1579.9719,
-   "changePercent": 3.457,
-   "marketTime": 1797667757,
-   "dayHigh": 47285.734,
+   "change": 1321.4819,
+   "changePercent": 2.891,
+   "marketTime": 1797671166,
+   "dayHigh": 47369.99,
    "dayLow": 45702.73,
    "spark": [
     60494.7109,
@@ -665,7 +665,7 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47282.8008
+    47024.3086
    ],
    "provider": "yahoo"
   }
