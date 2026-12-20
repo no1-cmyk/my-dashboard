@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T01:42:07+00:00",
- "generatedAtKst": "2026-12-20T10:42:07+09:00",
+ "generatedAt": "2026-12-20T02:34:03+00:00",
+ "generatedAtKst": "2026-12-20T11:34:03+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,13 +634,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47000.92,
+   "price": 46701.51,
    "prevClose": 45702.8281,
-   "change": 1298.0919,
-   "changePercent": 2.84,
-   "marketTime": 1797730925,
+   "change": 998.6819,
+   "changePercent": 2.185,
+   "marketTime": 1797734010,
    "dayHigh": 47038.066,
-   "dayLow": 46840.87,
+   "dayLow": 46648.965,
    "spark": [
     60494.7109,
     59866.3711,
@@ -665,7 +665,7 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47000.9219
+    46701.5117
    ],
    "provider": "yahoo"
   }
@@ -690,12 +690,6 @@
    "published": "2026-12-18T06:00:05+00:00"
   },
   {
-   "title": "\"한미 증시, 내년 상반기 반등 전망…미 경기 확장·실질금리 플러스 우호적\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQkJxbE9oQlBaLWxMSzJ4Tk5JR1EySDM5WW1mNnB1NXN5WXhsTXJ0TGR6TXhpZUdQV3dpV1Z4c2ZXTWFwYm52Q3FIZXpNbjhQSGx4eXZhTnhTS0VrOVU2X9IBeEFVX3lxTE5Ia3lOeV9GN2JhQm5DMkNVcTRqX2NEeVhFUFBmc3dRVVlsbEo4MjNpUFZNSjdINWRra2N1a0dxaWZxRUV4cHlkTHR5MmZuR3ZfRmdhVWs4NUxsMHd1VlZYSElQSXJSN2dSVWtIVXFYdEExRWw3Y3RJUA?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-16T18:00:00+00:00"
-  },
-  {
    "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZR29ua0VUZWxSdnFMVGgyMUJrNW9lRGxvY1Z1bFBWOEhIM21zV0g3UnZpRU15blVPZWdHVjdPMXZZODMwbWI2VDRNR3V5WUdlSXR6a1dfX1FCdy11QVhv?oc=5",
    "source": "MTN 머니투데이방송",
@@ -718,6 +712,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
