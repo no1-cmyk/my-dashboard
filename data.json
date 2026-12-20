@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T11:31:56+00:00",
- "generatedAtKst": "2026-12-20T20:31:56+09:00",
+ "generatedAt": "2026-12-20T12:39:53+00:00",
+ "generatedAtKst": "2026-12-20T21:39:53+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46458.19,
+   "price": 46455.04,
    "prevClose": 47046.8398,
-   "change": -588.6498,
-   "changePercent": -1.251,
-   "marketTime": 1797766312,
+   "change": -591.7998,
+   "changePercent": -1.258,
+   "marketTime": 1797770388,
    "dayHigh": 47038.066,
    "dayLow": 46272.17,
    "spark": [
@@ -665,7 +665,7 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46458.1914
+    46455.0391
    ],
    "provider": "yahoo"
   }
@@ -682,6 +682,12 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5",
    "source": "머니투데이",
    "published": "2026-12-20T05:29:47+00:00"
+  },
+  {
+   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LOWhyZkExQ1FRVEJQeUZOd0VFQUc2RUp1bXQwbUw5YkVJUW1LNjVDZFBDTEhnZkd6Sk0yY1lrWWFBMHREMklfb0dhbXFvenc5NkR5ZmtXTHc5eXgxNlI3MNIBYEFVX3lxTE1LOWhyZkExQ1FRVEJQeUZOd0VFQUc2RUp1bXQwbUw5YkVJUW1LNjVDZFBDTEhnZkd6Sk0yY1lrWWFBMHREMklfb0dhbXFvenc5NkR5ZmtXTHc5eXgxNlI3MA?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-19T21:00:02+00:00"
   },
   {
    "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
@@ -712,12 +718,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
