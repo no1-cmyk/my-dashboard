@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T20:46:04+00:00",
- "generatedAtKst": "2026-12-21T05:46:04+09:00",
+ "generatedAt": "2026-12-20T21:42:16+00:00",
+ "generatedAtKst": "2026-12-21T06:42:16+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46710.13,
+   "price": 46283.06,
    "prevClose": 47046.8398,
-   "change": -336.7098,
-   "changePercent": -0.716,
-   "marketTime": 1797799564,
+   "change": -763.7798,
+   "changePercent": -1.623,
+   "marketTime": 1797802934,
    "dayHigh": 47361.457,
    "dayLow": 46065.48,
    "spark": [
@@ -665,7 +665,7 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46710.1289
+    46283.0586
    ],
    "provider": "yahoo"
   }
@@ -714,10 +714,10 @@
    "published": "2026-12-09T08:00:00+00:00"
   },
   {
-   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
-   "source": "YTN",
-   "published": "2026-12-07T08:00:00+00:00"
+   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
