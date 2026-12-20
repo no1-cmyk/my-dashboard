@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T06:06:53+00:00",
- "generatedAtKst": "2026-12-20T15:06:53+09:00",
+ "generatedAt": "2026-12-20T07:28:12+00:00",
+ "generatedAtKst": "2026-12-20T16:28:12+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,15 +634,14 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46501.16,
-   "prevClose": 45702.8281,
-   "change": 798.3319,
-   "changePercent": 1.747,
-   "marketTime": 1797746807,
+   "price": 46428.27,
+   "prevClose": 47046.8398,
+   "change": -618.5698,
+   "changePercent": -1.315,
+   "marketTime": 1797751689,
    "dayHigh": 47038.066,
    "dayLow": 46272.17,
    "spark": [
-    60494.7109,
     59866.3711,
     59321.4219,
     59959.4844,
@@ -665,17 +664,18 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46501.1602
+    47046.8398,
+    46428.2695
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qcW5WU2pza2V0YmtuakFsYVdPWHV6T0JrMkRKMGt5Z1BZRGY2NXdYT3NFOE16R3dMVk1EWjVfYkVDTW9YbEpPaUxaN2tpMVBydGVmRG5ITzhLRDDSAWBBVV95cUxNSzlocmZBMUNRUVRCUHlGTndFRUFHNkVKdW10MG1MOWJFSVFtSzY1Q2RQQ0xIZ2ZHekpNMmNZa1lhQTB0RDJJX29HYW1xb3p3OTZEeWZrV0x3OXl4MTZSNzA?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-19T21:00:02+00:00"
+   "title": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-20T05:29:47+00:00"
   },
   {
    "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
@@ -696,10 +696,10 @@
    "published": "2026-12-16T08:38:52+00:00"
   },
   {
-   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-14T05:55:16+00:00"
+   "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ja19WUy02b294THFsekJhYk56YjI0eWhpbmhTMzJ3MlFKV1Ytakg5dmNSd0hhLUVVOFFYRjk5eEp2b2hxWGN6Z05mSjlDNml4NHBjWE5nWEV0eS01Zkl5cmd1bmFTOXM3TTk5RE1qV215andT?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-15T07:13:48+00:00"
   },
   {
    "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
