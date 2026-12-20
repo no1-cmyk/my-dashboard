@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T07:28:12+00:00",
- "generatedAtKst": "2026-12-20T16:28:12+09:00",
+ "generatedAt": "2026-12-20T08:13:48+00:00",
+ "generatedAtKst": "2026-12-20T17:13:48+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -634,11 +634,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 46428.27,
+   "price": 46584.94,
    "prevClose": 47046.8398,
-   "change": -618.5698,
-   "changePercent": -1.315,
-   "marketTime": 1797751689,
+   "change": -461.8998,
+   "changePercent": -0.982,
+   "marketTime": 1797754427,
    "dayHigh": 47038.066,
    "dayLow": 46272.17,
    "spark": [
@@ -665,12 +665,18 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46428.2695
+    46584.9414
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "美 ETF로 자금 몰려…올 2조달러 '밀물'",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRUpvY2ZIeGwxZllLVkdPd2dNZ2h0UUhhRTYwVHJwSTZqU0tEdGlaeTdyWHlXTm9vaDE3QXZwRkhQNW11OFl2NXltQ0xNWW1PdlE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-20T07:54:02+00:00"
+  },
   {
    "title": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5",
@@ -682,12 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzlkSjc2cUx1SnFYeExZUmFqMFpFOW5JYkc3Y0c3Z0VDZDZZXzQ2UTlBSXQwRmQzRXV3LVNYTTJ4UkJEM3RKRGhQTEM1SWx2NElIZWI0WGV6NWhveHhlaGtoRWpoLTJXaE9WYzFiV1pFUDVMcVNab0ZRbm5XM1ZJOA?oc=5",
    "source": "이데일리",
    "published": "2026-12-19T01:55:02+00:00"
-  },
-  {
-   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WUmNvM1BUZlZxOE1kblhTazZnenhrY0tGVnhESFdzRUlnazhfb2JRdFRjb0cydGZSLU9aZWhaM2tib09KeDFoTklDR2NnSmZmdEE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-18T06:00:05+00:00"
   },
   {
    "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
