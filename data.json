@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T21:34:29+00:00",
- "generatedAtKst": "2026-12-22T06:34:29+09:00",
+ "generatedAt": "2026-12-21T22:34:43+00:00",
+ "generatedAtKst": "2026-12-22T07:34:43+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -85,7 +85,7 @@
    "prevClose": 7301.3301,
    "change": 47.8299,
    "changePercent": 0.655,
-   "marketTime": 1797888001,
+   "marketTime": 1797889434,
    "dayHigh": 7366.67,
    "dayLow": 7316.62,
    "spark": [
@@ -120,7 +120,7 @@
    "prevClose": 24888.1797,
    "change": 129.1033,
    "changePercent": 0.519,
-   "marketTime": 1797888869,
+   "marketTime": 1797891359,
    "dayHigh": 25174.377,
    "dayLow": 24881.688,
    "spark": [
@@ -155,7 +155,7 @@
    "prevClose": 49574.6289,
    "change": 225.2011,
    "changePercent": 0.454,
-   "marketTime": 1797888001,
+   "marketTime": 1797889439,
    "dayHigh": 49931.82,
    "dayLow": 49654.39,
    "spark": [
@@ -186,11 +186,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1333.25,
+   "price": 1332.51,
    "prevClose": 1338.8,
-   "change": -5.55,
-   "changePercent": -0.415,
-   "marketTime": 1797888867,
+   "change": -6.29,
+   "changePercent": -0.47,
+   "marketTime": 1797892482,
    "dayHigh": 1347.0,
    "dayLow": 1331.53,
    "spark": [
@@ -214,7 +214,7 @@
     1340.89,
     1353.2,
     1338.8,
-    1333.25
+    1332.51
    ],
    "provider": "yahoo"
   },
@@ -223,9 +223,9 @@
    "name": "삼성전자",
    "currency": "KRW",
    "price": 185600.0,
-   "prevClose": 179000.0,
-   "change": 6600.0,
-   "changePercent": 3.687,
+   "prevClose": 178100.0,
+   "change": 7500.0,
+   "changePercent": 4.211,
    "marketTime": 1797834629,
    "dayHigh": 0.0,
    "dayLow": 0.0,
@@ -249,7 +249,8 @@
     171700.0,
     174000.0,
     179000.0,
-    178100.0
+    178100.0,
+    185600.0
    ],
    "provider": "yahoo"
   },
@@ -258,9 +259,9 @@
    "name": "SK하이닉스",
    "currency": "KRW",
    "price": 1247000.0,
-   "prevClose": 1224000.0,
-   "change": 23000.0,
-   "changePercent": 1.879,
+   "prevClose": 1225000.0,
+   "change": 22000.0,
+   "changePercent": 1.796,
    "marketTime": 1797834621,
    "dayHigh": 0.0,
    "dayLow": 0.0,
@@ -284,7 +285,8 @@
     1155000.0,
     1176000.0,
     1224000.0,
-    1225000.0
+    1225000.0,
+    1247000.0
    ],
    "provider": "yahoo"
   },
@@ -438,7 +440,7 @@
    "changePercent": 2.715,
    "marketTime": 1797886801,
    "dayHigh": 296.69,
-   "dayLow": 288.48,
+   "dayLow": 288.5,
    "spark": [
     282.1,
     279.05,
@@ -607,11 +609,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 44819.71,
+   "price": 44960.21,
    "prevClose": 46406.3281,
-   "change": -1586.6181,
-   "changePercent": -3.419,
-   "marketTime": 1797888869,
+   "change": -1446.1181,
+   "changePercent": -3.116,
+   "marketTime": 1797892480,
    "dayHigh": 46405.54,
    "dayLow": 44560.49,
    "spark": [
@@ -638,23 +640,23 @@
     45702.8281,
     47046.8398,
     46406.3281,
-    44819.7109
+    44960.2109
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UMGZCYlhIYnZDM192dUJ3TVpobHpqdzFVamx0WlJpZG0yaTJ5NWtrOGg2ZjFGUHFrbF9JMmo5bldTRkpWZ0ZibzhVaEhjT1dLdnFTYU1jd2lYUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-21T21:30:02+00:00"
+  },
+  {
    "title": "“4년 만에 드디어 찾아올까” … 데이터로 따져본 산타랠리의 비밀",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QcW9IZDdOZUNkMUxIaUY4blczYzhGUF9XdlhJUzVYREw5a0dPWU9taXNaUFc0cnZ5bk1VY213TnZEbGpHa3Q3VmZ3Z242aFl3Wmc?oc=5",
    "source": "매일경제",
    "published": "2026-12-21T20:45:00+00:00"
-  },
-  {
-   "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYkhfalcyNFpyM1U2Yl9LMllSRDYwNnpQV3pKQ0VwQ1U5UHpPUFRhcjBCZlF0RWwzXzFFM3dVV1QweW9Ca2JMX01XS2diaFozdHgtSlNNZ0tCdw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-21T16:11:44+00:00"
   },
   {
    "title": "미국 주식 계속 사도 될까…내년 투자자들이 주목할 시장은",
