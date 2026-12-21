@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T08:37:31+00:00",
- "generatedAtKst": "2026-12-21T17:37:31+09:00",
+ "generatedAt": "2026-12-21T09:52:06+00:00",
+ "generatedAtKst": "2026-12-21T18:52:06+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -191,11 +191,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1334.58,
+   "price": 1333.41,
    "prevClose": 1338.8,
-   "change": -4.22,
-   "changePercent": -0.315,
-   "marketTime": 1797842247,
+   "change": -5.39,
+   "changePercent": -0.403,
+   "marketTime": 1797846721,
    "dayHigh": 1347.0,
    "dayLow": 1331.53,
    "spark": [
@@ -219,7 +219,7 @@
     1340.89,
     1353.2,
     1338.8,
-    1334.58
+    1333.41
    ],
    "provider": "yahoo"
   },
@@ -623,13 +623,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45523.24,
+   "price": 45306.81,
    "prevClose": 46406.3281,
-   "change": -883.0881,
-   "changePercent": -1.903,
-   "marketTime": 1797842248,
+   "change": -1099.5181,
+   "changePercent": -2.369,
+   "marketTime": 1797846720,
    "dayHigh": 46405.54,
-   "dayLow": 45454.918,
+   "dayLow": 45255.895,
    "spark": [
     59321.4219,
     59959.4844,
@@ -654,29 +654,23 @@
     45702.8281,
     47046.8398,
     46406.3281,
-    45523.2383
+    45306.8086
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b2w3OGtsSW1KeXNGUE5iaDYzSTZqZGhubkNZX1ZjS1pmMEdjNXE4aU5sUEQxaEoxOHNuOU1yNEpoMm1pQXdwLUtFUUQ0elNmbHc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-21T08:39:44+00:00"
+  },
+  {
    "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
    "source": "연합뉴스",
    "published": "2026-12-21T07:44:06+00:00"
-  },
-  {
-   "title": "美 ETF로 자금 몰려…올 2조달러 '밀물'",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRUpvY2ZIeGwxZllLVkdPd2dNZ2h0UUhhRTYwVHJwSTZqU0tEdGlaeTdyWHlXTm9vaDE3QXZwRkhQNW11OFl2NXltQ0xNWW1PdlE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-20T07:54:02+00:00"
-  },
-  {
-   "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzlkSjc2cUx1SnFYeExZUmFqMFpFOW5JYkc3Y0c3Z0VDZDZZXzQ2UTlBSXQwRmQzRXV3LVNYTTJ4UkJEM3RKRGhQTEM1SWx2NElIZWI0WGV6NWhveHhlaGtoRWpoLTJXaE9WYzFiV1pFUDVMcVNab0ZRbm5XM1ZJOA?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-19T01:55:02+00:00"
   },
   {
    "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
@@ -707,6 +701,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
