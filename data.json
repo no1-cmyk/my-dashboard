@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T07:10:38+00:00",
- "generatedAtKst": "2026-12-21T16:10:38+09:00",
+ "generatedAt": "2026-12-21T08:37:31+00:00",
+ "generatedAtKst": "2026-12-21T17:37:31+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -191,11 +191,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1332.73,
+   "price": 1334.58,
    "prevClose": 1338.8,
-   "change": -6.07,
-   "changePercent": -0.453,
-   "marketTime": 1797837032,
+   "change": -4.22,
+   "changePercent": -0.315,
+   "marketTime": 1797842247,
    "dayHigh": 1347.0,
    "dayLow": 1331.53,
    "spark": [
@@ -219,7 +219,7 @@
     1340.89,
     1353.2,
     1338.8,
-    1332.73
+    1334.58
    ],
    "provider": "yahoo"
   },
@@ -623,11 +623,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45800.47,
+   "price": 45523.24,
    "prevClose": 46406.3281,
-   "change": -605.8581,
-   "changePercent": -1.306,
-   "marketTime": 1797837036,
+   "change": -883.0881,
+   "changePercent": -1.903,
+   "marketTime": 1797842248,
    "dayHigh": 46405.54,
    "dayLow": 45454.918,
    "spark": [
@@ -654,23 +654,23 @@
     45702.8281,
     47046.8398,
     46406.3281,
-    45800.4688
+    45523.2383
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-21T07:44:06+00:00"
+  },
+  {
    "title": "美 ETF로 자금 몰려…올 2조달러 '밀물'",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRUpvY2ZIeGwxZllLVkdPd2dNZ2h0UUhhRTYwVHJwSTZqU0tEdGlaeTdyWHlXTm9vaDE3QXZwRkhQNW11OFl2NXltQ0xNWW1PdlE?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-20T07:54:02+00:00"
-  },
-  {
-   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qcW5WU2pza2V0YmtuakFsYVdPWHV6T0JrMkRKMGt5Z1BZRGY2NXdYT3NFOE16R3dMVk1EWjVfYkVDTW9YbEpPaUxaN2tpMVBydGVmRG5ITzhLRDDSAWBBVV95cUxNSzlocmZBMUNRUVRCUHlGTndFRUFHNkVKdW10MG1MOWJFSVFtSzY1Q2RQQ0xIZ2ZHekpNMmNZa1lhQTB0RDJJX29HYW1xb3p3OTZEeWZrV0x3OXl4MTZSNzA?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-19T21:00:02+00:00"
   },
   {
    "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
