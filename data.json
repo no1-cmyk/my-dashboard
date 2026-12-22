@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T12:48:11+00:00",
- "generatedAtKst": "2026-12-22T21:48:11+09:00",
+ "generatedAt": "2026-12-22T13:55:27+00:00",
+ "generatedAtKst": "2026-12-22T22:55:27+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -89,7 +89,7 @@
    "prevClose": 7301.3301,
    "change": 47.8299,
    "changePercent": 0.655,
-   "marketTime": 1797886800,
+   "marketTime": 1797889434,
    "dayHigh": 7366.67,
    "dayLow": 7316.62,
    "spark": [
@@ -155,11 +155,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 49799.8,
+   "price": 49799.83,
    "prevClose": 49574.6289,
-   "change": 225.1711,
+   "change": 225.2011,
    "changePercent": 0.454,
-   "marketTime": 1797886800,
+   "marketTime": 1797889439,
    "dayHigh": 49931.82,
    "dayLow": 49654.39,
    "spark": [
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1337.85,
+   "price": 1338.18,
    "prevClose": 1342.4,
-   "change": -4.55,
-   "changePercent": -0.339,
-   "marketTime": 1797943682,
+   "change": -4.22,
+   "changePercent": -0.314,
+   "marketTime": 1797947719,
    "dayHigh": 1343.18,
    "dayLow": 1331.67,
    "spark": [
@@ -219,7 +219,7 @@
     1353.2,
     1338.8,
     1342.4,
-    1337.85
+    1338.1801
    ],
    "provider": "yahoo"
   },
@@ -447,7 +447,7 @@
    "changePercent": 2.715,
    "marketTime": 1797886801,
    "dayHigh": 296.69,
-   "dayLow": 288.48,
+   "dayLow": 288.5,
    "spark": [
     282.1,
     279.05,
@@ -616,11 +616,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45197.23,
+   "price": 45093.99,
    "prevClose": 44984.3203,
-   "change": 212.9097,
-   "changePercent": 0.473,
-   "marketTime": 1797943689,
+   "change": 109.6697,
+   "changePercent": 0.244,
+   "marketTime": 1797947727,
    "dayHigh": 45836.383,
    "dayLow": 44684.35,
    "spark": [
@@ -647,17 +647,17 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    45197.2305
+    45093.9883
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
-   "title": "코스피 5,700 회복이냐 4,700 재시험이냐…연초 증시 가를 두 가지 시나리오",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwWGw5am9GcGNmaE82akpKQWFKbjZSTkZyY015SkdjYnlmUVYzMTdRbHItUVRpWGRZLXk1MXVjTzJPdGVnNC1GVlFQQThIOG8yRm1xR3dYbGR4QQ?oc=5",
+   "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GNkdaNHhnRl9VTW1NRWJqNkI1c3lITjFSaGptZTVITnU0cDIxbTBadVU5T3c5ZExubG1ETTBwbVh3TGJKTklWa1hTRlQ5UmljTVFKU09sZGpfQQ?oc=5",
    "source": "한국경제",
-   "published": "2026-12-21T23:13:40+00:00"
+   "published": "2026-12-22T00:17:45+00:00"
   },
   {
    "title": "[오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기?",
