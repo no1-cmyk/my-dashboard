@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T09:45:49+00:00",
- "generatedAtKst": "2026-12-22T18:45:49+09:00",
+ "generatedAt": "2026-12-22T10:42:44+00:00",
+ "generatedAtKst": "2026-12-22T19:42:44+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1339.13,
+   "price": 1338.75,
    "prevClose": 1342.4,
-   "change": -3.27,
-   "changePercent": -0.244,
-   "marketTime": 1797932743,
+   "change": -3.65,
+   "changePercent": -0.272,
+   "marketTime": 1797936159,
    "dayHigh": 1343.18,
    "dayLow": 1331.67,
    "spark": [
@@ -219,7 +219,7 @@
     1353.2,
     1338.8,
     1342.4,
-    1339.13
+    1338.75
    ],
    "provider": "yahoo"
   },
@@ -616,11 +616,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 45382.55,
+   "price": 45566.65,
    "prevClose": 44984.3203,
-   "change": 398.2297,
-   "changePercent": 0.885,
-   "marketTime": 1797932747,
+   "change": 582.3297,
+   "changePercent": 1.295,
+   "marketTime": 1797936161,
    "dayHigh": 45836.383,
    "dayLow": 44684.35,
    "spark": [
@@ -647,7 +647,7 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    45382.5508
+    45566.6484
    ],
    "provider": "yahoo"
   }
@@ -658,12 +658,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwWGw5am9GcGNmaE82akpKQWFKbjZSTkZyY015SkdjYnlmUVYzMTdRbHItUVRpWGRZLXk1MXVjTzJPdGVnNC1GVlFQQThIOG8yRm1xR3dYbGR4QQ?oc=5",
    "source": "한국경제",
    "published": "2026-12-21T23:13:40+00:00"
-  },
-  {
-   "title": "[오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기?",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdWwxSktONlBxdThxdVVfa2hteERlNFRnVEp1WlZRc0xtdy1zMnJyTjVVcGIzZ2UyclNzYndXd1NROEdiTTV0RnM5VVhnMEUzYVJUNkRSU1R3ODF1bmh3M9IBeEFVX3lxTE03RWlWYnJvbGtaNjY5OWN2YTRNWVFOczgyaEVNWVZjTG50TFV3ZXZPcnZtam82cHdndmUtWDlsSXFUSlJrR3BkVEV5b21EMl8tWWlVbFpjQjRqYV8xQVZIYkFSOEtlekNFSi1fbHFFSHJhTjl0em9JXw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-21T22:44:11+00:00"
   },
   {
    "title": "“4년 만에 드디어 찾아올까” … 데이터로 따져본 산타랠리의 비밀",
@@ -700,6 +694,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
