@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T07:59:43+00:00",
- "generatedAtKst": "2026-12-23T16:59:43+09:00",
+ "generatedAt": "2026-12-23T08:54:01+00:00",
+ "generatedAtKst": "2026-12-23T17:54:01+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -155,11 +155,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 49781.23,
+   "price": 49799.8,
    "prevClose": 49574.6289,
-   "change": 206.6011,
-   "changePercent": 0.417,
-   "marketTime": 1797975424,
+   "change": 225.1711,
+   "changePercent": 0.454,
+   "marketTime": 1797886800,
    "dayHigh": 49907.04,
    "dayLow": 49585.4,
    "spark": [
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1339.08,
+   "price": 1339.07,
    "prevClose": 1331.51,
-   "change": 7.57,
-   "changePercent": 0.569,
-   "marketTime": 1798012777,
+   "change": 7.56,
+   "changePercent": 0.568,
+   "marketTime": 1798016037,
    "dayHigh": 1340.5,
    "dayLow": 1334.41,
    "spark": [
@@ -220,7 +220,7 @@
     1338.8,
     1342.4,
     1331.51,
-    1339.08
+    1339.0699
    ],
    "provider": "yahoo"
   },
@@ -619,11 +619,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47387.21,
+   "price": 47232.8,
    "prevClose": 47983.5195,
-   "change": -596.3095,
-   "changePercent": -1.243,
-   "marketTime": 1798012778,
+   "change": -750.7195,
+   "changePercent": -1.565,
+   "marketTime": 1798016037,
    "dayHigh": 47973.51,
    "dayLow": 46731.74,
    "spark": [
@@ -650,23 +650,23 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47387.2109
+    47232.8008
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mTnlhZk15TXZ1U2ZhS1NSaTIzal9UVmpyU09oU2NhMEYxTUI0enB4TjllbEtrREpEVnR5SHRCRFg2RTV1c1E1VWFnYm1sOV8zMjkwUWdWVnJpZw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-23T08:06:21+00:00"
+  },
+  {
    "title": "美 주식 시장에 다시 복귀하는 中 투자자들…4년 만에 자금 유입 최대",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZWJaRVZXZk81QXpfeWpVMXlvZklFRlF2cnItMkljQ3RZUGFReE1VeDl4dEZUaWtNRno1bHlvSGlkaTc1R1JoWnB0TkoyaDlpZ0E?oc=5",
    "source": "매일경제",
    "published": "2026-12-23T06:28:55+00:00"
-  },
-  {
-   "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GNkdaNHhnRl9VTW1NRWJqNkI1c3lITjFSaGptZTVITnU0cDIxbTBadVU5T3c5ZExubG1ETTBwbVh3TGJKTklWa1hTRlQ5UmljTVFKU09sZGpfQQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-22T00:17:45+00:00"
   },
   {
    "title": "미국 주식 계속 사도 될까…내년 투자자들이 주목할 시장은",
