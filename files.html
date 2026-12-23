@@ -690,9 +690,10 @@ let uploadBusy = false;
 
 function renderQueue(){
   const box = $("#queue");
-  if(!queue.length){ box.innerHTML = ""; return; }
+  const visible = queue.filter(q => !q.done);   /* 완료된 파일은 목록에서 제외 */
+  if(!visible.length){ box.innerHTML = ""; return; }
   let html = "";
-  for(const q of queue.slice(-10)){
+  for(const q of visible.slice(-10)){
     const bad = q.state.indexOf("실패") === 0;
     const cls = q.done ? " ok" : bad ? " bad" : "";
     html += '<div class="qrow"><div class="qh"><span class="qn">' + esc(q.name) + '</span>' +
@@ -727,6 +728,8 @@ async function drainQueue(){
   const ok = queue.filter(q => q.done).length;
   const bad = queue.filter(q => q.state.indexOf("실패") === 0).length;
   if(ok || bad) toast(bad ? ok + "개 올림 · " + bad + "개 실패" : ok + "개 올렸습니다");
+  for(let i = queue.length - 1; i >= 0; i--) if(queue[i].done) queue.splice(i, 1);
+  renderQueue();
   renderList();
 }
 async function uploadOne(q){
