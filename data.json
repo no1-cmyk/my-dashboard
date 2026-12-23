@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T05:43:50+00:00",
- "generatedAtKst": "2026-12-23T14:43:50+09:00",
+ "generatedAt": "2026-12-23T06:53:08+00:00",
+ "generatedAtKst": "2026-12-23T15:53:08+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5230.71,
+   "price": 5223.44,
    "prevClose": 5290.3398,
-   "change": -59.6298,
-   "changePercent": -1.127,
-   "marketTime": 1798003420,
+   "change": -66.8998,
+   "changePercent": -1.265,
+   "marketTime": 1798007540,
    "dayHigh": 5312.77,
    "dayLow": 5177.49,
    "spark": [
@@ -40,7 +40,7 @@
     5153.6602,
     5150.48,
     5290.3398,
-    5230.71
+    5223.4399
    ],
    "provider": "yahoo"
   },
@@ -48,11 +48,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 739.66,
+   "price": 740.53,
    "prevClose": 759.19,
-   "change": -19.53,
-   "changePercent": -2.572,
-   "marketTime": 1798003430,
+   "change": -18.66,
+   "changePercent": -2.458,
+   "marketTime": 1798007550,
    "dayHigh": 747.13,
    "dayLow": 732.85,
    "spark": [
@@ -77,7 +77,7 @@
     743.46,
     746.92,
     759.19,
-    739.66
+    740.53
    ],
    "provider": "yahoo"
   },
@@ -190,11 +190,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1339.48,
+   "price": 1339.18,
    "prevClose": 1331.51,
-   "change": 7.97,
-   "changePercent": 0.599,
-   "marketTime": 1798004630,
+   "change": 7.67,
+   "changePercent": 0.576,
+   "marketTime": 1798008777,
    "dayHigh": 1340.18,
    "dayLow": 1334.41,
    "spark": [
@@ -220,7 +220,7 @@
     1338.8,
     1342.4,
     1331.51,
-    1339.48
+    1339.1801
    ],
    "provider": "yahoo"
   },
@@ -232,7 +232,7 @@
    "prevClose": 178900.0,
    "change": 1900.0,
    "changePercent": 1.062,
-   "marketTime": 1798003430,
+   "marketTime": 1798007422,
    "dayHigh": 185700.0,
    "dayLow": 179100.0,
    "spark": [
@@ -266,11 +266,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1181000.0,
+   "price": 1177000.0,
    "prevClose": 1182000.0,
-   "change": -1000.0,
-   "changePercent": -0.085,
-   "marketTime": 1798003430,
+   "change": -5000.0,
+   "changePercent": -0.423,
+   "marketTime": 1798007404,
    "dayHigh": 1215000.0,
    "dayLow": 1172000.0,
    "spark": [
@@ -296,7 +296,7 @@
     1225000.0,
     1247000.0,
     1182000.0,
-    1181000.0
+    1177000.0
    ],
    "provider": "yahoo"
   },
@@ -519,7 +519,7 @@
    "change": 19.58,
    "changePercent": 2.748,
    "marketTime": 1797973201,
-   "dayHigh": 735.86,
+   "dayHigh": 735.859,
    "dayLow": 725.08,
    "spark": [
     597.6,
@@ -619,11 +619,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47004.92,
+   "price": 47138.59,
    "prevClose": 44984.3203,
-   "change": 2020.5997,
-   "changePercent": 4.492,
-   "marketTime": 1798004626,
+   "change": 2154.2697,
+   "changePercent": 4.789,
+   "marketTime": 1798008787,
    "dayHigh": 47973.51,
    "dayLow": 46731.74,
    "spark": [
@@ -650,23 +650,23 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    47004.9219
+    47138.5898
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "美 주식 시장에 다시 복귀하는 中 투자자들…4년 만에 자금 유입 최대",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZWJaRVZXZk81QXpfeWpVMXlvZklFRlF2cnItMkljQ3RZUGFReE1VeDl4dEZUaWtNRno1bHlvSGlkaTc1R1JoWnB0TkoyaDlpZ0E?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-23T06:28:55+00:00"
+  },
+  {
    "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GNkdaNHhnRl9VTW1NRWJqNkI1c3lITjFSaGptZTVITnU0cDIxbTBadVU5T3c5ZExubG1ETTBwbVh3TGJKTklWa1hTRlQ5UmljTVFKU09sZGpfQQ?oc=5",
    "source": "한국경제",
    "published": "2026-12-22T00:17:45+00:00"
-  },
-  {
-   "title": "“4년 만에 드디어 찾아올까” … 데이터로 따져본 산타랠리의 비밀",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QcW9IZDdOZUNkMUxIaUY4blczYzhGUF9XdlhJUzVYREw5a0dPWU9taXNaUFc0cnZ5bk1VY213TnZEbGpHa3Q3VmZ3Z242aFl3Wmc?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-21T20:45:00+00:00"
   },
   {
    "title": "미국 주식 계속 사도 될까…내년 투자자들이 주목할 시장은",
