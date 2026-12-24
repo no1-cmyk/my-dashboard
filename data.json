@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T04:48:04+00:00",
- "generatedAtKst": "2026-12-24T13:48:04+09:00",
+ "generatedAt": "2026-12-24T05:45:04+00:00",
+ "generatedAtKst": "2026-12-24T14:45:04+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5248.91,
+   "price": 5271.8,
    "prevClose": 5223.4399,
-   "change": 25.4701,
-   "changePercent": 0.488,
-   "marketTime": 1798086480,
+   "change": 48.3601,
+   "changePercent": 0.926,
+   "marketTime": 1798089900,
    "dayHigh": 5297.6,
-   "dayLow": 5236.93,
+   "dayLow": 5230.48,
    "spark": [
     5006.0298,
     4697.5098,
@@ -41,7 +41,7 @@
     5290.3398,
     5173.4102,
     5223.4399,
-    5248.9102
+    5271.7998
    ],
    "provider": "yahoo"
   },
@@ -49,13 +49,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 735.77,
+   "price": 736.84,
    "prevClose": 744.27,
-   "change": -8.5,
-   "changePercent": -1.142,
-   "marketTime": 1798086480,
+   "change": -7.43,
+   "changePercent": -0.998,
+   "marketTime": 1798089900,
    "dayHigh": 748.84,
-   "dayLow": 734.8,
+   "dayLow": 733.91,
    "spark": [
     665.88,
     650.64,
@@ -78,7 +78,7 @@
     746.92,
     759.19,
     744.27,
-    735.77
+    736.84
    ],
    "provider": "yahoo"
   },
@@ -150,7 +150,7 @@
     24888.1797,
     25017.2793,
     24745.9805,
-    25028.9629
+    25028.9609
    ],
    "provider": "yahoo"
   },
@@ -158,11 +158,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 50106.5,
+   "price": 50106.46,
    "prevClose": 49781.2305,
-   "change": 325.2695,
+   "change": 325.2295,
    "changePercent": 0.653,
-   "marketTime": 1798059600,
+   "marketTime": 1798061703,
    "dayHigh": 50118.84,
    "dayLow": 49794.08,
    "spark": [
@@ -186,7 +186,7 @@
     49574.6289,
     49799.8281,
     49781.2305,
-    50106.5
+    50106.4609
    ],
    "provider": "yahoo"
   },
@@ -194,11 +194,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1335.54,
+   "price": 1333.98,
    "prevClose": 1336.33,
-   "change": -0.79,
-   "changePercent": -0.059,
-   "marketTime": 1798087678,
+   "change": -2.35,
+   "changePercent": -0.176,
+   "marketTime": 1798091101,
    "dayHigh": 1339.4,
    "dayLow": 1333.08,
    "spark": [
@@ -224,7 +224,7 @@
     1342.4,
     1331.51,
     1336.33,
-    1335.54
+    1333.98
    ],
    "provider": "yahoo"
   },
@@ -232,12 +232,12 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 183400.0,
+   "price": 184800.0,
    "prevClose": 180800.0,
-   "change": 2600.0,
-   "changePercent": 1.438,
-   "marketTime": 1798086484,
-   "dayHigh": 184400.0,
+   "change": 4000.0,
+   "changePercent": 2.212,
+   "marketTime": 1798089904,
+   "dayHigh": 184900.0,
    "dayLow": 181600.0,
    "spark": [
     189400.0,
@@ -262,7 +262,7 @@
     185600.0,
     178900.0,
     180800.0,
-    183400.0
+    184800.0
    ],
    "provider": "yahoo"
   },
@@ -270,11 +270,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1176500.0,
+   "price": 1190000.0,
    "prevClose": 1177000.0,
-   "change": -500.0,
-   "changePercent": -0.042,
-   "marketTime": 1798086483,
+   "change": 13000.0,
+   "changePercent": 1.105,
+   "marketTime": 1798089903,
    "dayHigh": 1208000.0,
    "dayLow": 1171000.0,
    "spark": [
@@ -300,7 +300,7 @@
     1247000.0,
     1182000.0,
     1177000.0,
-    1176500.0
+    1190000.0
    ],
    "provider": "yahoo"
   },
@@ -493,7 +493,7 @@
    "change": 0.41,
    "changePercent": 0.15,
    "marketTime": 1798059601,
-   "dayHigh": 273.33,
+   "dayHigh": 273.3,
    "dayLow": 270.01,
    "spark": [
     252.29,
@@ -631,12 +631,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47127.29,
+   "price": 47515.12,
    "prevClose": 47983.5195,
-   "change": -856.2295,
-   "changePercent": -1.784,
-   "marketTime": 1798087649,
-   "dayHigh": 47196.926,
+   "change": -468.3995,
+   "changePercent": -0.976,
+   "marketTime": 1798091103,
+   "dayHigh": 47478.27,
    "dayLow": 46905.84,
    "spark": [
     59535.6602,
@@ -662,7 +662,7 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47127.2891
+    47515.1211
    ],
    "provider": "yahoo"
   }
