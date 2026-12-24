@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T05:45:04+00:00",
- "generatedAtKst": "2026-12-24T14:45:04+09:00",
+ "generatedAt": "2026-12-24T06:53:57+00:00",
+ "generatedAtKst": "2026-12-24T15:53:57+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,11 +11,11 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5271.8,
+   "price": 5246.43,
    "prevClose": 5223.4399,
-   "change": 48.3601,
-   "changePercent": 0.926,
-   "marketTime": 1798089900,
+   "change": 22.9901,
+   "changePercent": 0.44,
+   "marketTime": 1798093970,
    "dayHigh": 5297.6,
    "dayLow": 5230.48,
    "spark": [
@@ -41,7 +41,7 @@
     5290.3398,
     5173.4102,
     5223.4399,
-    5271.7998
+    5246.4302
    ],
    "provider": "yahoo"
   },
@@ -49,11 +49,11 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 736.84,
-   "prevClose": 744.27,
-   "change": -7.43,
-   "changePercent": -0.998,
-   "marketTime": 1798089900,
+   "price": 737.23,
+   "prevClose": 740.53,
+   "change": -3.3,
+   "changePercent": -0.446,
+   "marketTime": 1798093970,
    "dayHigh": 748.84,
    "dayLow": 733.91,
    "spark": [
@@ -78,7 +78,8 @@
     746.92,
     759.19,
     744.27,
-    736.84
+    740.53,
+    737.23
    ],
    "provider": "yahoo"
   },
@@ -194,11 +195,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1333.98,
+   "price": 1335.97,
    "prevClose": 1336.33,
-   "change": -2.35,
-   "changePercent": -0.176,
-   "marketTime": 1798091101,
+   "change": -0.36,
+   "changePercent": -0.027,
+   "marketTime": 1798095228,
    "dayHigh": 1339.4,
    "dayLow": 1333.08,
    "spark": [
@@ -224,7 +225,7 @@
     1342.4,
     1331.51,
     1336.33,
-    1333.98
+    1335.97
    ],
    "provider": "yahoo"
   },
@@ -232,12 +233,12 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 184800.0,
+   "price": 183700.0,
    "prevClose": 180800.0,
-   "change": 4000.0,
-   "changePercent": 2.212,
-   "marketTime": 1798089904,
-   "dayHigh": 184900.0,
+   "change": 2900.0,
+   "changePercent": 1.604,
+   "marketTime": 1798093803,
+   "dayHigh": 185000.0,
    "dayLow": 181600.0,
    "spark": [
     189400.0,
@@ -262,7 +263,7 @@
     185600.0,
     178900.0,
     180800.0,
-    184800.0
+    183700.0
    ],
    "provider": "yahoo"
   },
@@ -270,11 +271,11 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1190000.0,
+   "price": 1178000.0,
    "prevClose": 1177000.0,
-   "change": 13000.0,
-   "changePercent": 1.105,
-   "marketTime": 1798089903,
+   "change": 1000.0,
+   "changePercent": 0.085,
+   "marketTime": 1798093803,
    "dayHigh": 1208000.0,
    "dayLow": 1171000.0,
    "spark": [
@@ -300,7 +301,7 @@
     1247000.0,
     1182000.0,
     1177000.0,
-    1190000.0
+    1178000.0
    ],
    "provider": "yahoo"
   },
@@ -493,7 +494,7 @@
    "change": 0.41,
    "changePercent": 0.15,
    "marketTime": 1798059601,
-   "dayHigh": 273.3,
+   "dayHigh": 273.33,
    "dayLow": 270.01,
    "spark": [
     252.29,
@@ -525,9 +526,9 @@
    "name": "메타",
    "currency": "USD",
    "price": 730.22,
-   "prevClose": 722.49,
-   "change": 7.73,
-   "changePercent": 1.07,
+   "prevClose": 732.04,
+   "change": -1.82,
+   "changePercent": -0.249,
    "marketTime": 1798059601,
    "dayHigh": 736.98,
    "dayLow": 722.78,
@@ -551,7 +552,8 @@
     703.8,
     712.46,
     722.49,
-    732.04
+    732.04,
+    730.22
    ],
    "provider": "yahoo"
   },
@@ -631,12 +633,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47515.12,
+   "price": 47525.58,
    "prevClose": 47983.5195,
-   "change": -468.3995,
-   "changePercent": -0.976,
-   "marketTime": 1798091103,
-   "dayHigh": 47478.27,
+   "change": -457.9395,
+   "changePercent": -0.954,
+   "marketTime": 1798095235,
+   "dayHigh": 47884.36,
    "dayLow": 46905.84,
    "spark": [
     59535.6602,
@@ -662,7 +664,7 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47515.1211
+    47525.5781
    ],
    "provider": "yahoo"
   }
