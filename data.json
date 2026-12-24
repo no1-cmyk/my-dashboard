@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T19:39:21+00:00",
- "generatedAtKst": "2026-12-25T04:39:21+09:00",
+ "generatedAt": "2026-12-24T20:33:39+00:00",
+ "generatedAtKst": "2026-12-25T05:33:39+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -193,11 +193,11 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1333.08,
+   "price": 1333.43,
    "prevClose": 1336.33,
-   "change": -3.25,
-   "changePercent": -0.243,
-   "marketTime": 1798141149,
+   "change": -2.9,
+   "changePercent": -0.217,
+   "marketTime": 1798144409,
    "dayHigh": 1339.4,
    "dayLow": 1329.88,
    "spark": [
@@ -223,7 +223,7 @@
     1342.4,
     1331.51,
     1336.33,
-    1333.08
+    1333.4301
    ],
    "provider": "yahoo"
   },
@@ -629,11 +629,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 48483.41,
+   "price": 48336.32,
    "prevClose": 46998.7852,
-   "change": 1484.6248,
-   "changePercent": 3.159,
-   "marketTime": 1798141160,
+   "change": 1337.5348,
+   "changePercent": 2.846,
+   "marketTime": 1798144419,
    "dayHigh": 49840.766,
    "dayLow": 46905.84,
    "spark": [
@@ -660,7 +660,7 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    48483.4102
+    48336.3203
    ],
    "provider": "yahoo"
   }
@@ -680,7 +680,7 @@
   },
   {
    "title": "美 주식 시장에 다시 복귀하는 中 투자자들…4년 만에 자금 유입 최대",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZWJaRVZXZk81QXpfeWpVMXlvZklFRlF2cnItMkljQ3RZUGFReE1VeDl4dEZUaWtNRno1bHlvSGlkaTc1R1JoWnB0TkoyaDlpZ0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9CY1o0TFdKTGs1NGU2VWJORDh2aC1rX0trcm1aZ29zcTZ4NHMwZE9pbFBOdUtUUnVPaTFUNjVOWFMxVHJ1b0E?oc=5",
    "source": "매일경제",
    "published": "2026-12-23T06:28:55+00:00"
   },
