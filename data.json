@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T23:11:34+00:00",
- "generatedAtKst": "2026-12-25T08:11:34+09:00",
+ "generatedAt": "2026-12-25T00:01:38+00:00",
+ "generatedAtKst": "2026-12-25T09:01:38+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -193,15 +193,14 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1332.97,
+   "price": 1332.98,
    "prevClose": 1336.33,
-   "change": -3.36,
+   "change": -3.35,
    "changePercent": -0.251,
-   "marketTime": 1798153431,
-   "dayHigh": 1333.01,
-   "dayLow": 1332.93,
+   "marketTime": 1798156143,
+   "dayHigh": 1334.24,
+   "dayLow": 1332.91,
    "spark": [
-    1341.02,
     1342.65,
     1342.97,
     1343.53,
@@ -223,7 +222,7 @@
     1342.4,
     1331.51,
     1336.33,
-    1332.97
+    1336.25
    ],
    "provider": "yahoo"
   },
@@ -313,7 +312,7 @@
    "changePercent": -0.127,
    "marketTime": 1798135200,
    "dayHigh": 399.41,
-   "dayLow": 393.03,
+   "dayLow": 393.0,
    "spark": [
     380.14,
     400.0,
@@ -420,7 +419,7 @@
    "change": 6.42,
    "changePercent": 1.395,
    "marketTime": 1798135201,
-   "dayHigh": 466.84,
+   "dayHigh": 466.79,
    "dayLow": 462.58,
    "spark": [
     489.93,
@@ -631,11 +630,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49131.26,
+   "price": 49124.52,
    "prevClose": 46998.7852,
-   "change": 2132.4748,
-   "changePercent": 4.537,
-   "marketTime": 1798153892,
+   "change": 2125.7348,
+   "changePercent": 4.523,
+   "marketTime": 1798156896,
    "dayHigh": 49840.766,
    "dayLow": 46905.84,
    "spark": [
@@ -662,23 +661,23 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    49131.2617
+    49124.5195
    ],
    "provider": "yahoo"
   }
  },
  "news": [
   {
+   "title": "올해 증시 폐장까지 나흘…주식 투자자가 놓치면 안 될 절세 막차",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sT21jLVNndDZjZXBEWURjRzY1UkI4ckFGX29PUXNULVhSbXZpUkdKNlRLdEMyMThsRlNBbTBoNk4ydnJhUFFLUm5sSXFzdWpXcmliOUZfUU1ndw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-24T02:14:59+00:00"
+  },
+  {
    "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90QVExb0djeGdHSEl6cVBaWDk0N0xwQVh5NldabXJzNlFlZ09jN0s0NjVvXzduTExBWHd1bTFuak1jeVhYeWxfcjBQSWNGLUdBRXc?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-23T08:55:59+00:00"
-  },
-  {
-   "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mTnlhZk15TXZ1U2ZhS1NSaTIzal9UVmpyU09oU2NhMEYxTUI0enB4TjllbEtrREpEVnR5SHRCRFg2RTV1c1E1VWFnYm1sOV8zMjkwUWdWVnJpZw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-23T08:06:21+00:00"
   },
   {
    "title": "美 주식 시장에 다시 복귀하는 中 투자자들…4년 만에 자금 유입 최대",
@@ -705,16 +704,16 @@
    "published": "2026-12-09T08:00:00+00:00"
   },
   {
-   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-08T08:00:00+00:00"
+   "title": "미국 주식, 이제 낮에도 산다...투자자 유·불리는? [앵커리포트]",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM1BmRmE0M1FqSHBUQlNVOGpDaHFtTFd5SVd2TWJuOVZFVXZ5bzRKWUxKNm95WnRYSjFadEpKNnFmLVZSZ3AtWExwYjNOeFgxNHhLQ3l2TnpjcmhiSXc?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T08:00:00+00:00"
   },
   {
-   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-07T21:47:42+00:00"
+   "title": "“미국 증시 ‘23시간 거래 확대’에 월가 회의적 시각도”",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JOWlueUg2d04wY19lR0xHWFJrOUV1Rk42YlV0REVnMUNqbmI2VmdLVlJnRjhyczRrUk43WVFMNlFRYWZlenNwQ2FQN2s4dWo2NkU5UmpSSzdHdmM?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-07T08:00:00+00:00"
   }
  ]
 }
