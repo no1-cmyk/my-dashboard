@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T23:58:38+00:00",
- "generatedAtKst": "2026-12-26T08:58:38+09:00",
+ "generatedAt": "2026-12-26T00:56:15+00:00",
+ "generatedAtKst": "2026-12-26T09:56:15+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -196,9 +196,9 @@
    "name": "원/달러",
    "currency": "KRW",
    "price": 1332.78,
-   "prevClose": 1336.25,
-   "change": -3.47,
-   "changePercent": -0.26,
+   "prevClose": 1336.33,
+   "change": -3.55,
+   "changePercent": -0.266,
    "marketTime": 1798235745,
    "dayHigh": 1342.3,
    "dayLow": 1332.45,
@@ -224,8 +224,7 @@
     1342.4,
     1331.51,
     1336.33,
-    1336.25,
-    1332.78
+    1336.25
    ],
    "provider": "yahoo"
   },
@@ -633,13 +632,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49854.68,
+   "price": 49900.94,
    "prevClose": 49187.4961,
-   "change": 667.1839,
-   "changePercent": 1.356,
-   "marketTime": 1798243116,
-   "dayHigh": 50582.84,
-   "dayLow": 49099.426,
+   "change": 713.4439,
+   "changePercent": 1.45,
+   "marketTime": 1798246570,
+   "dayHigh": 49910.297,
+   "dayLow": 49705.94,
    "spark": [
     58867.9922,
     52760.8906,
@@ -664,7 +663,7 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    49854.6797
+    49900.9414
    ],
    "provider": "yahoo"
   }
