@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T22:00:01+00:00",
- "generatedAtKst": "2026-12-27T07:00:01+09:00",
+ "generatedAt": "2026-12-26T22:35:26+00:00",
+ "generatedAtKst": "2026-12-27T07:35:26+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49184.06,
+   "price": 49038.99,
    "prevClose": 49856.1289,
-   "change": -672.0689,
-   "changePercent": -1.348,
-   "marketTime": 1798322396,
+   "change": -817.1389,
+   "changePercent": -1.639,
+   "marketTime": 1798324525,
    "dayHigh": 50038.78,
    "dayLow": 48717.707,
    "spark": [
@@ -664,12 +664,18 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49184.0586
+    49038.9883
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "[2026 증시 결산] ② 서학개미 올해 300억달러 순매수…투자 성적은?",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RXzB3dkM3SE84YzhFVWlTbGdqanNPUVYtUWRSQjBZNnlRRHZoUENvdDRTdkd5RlN0cUhWUWFfZy1PZTJfelBXdnREM0FKZmpjRHJhM2owN1VMMmvSAWBBVV95cUxQclMyWHl6R09lUUxtb1F5RW1ILWVkTnViNjlxTTJVRlhCNTJUUk5tVXhpT2pVbVNyV2FuUDNfdE1DUnI2bTYtUDFrMUh2Xy1qcExQSnd4eGhsZDFHTzZPSFg?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-26T22:02:05+00:00"
+  },
   {
    "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNzAxLU9wYlEzbC1Vck5SNHEwb3ZiS1JEai03LXF0czBnYS0xcHJMaWV4U3R1ckNiTEVmX1RQRjA3TmVfa1V3bWdtMWczdEJYOUE?oc=5",
@@ -681,12 +687,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wakRlNDFKTF9SM1hzSFd2R1AzVi02bEFHZXY3aG11b21GX183SWY0ZmdDdi1HSGR6RzFRN20zWlRaLTY0QnVsZmVhb3M5SVM3SHFsaW56Z0RrM2twNFVEa9IBeEFVX3lxTFBsdkxJbEZqYWxWdnpweGdvUlFHUGtUbi1xdXFBVG9RVlBaWlVoa1NBYi1BNWc4QVpHT3BqNmNmQmxHOWtSVzVfYkhRVzE0STdXMG9UeW1USXVocXRlNXUtbThRMWNJYU03ZWVWTlpCYzdpcEMzMWtEQg?oc=5",
    "source": "뉴시스",
    "published": "2026-12-25T06:04:00+00:00"
-  },
-  {
-   "title": "하이닉스 ADR, 국내 본주보다 40% 비싸…괴리율 확대 왜?",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZY3huU19IQ1dMc1JFY1B1TjlPcThDT1Zzb0tLRElLMzRaeUJmNUNxWHR6MFZsODBRTmwtRHQ0X2xJRmEyLXNnQWFzODdwSjhVeWxzR0JJQ01SbzDSAWBBVV95cUxQOTlUeThJQWM4RG0xZ0NwcGNkaUNVQXpFSVpsZUYzVE9lSElXQ1Q0M0VZdjRocUtodThFTEt0U3BBejl4elFLSGdGRnNKWDFnaDhVQ1kwX3FUZWFrRlNQdmc?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-25T01:43:00+00:00"
   },
   {
    "title": "올해 증시 폐장까지 나흘…주식 투자자가 놓치면 안 될 절세 막차",
