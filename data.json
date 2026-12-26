@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T21:03:29+00:00",
- "generatedAtKst": "2026-12-27T06:03:29+09:00",
+ "generatedAt": "2026-12-26T22:00:01+00:00",
+ "generatedAtKst": "2026-12-27T07:00:01+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -54,8 +54,8 @@
    "change": -3.3,
    "changePercent": -0.446,
    "marketTime": 1798110340,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "dayHigh": 748.84,
+   "dayLow": 733.91,
    "spark": [
     665.88,
     650.64,
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49369.72,
+   "price": 49184.06,
    "prevClose": 49856.1289,
-   "change": -486.4089,
-   "changePercent": -0.976,
-   "marketTime": 1798318982,
+   "change": -672.0689,
+   "changePercent": -1.348,
+   "marketTime": 1798322396,
    "dayHigh": 50038.78,
    "dayLow": 48717.707,
    "spark": [
@@ -664,7 +664,7 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49369.7188
+    49184.0586
    ],
    "provider": "yahoo"
   }
@@ -683,6 +683,12 @@
    "published": "2026-12-25T06:04:00+00:00"
   },
   {
+   "title": "하이닉스 ADR, 국내 본주보다 40% 비싸…괴리율 확대 왜?",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZY3huU19IQ1dMc1JFY1B1TjlPcThDT1Zzb0tLRElLMzRaeUJmNUNxWHR6MFZsODBRTmwtRHQ0X2xJRmEyLXNnQWFzODdwSjhVeWxzR0JJQ01SbzDSAWBBVV95cUxQOTlUeThJQWM4RG0xZ0NwcGNkaUNVQXpFSVpsZUYzVE9lSElXQ1Q0M0VZdjRocUtodThFTEt0U3BBejl4elFLSGdGRnNKWDFnaDhVQ1kwX3FUZWFrRlNQdmc?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-25T01:43:00+00:00"
+  },
+  {
    "title": "올해 증시 폐장까지 나흘…주식 투자자가 놓치면 안 될 절세 막차",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sT21jLVNndDZjZXBEWURjRzY1UkI4ckFGX29PUXNULVhSbXZpUkdKNlRLdEMyMThsRlNBbTBoNk4ydnJhUFFLUm5sSXFzdWpXcmliOUZfUU1ndw?oc=5",
    "source": "한국경제",
@@ -693,12 +699,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZWJaRVZXZk81QXpfeWpVMXlvZklFRlF2cnItMkljQ3RZUGFReE1VeDl4dEZUaWtNRno1bHlvSGlkaTc1R1JoWnB0TkoyaDlpZ0E?oc=5",
    "source": "매일경제",
    "published": "2026-12-23T06:28:55+00:00"
-  },
-  {
-   "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-21T07:44:06+00:00"
   },
   {
    "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
