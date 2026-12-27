@@ -1814,10 +1814,10 @@ const todoState = { doc: null, sha: null, busy: false, queued: false, error: fal
 
 /* =========================================================
    프로젝트 태그 — [프로젝트] 제목 (todos.json 형식은 그대로, text 문자열만 사용)
-   드라이브 Work > 2026년 폴더 체계와 같은 13개 목록·순서
+   9개 목록·순서 (2026-12-27 사용자 지시로 13개에서 정리)
    ========================================================= */
 /* @proj-core:start */
-var TODO_PROJECTS = ["창원","명지","업무편람·제도","기업첨단도시","산단처·공통","AI 데이터센터","영종","국가균형발전","청라","노후계획도시","오송","울진","기타"];
+var TODO_PROJECTS = ["창원","명지","기업첨단도시","산단공통","영종","청라","오송","울진","기타"];
 var TODO_TAG_RE = /^\[([^\]]+)\]\s*([\s\S]*)$/;
 function todoIsProject(tag){ return TODO_PROJECTS.indexOf(tag) !== -1; }
 function todoSquish(s){ return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
@@ -1874,7 +1874,7 @@ function todoFitText(project, rawText, maxLen){
   var body = r.body.slice(0, Math.max(0, lim - prefix.length)).trim();
   return { text: body ? prefix + body : "[" + r.project + "]", project: r.project, body: body, hasTag: true };
 }
-/* 프로젝트별 묶음 순서: 13개 정의 순서 → 기타 태그 → 미분류 */
+/* 프로젝트별 묶음 순서: 9개 정의 순서 → 기타 태그 → 미분류 */
 function todoGroupOrder(items){
   var buckets = {};
   var keys = [];
@@ -2093,7 +2093,7 @@ function todoRow(it, isDone){
   return li;
 }
 
-/* 프로젝트 필터 칩 — [전체, 13개 프로젝트, 미분류] · 현재 범위(진행 중) 건수 표시 */
+/* 프로젝트 필터 칩 — [전체, 9개 프로젝트, 미분류] · 현재 범위(진행 중) 건수 표시 */
 function todoRenderFilterChips(activeAll){
   const box = $("#todoFilterChips");
   if(!box) return;
