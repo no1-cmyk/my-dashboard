@@ -267,6 +267,35 @@ main{padding:26px 0 40px;display:flex;flex-direction:column;gap:30px}
 .pj-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .pj-chip:focus-visible{outline:2px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:1px}
 .pj-chip .n{font-size:11px;font-weight:700;opacity:.72;margin-left:4px;font-variant-numeric:tabular-nums}
+.todo-proj-line{display:flex;align-items:flex-start;gap:6px;min-width:0}
+.todo-proj-line .todo-chips{flex:1 1 auto;min-width:0}
+.pj-manage{flex:none;height:30px;padding:0 11px;border-radius:99px;border:1px dashed color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--card);color:var(--accent);font-size:12.5px;font-weight:700;font-family:inherit;white-space:nowrap;transition:.15s}
+.pj-manage:hover{background:var(--accent-soft)}
+.pj-manage[aria-expanded="true"]{background:var(--accent-soft);border-style:solid}
+.todo-proj-manage{margin-top:10px;border:1px solid var(--line);border-radius:14px;background:var(--card2);padding:11px 12px;display:grid;gap:8px}
+.todo-proj-manage[hidden]{display:none}
+.pm-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--text2)}
+.pm-close{flex:none;width:28px;height:28px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-family:inherit;font-size:12px;line-height:1}
+.pm-note{margin:0;font-size:11.5px;line-height:1.5;color:var(--muted)}
+.pm-note code{font-size:11px;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.pm-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.pm-item{display:inline-flex;align-items:center;gap:2px;max-width:100%;border:1px solid var(--line);border-radius:99px;background:var(--card);padding:2px 3px 2px 10px}
+.pm-item.arm{border-color:color-mix(in srgb,var(--bad) 50%,var(--line));background:color-mix(in srgb,var(--bad) 6%,var(--card))}
+.pm-name{font-size:12.5px;font-weight:650;color:var(--text2);overflow-wrap:anywhere}
+.pm-del{flex:none;width:26px;height:26px;border-radius:99px;border:0;background:transparent;color:var(--muted);font-size:15px;line-height:1;font-family:inherit}
+.pm-del:hover{color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.pm-del:disabled{opacity:.4}
+.pm-arm-btn{flex:none;height:26px;padding:0 10px;border-radius:99px;border:1px solid color-mix(in srgb,var(--bad) 45%,var(--line));background:color-mix(in srgb,var(--bad) 10%,var(--card));color:var(--bad);font-size:11.5px;font-weight:700;font-family:inherit}
+.pm-cancel{flex:none;height:26px;padding:0 8px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:11.5px;font-weight:650;font-family:inherit}
+.pm-empty{margin:0;font-size:12px;color:var(--muted)}
+.pm-add{display:flex;gap:6px;min-width:0}
+.pm-add input{flex:1 1 auto;min-width:0;height:34px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit;font-size:13px;padding:0 10px}
+.pm-add input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+.pm-add .btn{flex:none;height:34px;padding:0 14px;font-size:12.5px}
+.pm-status{margin:0;font-size:11.5px;color:var(--muted);min-height:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pm-status.ok{color:var(--good);font-weight:650}
+.pm-status.err,.pm-status.saveerr,.pm-status.loaderr{color:var(--bad);font-weight:650}
+.pm-retry{height:24px;padding:0 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--accent);font-size:11.5px;font-weight:700;font-family:inherit}
 .todo-listbar{display:flex;align-items:center;justify-content:space-between;gap:8px 10px;margin-top:10px;flex-wrap:wrap}
 .todo-listbar[hidden]{display:none}
 .todo-filter{flex:1 1 240px;min-width:0}
@@ -578,7 +607,10 @@ footer a{text-decoration:underline;text-underline-offset:2px}
       <form class="todo-form" id="todoForm" autocomplete="off">
         <div class="todo-proj" id="todoProjRow">
           <span class="lbl" id="todoProjLbl">프로젝트 (선택 · 제목 앞에 [프로젝트] 태그 자동 부착)</span>
-          <div class="todo-chips" id="todoProjChips" role="group" aria-labelledby="todoProjLbl"></div>
+          <div class="todo-proj-line">
+            <div class="todo-chips" id="todoProjChips" role="group" aria-labelledby="todoProjLbl"></div>
+            <button type="button" class="pj-manage" id="todoProjManageBtn" aria-expanded="false" aria-controls="todoProjManage" title="프로젝트 태그 추가·삭제">⚙ 관리</button>
+          </div>
         </div>
         <label class="todo-field kind"><span>구분</span>
           <select id="todoKind" aria-label="구분">
@@ -600,6 +632,19 @@ footer a{text-decoration:underline;text-underline-offset:2px}
           <input id="todoMemo" type="text" maxlength="200" placeholder="메모 · 담당자 연락처 (선택)" spellcheck="false" aria-label="메모 / 담당자 연락처 (선택)">
         </label>
       </form>
+      <div class="todo-proj-manage" id="todoProjManage" hidden>
+        <div class="pm-head">
+          <b>프로젝트 태그 관리</b>
+          <button type="button" class="pm-close" id="todoProjManageClose" aria-label="관리 닫기">✕</button>
+        </div>
+        <p class="pm-note">태그를 삭제해도 기존 할 일의 <code>[태그]</code>는 그대로 유지돼요. 목록에서만 빠지고 <b>기타 태그</b>로 표시됩니다.</p>
+        <ul class="pm-list" id="todoProjManageList"></ul>
+        <form class="pm-add" id="todoProjAddForm" autocomplete="off">
+          <input id="todoProjAddInput" type="text" maxlength="24" placeholder="새 태그 이름 (1~24자)" spellcheck="false" aria-label="새 프로젝트 태그 이름">
+          <button type="submit" class="btn primary" id="todoProjAddBtn">추가</button>
+        </form>
+        <p class="pm-status" id="todoProjStatus" aria-live="polite"></p>
+      </div>
       <p class="todo-status" id="todoStatus" aria-live="polite"></p>
       <div class="todo-listbar" id="todoListBar" hidden>
         <div class="todo-filter todo-chips" id="todoFilterChips" role="group" aria-label="프로젝트 필터"></div>
@@ -1702,6 +1747,7 @@ function refreshPrivate(){
   if(!syncReady()) return;
   pullSync({}).catch(() => {});
   todoPull().catch(() => {});
+  todoProjectsPull().catch(() => {});
   scrapPull().catch(() => {});
   boardPull().catch(() => {});
 }
@@ -1746,6 +1792,9 @@ $("#syncDisconnect").addEventListener("click", () => {
   renderMemoMeta();
   renderSyncSettings();
   renderSyncBadge();
+  projState.sha = null;
+  todoSetProjects(DEFAULT_TODO_PROJECTS);
+  todoProjectsChanged();
   todoRender();
   scrapRender();
   boardRender();
@@ -1817,10 +1866,54 @@ const todoState = { doc: null, sha: null, busy: false, queued: false, error: fal
    9개 목록·순서 (2026-12-27 사용자 지시로 13개에서 정리)
    ========================================================= */
 /* @proj-core:start */
-var TODO_PROJECTS = ["창원","명지","기업첨단도시","산단공통","영종","청라","오송","울진","기타"];
+/* 기본 프로젝트 태그 9개 — projects.json을 실제로 읽지 못했을 때만 쓰는 폴백 */
+var DEFAULT_TODO_PROJECTS = ["창원","명지","기업첨단도시","산단공통","영종","청라","오송","울진","기타"];
+var TODO_PROJECTS = DEFAULT_TODO_PROJECTS.slice();
+var TODO_PROJECT_MAX_LEN = 24;
+var TODO_PROJECT_MAX_COUNT = 50;
 var TODO_TAG_RE = /^\[([^\]]+)\]\s*([\s\S]*)$/;
 function todoIsProject(tag){ return TODO_PROJECTS.indexOf(tag) !== -1; }
 function todoSquish(s){ return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+/* projects.json의 items 배열을 정리한다 — 빈 배열([])도 그대로 존중한다 */
+function todoNormalizeProjects(list){
+  var out = [];
+  if(!Array.isArray(list)) return out;
+  for(var i = 0; i < list.length; i++){
+    var v = list[i];
+    if(typeof v !== "string") continue;
+    var s = todoSquish(v);
+    if(!s) continue;
+    if(s.indexOf("[") !== -1 || s.indexOf("]") !== -1) continue;
+    if(s.length > TODO_PROJECT_MAX_LEN) s = todoSquish(s.slice(0, TODO_PROJECT_MAX_LEN));
+    if(!s || out.indexOf(s) !== -1) continue;
+    out.push(s);
+    if(out.length >= TODO_PROJECT_MAX_COUNT) break;
+  }
+  return out;
+}
+/* projects.json 문서({updatedAt, items})를 읽는다 — 형식이 깨졌으면 null, 빈 배열은 유효한 목록 */
+function todoProjectsDocParse(raw){
+  var doc = raw;
+  if(typeof doc === "string"){ try{ doc = JSON.parse(doc); }catch(e){ return null; } }
+  if(!doc || typeof doc !== "object" || Array.isArray(doc) || !Array.isArray(doc.items)) return null;
+  return { items: todoNormalizeProjects(doc.items), updatedAt: typeof doc.updatedAt === "string" ? doc.updatedAt : "" };
+}
+/* 새 태그 이름 검사 — 공백 정리, 대괄호 금지, 1~24자, 중복·개수 제한 */
+function todoValidateProjectName(raw, existing){
+  var s = todoSquish(raw);
+  if(!s) return { ok: false, value: "", error: "태그 이름을 입력해 주세요" };
+  if(s.indexOf("[") !== -1 || s.indexOf("]") !== -1) return { ok: false, value: s, error: "대괄호 [ ]는 쓸 수 없어요" };
+  if(s.length > TODO_PROJECT_MAX_LEN) return { ok: false, value: s, error: "태그는 " + TODO_PROJECT_MAX_LEN + "자 이하로 입력해 주세요" };
+  var list = Array.isArray(existing) ? existing : TODO_PROJECTS;
+  if(list.indexOf(s) !== -1) return { ok: false, value: s, error: "이미 있는 태그예요" };
+  if(list.length >= TODO_PROJECT_MAX_COUNT) return { ok: false, value: s, error: "태그는 최대 " + TODO_PROJECT_MAX_COUNT + "개까지 둘 수 있어요" };
+  return { ok: true, value: s, error: "" };
+}
+/* 현재 프로젝트 목록 교체 — 필터·버튼·묶어보기가 모두 TODO_PROJECTS를 다시 읽는다 */
+function todoSetProjects(list){
+  TODO_PROJECTS = todoNormalizeProjects(list);
+  return TODO_PROJECTS;
+}
 /* 제목 앞 [태그]를 분리한다 — 목록에 없는 [태그]도 깨지지 않게 tag로 읽어 둔다 */
 function todoParseText(raw){
   var s = todoSquish(raw);
@@ -2229,6 +2322,210 @@ function todoSyncChips(box, sel){
   for(const b of box.querySelectorAll(".pj-chip")) b.setAttribute("aria-pressed", b.dataset.proj === sel ? "true" : "false");
 }
 
+/* ---------- 프로젝트 태그 관리 (비공개 저장소 projects.json) ----------
+   태그를 목록에서 지워도 todos.json 의 기존 항목([태그] 제목)은 건드리지 않는다.
+   목록에서 빠진 태그가 붙은 할 일은 '기타 태그'(.tpj.other)로 그대로 표시된다. */
+const PROJ_PATH = "projects.json";
+const projState = { sha: null, open: false, busy: false, queued: false, error: false, armed: null, note: "", noteKind: "" };
+
+function todoProjectsSetNote(msg, kind){
+  projState.note = msg || "";
+  projState.noteKind = kind || "";
+  const el = $("#todoProjStatus");
+  if(!el) return;
+  el.className = "pm-status" + (kind ? " " + kind : "");
+  el.innerHTML = "";
+  if(msg) el.appendChild(document.createTextNode(msg));
+  if(kind === "saveerr" || kind === "loaderr"){
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "pm-retry";
+    btn.textContent = "다시 시도";
+    btn.addEventListener("click", () => {
+      if(kind === "loaderr") todoProjectsPull().catch(() => {});
+      else todoProjectsSave("다시 시도").catch(() => {});
+    });
+    el.appendChild(btn);
+  }
+}
+function todoProjectsRenderManage(){
+  const list = $("#todoProjManageList");
+  if(!list) return;
+  list.innerHTML = "";
+  if(!TODO_PROJECTS.length){
+    const li = document.createElement("li");
+    li.className = "pm-empty";
+    li.textContent = "등록된 프로젝트 태그가 없습니다 · 아래에서 새 태그를 추가해 보세요";
+    list.appendChild(li);
+  }
+  const canEdit = hasToken();
+  for(const name of TODO_PROJECTS){
+    const li = document.createElement("li");
+    li.className = "pm-item" + (projState.armed === name ? " arm" : "");
+    li.dataset.proj = name;
+    const nm = document.createElement("span");
+    nm.className = "pm-name";
+    nm.textContent = name;
+    li.appendChild(nm);
+    if(projState.armed === name){
+      const yes = document.createElement("button");
+      yes.type = "button";
+      yes.className = "pm-arm-btn";
+      yes.textContent = "삭제";
+      yes.setAttribute("aria-label", name + " 태그 삭제 확정");
+      yes.addEventListener("click", () => { projState.armed = null; todoRemoveProject(name); });
+      const no = document.createElement("button");
+      no.type = "button";
+      no.className = "pm-cancel";
+      no.textContent = "취소";
+      no.addEventListener("click", () => { projState.armed = null; todoProjectsRenderManage(); });
+      li.append(yes, no);
+    }else{
+      const del = document.createElement("button");
+      del.type = "button";
+      del.className = "pm-del";
+      del.textContent = "×";
+      del.disabled = !canEdit;
+      del.setAttribute("aria-label", name + " 태그 삭제");
+      del.title = "태그 삭제 · 기존 할 일의 [태그]는 그대로 유지됩니다";
+      del.addEventListener("click", () => {
+        if(!canEdit){ todoProjectsSetNote("동기화 토큰을 연결하면 태그를 추가·삭제할 수 있어요", "err"); return; }
+        projState.armed = name;
+        todoProjectsRenderManage();
+      });
+      li.appendChild(del);
+    }
+    list.appendChild(li);
+  }
+  const addInp = $("#todoProjAddInput"), addBtn = $("#todoProjAddBtn");
+  if(addInp) addInp.disabled = !canEdit;
+  if(addBtn) addBtn.disabled = !canEdit;
+}
+/* 목록이 바뀌면 입력 버튼·수정 버튼·필터 칩·묶어보기를 모두 다시 그린다 */
+function todoProjectsChanged(){
+  if(todoState.addProject && TODO_PROJECTS.indexOf(todoState.addProject) === -1) todoState.addProject = null;
+  const f = todoState.projFilter;
+  if(f !== "all" && f !== "__none" && f !== "__other" && TODO_PROJECTS.indexOf(f) === -1) todoState.projFilter = "all";
+  todoBuildChips($("#todoProjChips"), () => todoState.addProject, todoPickAddProject);
+  todoSyncChips($("#todoProjChips"), todoState.addProject);
+  todoProjectsRenderManage();
+  todoRender();
+}
+/* ---------- projects.json 읽기/쓰기 ---------- */
+async function todoProjectsRead(){
+  const j = await githubJson("/repos/" + TODO_REPO + "/contents/" + PROJ_PATH + "?ref=" + TODO_BRANCH + "&_=" + Date.now());
+  if(!j || typeof j.content !== "string") return null;
+  projState.sha = j.sha || null;
+  return todoProjectsDocParse(todoB64Decode(j.content));
+}
+async function todoProjectsPull(){
+  if(!hasToken()){
+    projState.sha = null;
+    todoSetProjects(DEFAULT_TODO_PROJECTS);
+    todoProjectsChanged();
+    return;
+  }
+  try{
+    const doc = await todoProjectsRead();
+    projState.error = false;
+    /* 파일이 아직 없거나(404 → null) 내용이 깨졌을 때만 기본 9개, 빈 배열([])은 그대로 존중 */
+    todoSetProjects(doc ? doc.items : DEFAULT_TODO_PROJECTS);
+    if(doc) todoProjectsSetNote("", "");
+    todoProjectsChanged();
+  }catch(e){
+    if(e.status === 404){
+      projState.sha = null;
+      todoSetProjects(DEFAULT_TODO_PROJECTS);
+      todoProjectsChanged();
+      return;
+    }
+    projState.error = true;
+    todoProjectsChanged();
+    const m = e.status === 401 ? "토큰이 올바르지 않습니다" : (e.status === 403 ? "토큰에 repo 권한이 필요합니다" : (e.message || "알 수 없음"));
+    todoProjectsSetNote("프로젝트 목록을 불러오지 못해 기본 목록을 표시합니다 · " + m, "loaderr");
+  }
+}
+async function todoProjectsWriteFile(reason, refetch){
+  const q = "/repos/" + TODO_REPO + "/contents/" + PROJ_PATH;
+  if(refetch || !projState.sha){
+    try{
+      const cur = await githubJson(q + "?ref=" + TODO_BRANCH + "&_=" + Date.now());
+      projState.sha = (cur && cur.sha) ? cur.sha : null;
+    }catch(e){
+      if(e.status !== 404) throw e;   /* 404 = 아직 projects.json이 없음 → 새로 만든다 */
+      projState.sha = null;
+    }
+  }
+  const doc = { updatedAt: nowIso(), items: TODO_PROJECTS.slice() };
+  const body = {
+    message: "projects: " + (reason || "태그 목록 저장"),
+    content: todoB64Encode(JSON.stringify(doc, null, 2) + "\n"),
+    branch: TODO_BRANCH
+  };
+  if(projState.sha) body.sha = projState.sha;
+  const put = await githubJson(q, { method: "PUT", body: JSON.stringify(body) });
+  if(put && put.content && put.content.sha) projState.sha = put.content.sha;
+}
+async function todoProjectsSave(reason){
+  if(!hasToken()){ todoProjectsSetNote("동기화 토큰을 연결하면 태그를 추가·삭제할 수 있어요", "err"); return false; }
+  if(projState.busy){ projState.queued = true; return false; }
+  projState.busy = true;
+  todoProjectsSetNote("저장 중…", "");
+  try{
+    await todoProjectsWriteFile(reason, false);
+    projState.error = false;
+    todoProjectsSetNote("저장됨 · " + shortStamp(nowIso()), "ok");
+    return true;
+  }catch(e){
+    if(e.status === 409){
+      try{
+        await todoProjectsWriteFile(reason, true);
+        projState.error = false;
+        todoProjectsSetNote("저장됨 · " + shortStamp(nowIso()), "ok");
+        return true;
+      }catch(e2){ e = e2; }
+    }
+    projState.error = true;
+    const m = e.status === 401 ? "토큰이 올바르지 않습니다" : (e.status === 403 ? "토큰에 repo 권한이 필요합니다" : (e.message || "알 수 없음"));
+    todoProjectsSetNote("저장 실패 · " + m + " (화면에는 반영됨 — 다시 시도해 보세요)", "saveerr");
+    return false;
+  }finally{
+    projState.busy = false;
+    if(projState.queued){ projState.queued = false; todoProjectsSave("다시 저장").catch(() => {}); }
+  }
+}
+async function todoAddProject(ev){
+  if(ev) ev.preventDefault();
+  if(!hasToken()){ todoProjectsSetNote("동기화 토큰을 연결하면 태그를 추가·삭제할 수 있어요", "err"); return; }
+  const inp = $("#todoProjAddInput");
+  const res = todoValidateProjectName(inp.value, TODO_PROJECTS);
+  if(!res.ok){ todoProjectsSetNote(res.error, "err"); inp.focus(); return; }
+  todoSetProjects(TODO_PROJECTS.concat([res.value]));
+  inp.value = "";
+  todoProjectsChanged();
+  await todoProjectsSave("태그 추가: " + res.value);
+  inp.focus();
+}
+async function todoRemoveProject(name){
+  if(TODO_PROJECTS.indexOf(name) === -1) return;
+  todoSetProjects(TODO_PROJECTS.filter(p => p !== name));
+  todoProjectsChanged();
+  toast("「" + name + "」 태그를 목록에서 뺐습니다 · 기존 할 일은 그대로예요");
+  await todoProjectsSave("태그 삭제: " + name);
+}
+function todoProjectsToggle(open){
+  projState.open = !!open;
+  const panel = $("#todoProjManage"), btn = $("#todoProjManageBtn");
+  if(panel) panel.hidden = !projState.open;
+  if(btn) btn.setAttribute("aria-expanded", projState.open ? "true" : "false");
+  if(projState.open){
+    projState.armed = null;
+    if(!hasToken()) todoProjectsSetNote("동기화 토큰을 연결하면 태그를 추가·삭제할 수 있어요", "err");
+    else if(projState.noteKind !== "ok") todoProjectsSetNote("", "");
+    todoProjectsRenderManage();
+  }
+}
+
 /* 목록 안에서 바로 고치는 행 — 구분 · 날짜 · 항목 */
 function todoEditRow(it){
   const li = document.createElement("li");
@@ -2596,7 +2893,8 @@ async function todoInit(){
   if(!$("#todoDate").value) $("#todoDate").value = todayMD();
   if(!hasToken()){
     todoState.doc = null;
-    todoRender();
+    todoSetProjects(DEFAULT_TODO_PROJECTS);
+    todoProjectsChanged();
     todoSetStatus("", false, false);
     return;
   }
@@ -2609,13 +2907,13 @@ async function todoInit(){
   };
   todoRender();
   todoSetStatus("할 일 불러오는 중…", false, true);
-  await todoPull();
+  await Promise.all([todoPull(), todoProjectsPull()]);
   if(!todoState.error) todoSetStatus("비공개 저장소와 연결됨 · " + shortStamp(nowIso()), false, false);
 }
 
 $("#todoForm").addEventListener("submit", todoAddItem);
 /* 프로젝트 선택 버튼 — 같은 버튼을 다시 누르면 해제(태그 제거), 다른 버튼은 교체 */
-todoBuildChips($("#todoProjChips"), () => todoState.addProject, (p) => {
+function todoPickAddProject(p){
   const textEl = $("#todoText");
   if(todoState.addProject === p){
     todoState.addProject = null;
@@ -2630,7 +2928,11 @@ todoBuildChips($("#todoProjChips"), () => todoState.addProject, (p) => {
   }
   todoSyncChips($("#todoProjChips"), todoState.addProject);
   textEl.focus();
-});
+}
+todoBuildChips($("#todoProjChips"), () => todoState.addProject, todoPickAddProject);
+$("#todoProjManageBtn").addEventListener("click", () => todoProjectsToggle(!projState.open));
+$("#todoProjManageClose").addEventListener("click", () => todoProjectsToggle(false));
+$("#todoProjAddForm").addEventListener("submit", todoAddProject);
 /* 제목칸에 직접 [청라] ... 처럼 쳐도 버튼 선택과 동기화된다 */
 $("#todoText").addEventListener("input", () => {
   const p = todoParseText($("#todoText").value);
