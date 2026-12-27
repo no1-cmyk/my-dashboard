@@ -255,6 +255,39 @@ main{padding:26px 0 40px;display:flex;flex-direction:column;gap:30px}
 .todo-done-list .todo-item .td{color:var(--muted)}
 .todo-done-list .todo-item .todo-cb{accent-color:color-mix(in srgb,var(--accent) 55%,var(--muted))}
 @media (prefers-reduced-motion:reduce){.todo-done-box{animation:none}}
+/* 프로젝트 태그 — 입력·수정 버튼, 표시 배지, 상단 필터 칩, 묶어보기 */
+.todo-proj{flex:1 1 100%;min-width:0;display:flex;flex-direction:column;gap:5px}
+.todo-proj > .lbl{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.01em;padding-left:2px}
+.todo-chips{display:flex;gap:6px;overflow-x:auto;min-width:0;padding:1px 1px 4px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.todo-chips::-webkit-scrollbar{height:4px}
+.todo-chips::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--muted) 35%,transparent);border-radius:99px}
+.pj-chip{flex:none;height:30px;padding:0 11px;border-radius:99px;border:1px solid var(--line);background:var(--card2);
+  color:var(--text2);font-size:12.5px;font-weight:650;white-space:nowrap;font-family:inherit;transition:.15s}
+.pj-chip:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--accent)}
+.pj-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.pj-chip:focus-visible{outline:2px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:1px}
+.pj-chip .n{font-size:11px;font-weight:700;opacity:.72;margin-left:4px;font-variant-numeric:tabular-nums}
+.todo-listbar{display:flex;align-items:center;justify-content:space-between;gap:8px 10px;margin-top:10px;flex-wrap:wrap}
+.todo-listbar[hidden]{display:none}
+.todo-filter{flex:1 1 240px;min-width:0}
+.todo-view{display:inline-flex;gap:2px;padding:3px;border-radius:11px;background:var(--card2);border:1px solid var(--line);flex:none}
+.todo-view button{border:0;background:transparent;border-radius:8px;padding:5px 10px;font-size:12px;font-weight:650;color:var(--muted);font-family:inherit;transition:.15s}
+.todo-view button[aria-pressed="true"]{background:var(--card);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.todo-view button:hover{color:var(--accent)}
+.todo-view button:focus-visible{outline:2px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:1px}
+.todo-item .ttline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:4px 6px;min-width:0}
+.todo-item .ttline .tt{flex:1 1 120px;min-width:0}
+.todo-item .tpj{flex:none;display:inline-flex;align-items:center;font-size:11px;font-weight:700;line-height:1.35;padding:1px 7px;border-radius:99px;white-space:nowrap;margin-top:1px;
+  color:#0b7a63;background:color-mix(in srgb,#0f9d83 11%,var(--card));border:1px solid color-mix(in srgb,#0f9d83 32%,var(--line))}
+[data-theme="dark"] .todo-item .tpj{color:#5edcbe}
+.todo-item .tpj.other{color:var(--text2);background:var(--card2);border-color:var(--line)}
+.todo-done-list .todo-item .tpj{opacity:.75}
+.todo-group{list-style:none;margin:10px 0 2px;padding:0;font-size:12px;font-weight:750;color:var(--text2);
+  display:flex;align-items:center;gap:6px;letter-spacing:-.01em}
+.todo-list > .todo-group:first-child{margin-top:2px}
+.todo-group .cnt{font-size:11px;font-weight:700;color:var(--muted);background:var(--card2);border:1px solid var(--line);border-radius:99px;padding:0 7px;line-height:1.6;font-variant-numeric:tabular-nums}
+.todo-group::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
+.todo-group.ng{color:var(--muted)}
 @media (max-width:560px){
   .todo-panel{padding:12px}
   .todo-field.kind{flex:1 1 76px}
@@ -266,6 +299,9 @@ main{padding:26px 0 40px;display:flex;flex-direction:column;gap:30px}
   .todo-edit{padding:10px;gap:6px}
   .todo-edit-actions{width:100%;margin-left:0}
   .todo-edit-actions .btn{flex:1 1 0}
+  .todo-listbar{gap:6px}
+  .todo-view button{padding:5px 9px}
+  .pj-chip{height:32px}
 }
 
 /* ---------- shared memo ---------- */
@@ -540,6 +576,10 @@ footer a{text-decoration:underline;text-underline-offset:2px}
     </div>
     <div class="card todo-panel">
       <form class="todo-form" id="todoForm" autocomplete="off">
+        <div class="todo-proj" id="todoProjRow">
+          <span class="lbl" id="todoProjLbl">프로젝트 (선택 · 제목 앞에 [프로젝트] 태그 자동 부착)</span>
+          <div class="todo-chips" id="todoProjChips" role="group" aria-labelledby="todoProjLbl"></div>
+        </div>
         <label class="todo-field kind"><span>구분</span>
           <select id="todoKind" aria-label="구분">
             <option value="개인">개인</option>
@@ -561,6 +601,13 @@ footer a{text-decoration:underline;text-underline-offset:2px}
         </label>
       </form>
       <p class="todo-status" id="todoStatus" aria-live="polite"></p>
+      <div class="todo-listbar" id="todoListBar" hidden>
+        <div class="todo-filter todo-chips" id="todoFilterChips" role="group" aria-label="프로젝트 필터"></div>
+        <div class="todo-view" role="group" aria-label="묶어보기">
+          <button type="button" data-group="date" aria-pressed="true">날짜순</button>
+          <button type="button" data-group="project" aria-pressed="false">프로젝트별</button>
+        </div>
+      </div>
       <ul class="todo-list" id="todoList"></ul>
       <p class="todo-empty" id="todoEmpty">표시할 할 일이 없습니다 · 위에서 추가해 보세요</p>
       <div class="todo-done-box" id="todoDoneBox" hidden>
@@ -1762,7 +1809,97 @@ const TODO_BRANCH = "main";
 const TODO_PAGE_DEFAULT = "4266620b-e046-81f9-bac7-f1c1bf9c0a6d"; /* 노션 2026년 연간계획 */
 const TODO_MAX_LEN = 200;
 const TODO_MEMO_MAX_LEN = 200;
-const todoState = { doc: null, sha: null, busy: false, queued: false, error: false, editingId: null, doneOpen: false };
+const todoState = { doc: null, sha: null, busy: false, queued: false, error: false, editingId: null, doneOpen: false,
+  projFilter: "all", groupMode: "date", addProject: null };
+
+/* =========================================================
+   프로젝트 태그 — [프로젝트] 제목 (todos.json 형식은 그대로, text 문자열만 사용)
+   드라이브 Work > 2026년 폴더 체계와 같은 13개 목록·순서
+   ========================================================= */
+/* @proj-core:start */
+var TODO_PROJECTS = ["창원","명지","업무편람·제도","기업첨단도시","산단처·공통","AI 데이터센터","영종","국가균형발전","청라","노후계획도시","오송","울진","기타"];
+var TODO_TAG_RE = /^\[([^\]]+)\]\s*([\s\S]*)$/;
+function todoIsProject(tag){ return TODO_PROJECTS.indexOf(tag) !== -1; }
+function todoSquish(s){ return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+/* 제목 앞 [태그]를 분리한다 — 목록에 없는 [태그]도 깨지지 않게 tag로 읽어 둔다 */
+function todoParseText(raw){
+  var s = todoSquish(raw);
+  var m = TODO_TAG_RE.exec(s);
+  var tag = m ? todoSquish(m[1]) : "";
+  if(m && tag){
+    return { tag: tag, body: todoSquish(m[2]), hasTag: true, isProject: todoIsProject(tag) };
+  }
+  return { tag: null, body: s, hasTag: false, isProject: false };
+}
+/* 필터·묶음 키: 프로젝트명 | "__other"(목록 외 태그) | "__none"(태그 없음) */
+function todoTagKey(raw){
+  var p = todoParseText(raw);
+  if(!p.hasTag) return "__none";
+  return p.isProject ? p.tag : "__other";
+}
+function todoMatchFilter(raw, filter){
+  if(!filter || filter === "all") return true;
+  return todoTagKey(raw) === filter;
+}
+/* 선택 프로젝트와 제목을 합쳐 "[프로젝트] 제목"으로 만든다.
+   · 프로젝트 선택 시 기존 선두 태그는 교체, 같은 태그가 겹치면 하나만 남긴다
+   · 선택이 없으면 직접 입력한 [태그]를 그대로 둔다(목록 외 태그 포함) */
+function todoComposeText(project, rawText){
+  var s = todoSquish(rawText);
+  var p = todoParseText(s);
+  var proj = (project && todoIsProject(project)) ? project : null;
+  if(!proj && p.hasTag && p.isProject) proj = p.tag;
+  var body = p.hasTag ? p.body : s;
+  if(proj){
+    for(;;){
+      var q = todoParseText(body);
+      if(q.hasTag && q.tag === proj) body = q.body;
+      else break;
+    }
+    return { text: body ? "[" + proj + "] " + body : "[" + proj + "]", project: proj, body: body, hasTag: true };
+  }
+  return { text: s, project: null, body: body, hasTag: p.hasTag };
+}
+function todoApplyTag(text, project){ return todoComposeText(project, text).text; }
+/* 길이 제한 — 태그는 온전히 남기고 제목을 자른다 */
+function todoFitText(project, rawText, maxLen){
+  var lim = Number(maxLen) > 0 ? Number(maxLen) : 200;
+  var r = todoComposeText(project, rawText);
+  if(r.text.length <= lim) return r;
+  if(!r.project){
+    var t = r.text.slice(0, lim);
+    return { text: t, project: null, body: (r.hasTag ? r.body.slice(0, lim) : t), hasTag: r.hasTag };
+  }
+  var prefix = "[" + r.project + "] ";
+  var body = r.body.slice(0, Math.max(0, lim - prefix.length)).trim();
+  return { text: body ? prefix + body : "[" + r.project + "]", project: r.project, body: body, hasTag: true };
+}
+/* 프로젝트별 묶음 순서: 13개 정의 순서 → 기타 태그 → 미분류 */
+function todoGroupOrder(items){
+  var buckets = {};
+  var keys = [];
+  for(var i = 0; i < items.length; i++){
+    var it = items[i];
+    var k = todoTagKey(it && it.text);
+    if(!buckets[k]){ buckets[k] = []; keys.push(k); }
+    buckets[k].push(it);
+  }
+  var out = [];
+  for(var j = 0; j < TODO_PROJECTS.length; j++){
+    var p = TODO_PROJECTS[j];
+    if(buckets[p]) out.push({ key: p, label: p, items: buckets[p] });
+  }
+  if(buckets["__other"]) out.push({ key: "__other", label: "기타 태그", items: buckets["__other"] });
+  if(buckets["__none"]) out.push({ key: "__none", label: "미분류", items: buckets["__none"] });
+  return out;
+}
+function todoFilterChipDefs(){
+  var defs = [{ key: "all", label: "전체" }];
+  for(var i = 0; i < TODO_PROJECTS.length; i++) defs.push({ key: TODO_PROJECTS[i], label: TODO_PROJECTS[i] });
+  defs.push({ key: "__none", label: "미분류" });
+  return defs;
+}
+/* @proj-core:end */
 
 function todoYear(){ return Number(kstDateKey().slice(0, 4)); }
 function todayMD(){ const p = kstDateKey().split("-"); return p[1] + "/" + p[2]; }
@@ -1909,10 +2046,21 @@ function todoRow(it, isDone){
 
   const main = document.createElement("div");
   main.className = "todo-main";
+  const parsed = todoParseText(it.text);
+  const line = document.createElement("div");
+  line.className = "ttline";
+  if(parsed.hasTag){
+    const badge = document.createElement("span");
+    badge.className = "tpj" + (parsed.isProject ? "" : " other");
+    badge.textContent = parsed.tag;
+    badge.title = (parsed.isProject ? "프로젝트: " : "태그: ") + parsed.tag;
+    line.appendChild(badge);
+  }
   const tx = document.createElement("span");
   tx.className = "tt";
-  tx.textContent = it.text;
-  main.appendChild(tx);
+  tx.textContent = parsed.hasTag ? parsed.body : it.text;
+  line.appendChild(tx);
+  main.appendChild(line);
   const memo = String(it.memo == null ? "" : it.memo).trim();
   if(memo){
     li.classList.add("has-memo");
@@ -1945,11 +2093,62 @@ function todoRow(it, isDone){
   return li;
 }
 
+/* 프로젝트 필터 칩 — [전체, 13개 프로젝트, 미분류] · 현재 범위(진행 중) 건수 표시 */
+function todoRenderFilterChips(activeAll){
+  const box = $("#todoFilterChips");
+  if(!box) return;
+  box.innerHTML = "";
+  for(const def of todoFilterChipDefs()){
+    const cnt = activeAll.filter(i => todoMatchFilter(i.text, def.key)).length;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "pj-chip";
+    b.dataset.proj = def.key;
+    b.setAttribute("aria-pressed", todoState.projFilter === def.key ? "true" : "false");
+    b.appendChild(document.createTextNode(def.label));
+    if(cnt > 0){
+      const n = document.createElement("span");
+      n.className = "n";
+      n.textContent = cnt;
+      b.appendChild(n);
+    }
+    b.addEventListener("click", () => { todoState.projFilter = def.key; todoRender(); });
+    box.appendChild(b);
+  }
+}
+function todoRenderViewToggle(){
+  for(const b of document.querySelectorAll(".todo-view button")){
+    b.setAttribute("aria-pressed", b.dataset.group === todoState.groupMode ? "true" : "false");
+  }
+}
+/* 목록 채우기 — 날짜순이면 그대로, 프로젝트별이면 섹션 헤더와 함께 */
+function todoFillList(container, items, isDone){
+  container.innerHTML = "";
+  if(todoState.groupMode === "project"){
+    for(const g of todoGroupOrder(items)){
+      const h = document.createElement("li");
+      h.className = "todo-group" + (g.key === "__other" || g.key === "__none" ? " ng" : "");
+      const nm = document.createElement("span");
+      nm.textContent = g.label;
+      const c = document.createElement("span");
+      c.className = "cnt";
+      c.textContent = g.items.length + "건";
+      h.append(nm, c);
+      container.appendChild(h);
+      for(const it of g.items) container.appendChild(todoRow(it, isDone));
+    }
+    return;
+  }
+  for(const it of items) container.appendChild(todoRow(it, isDone));
+}
+
 function todoRender(){
   if(!hasToken()){                       /* 토큰이 없으면 개인 할 일을 표시하지 않는다 */
     todoState.doc = null;
     const list0 = $("#todoList");
     if(list0){ list0.innerHTML = ""; list0.hidden = true; }
+    const bar0 = $("#todoListBar");
+    if(bar0) bar0.hidden = true;
     const empty0 = $("#todoEmpty");
     if(empty0){ empty0.hidden = false; empty0.textContent = TOKEN_HELP; }
     const badge0 = $("#todoDoneBadge");
@@ -1964,19 +2163,23 @@ function todoRender(){
   if(emptyReset) emptyReset.textContent = "표시할 할 일이 없습니다 · 위에서 추가해 보세요";
   const doc = todoState.doc || { year: todoYear(), items: [] };
   const all = (doc.items || []).filter(i => i && !i.deleted);
-  const active = all.filter(i => !i.done).sort(todoSort);
-  const doneItems = all.filter(i => i.done).sort(todoSort);   /* 날짜 오름차순 */
+  const activeAll = all.filter(i => !i.done).sort(todoSort);
+  const doneAll = all.filter(i => i.done).sort(todoSort);   /* 날짜 오름차순 */
+  const filterKey = todoState.projFilter || "all";
+  /* 프로젝트 필터 칩 (진행 중 항목 기준 건수) */
+  const active = activeAll.filter(i => todoMatchFilter(i.text, filterKey));
+  const doneItems = doneAll.filter(i => todoMatchFilter(i.text, filterKey));
   const doneCount = doneItems.length;
+  todoRenderFilterChips(activeAll);
+  todoRenderViewToggle();
+  const bar = $("#todoListBar");
+  if(bar) bar.hidden = false;
   /* 완료 항목을 수정하는 중이면 완료 목록을 펼쳐 둔다 */
-  if(todoState.editingId && doneItems.some(i => i.id === todoState.editingId)) todoState.doneOpen = true;
+  if(todoState.editingId && doneAll.some(i => i.id === todoState.editingId)) todoState.doneOpen = true;
 
   /* 진행 중 목록 */
-  const frag = document.createDocumentFragment();
-  for(const it of active) frag.appendChild(todoRow(it, false));
-  const list = $("#todoList");
-  list.innerHTML = "";
-  list.appendChild(frag);
-  list.hidden = active.length === 0;
+  todoFillList($("#todoList"), active, false);
+  $("#todoList").hidden = active.length === 0;
   $("#todoEmpty").hidden = active.length > 0;
 
   /* 완료 배지 — 누르면 완료 목록이 접히고 펼쳐진다 */
@@ -2000,14 +2203,30 @@ function todoRender(){
   doneList.innerHTML = "";
   if(show){
     $("#todoDoneCount").textContent = doneCount;
-    const dfrag = document.createDocumentFragment();
-    for(const it of doneItems) dfrag.appendChild(todoRow(it, true));
-    doneList.appendChild(dfrag);
+    todoFillList(doneList, doneItems, true);
   }
 
   const a = $("#todoNotion");
   a.href = todoPageUrl();
   a.textContent = "📓 " + (doc.year || "") + "년 연간계획 ↗";
+}
+
+/* 프로젝트 선택 버튼 묶음 — 입력 폼과 수정 폼이 함께 쓴다 */
+function todoBuildChips(box, getSel, onPick){
+  box.innerHTML = "";
+  for(const p of TODO_PROJECTS){
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "pj-chip";
+    b.dataset.proj = p;
+    b.textContent = p;
+    b.setAttribute("aria-pressed", getSel() === p ? "true" : "false");
+    b.addEventListener("click", () => onPick(p));
+    box.appendChild(b);
+  }
+}
+function todoSyncChips(box, sel){
+  for(const b of box.querySelectorAll(".pj-chip")) b.setAttribute("aria-pressed", b.dataset.proj === sel ? "true" : "false");
 }
 
 /* 목록 안에서 바로 고치는 행 — 구분 · 날짜 · 항목 */
@@ -2057,9 +2276,44 @@ function todoEditRow(it){
   textInp.type = "text";
   textInp.maxLength = TODO_MAX_LEN;
   textInp.spellcheck = false;
-  textInp.value = it.text || "";
+  const parsed0 = todoParseText(it.text);
+  let editProject = (parsed0.hasTag && parsed0.isProject) ? parsed0.tag : null;
+  textInp.value = editProject ? parsed0.body : (it.text || "");
   textInp.setAttribute("aria-label", "할 일");
   textField.appendChild(textInp);
+
+  /* 프로젝트 선택 버튼 — 같은 버튼을 다시 누르면 태그를 뗀다 */
+  const projWrap = document.createElement("div");
+  projWrap.className = "todo-proj";
+  const projLbl = document.createElement("span");
+  projLbl.className = "lbl";
+  projLbl.textContent = "프로젝트 (선택 · 제목 앞 [프로젝트] 태그)";
+  const projBox = document.createElement("div");
+  projBox.className = "todo-chips";
+  projBox.setAttribute("role", "group");
+  projBox.setAttribute("aria-label", "프로젝트 태그");
+  projWrap.append(projLbl, projBox);
+  form.appendChild(projWrap);
+  todoBuildChips(projBox, () => editProject, (p) => {
+    if(editProject === p){
+      editProject = null;
+      const cur = todoParseText(textInp.value);
+      if(cur.hasTag && cur.isProject) textInp.value = cur.body;
+    }else{
+      editProject = p;
+      const cur = todoParseText(textInp.value);
+      if(cur.hasTag) textInp.value = todoApplyTag(cur.body, p);
+      else if(textInp.value.trim()) textInp.value = todoApplyTag(textInp.value, p);
+      else textInp.value = "[" + p + "] ";
+    }
+    todoSyncChips(projBox, editProject);
+    textInp.focus();
+  });
+  textInp.addEventListener("input", () => {
+    const p = todoParseText(textInp.value);
+    if(p.hasTag && p.isProject){ editProject = p.tag; todoSyncChips(projBox, editProject); }
+    else if(p.hasTag && !p.isProject){ editProject = null; todoSyncChips(projBox, null); }
+  });
 
   const memoField = field("memo", "메모 / 연락처 (선택)");
   const memoInp = document.createElement("input");
@@ -2089,7 +2343,9 @@ function todoEditRow(it){
   form.addEventListener("keydown", e => { if(e.key === "Escape"){ e.preventDefault(); close(); } });
   form.addEventListener("submit", e => {
     e.preventDefault();
-    todoSaveEdit(it.id, kindSel.value, dateInp.value, textInp.value, memoInp.value);
+    const fit = todoFitText(editProject, textInp.value, TODO_MAX_LEN);
+    if(!fit.body){ toast("할 일 항목을 입력해 주세요"); textInp.focus(); return; }
+    todoSaveEdit(it.id, kindSel.value, dateInp.value, fit.text, memoInp.value);
   });
   dateInp.addEventListener("blur", () => { const md = parseMD(dateInp.value); if(md) dateInp.value = md; });
 
@@ -2157,8 +2413,9 @@ async function todoAddItem(ev){
   const rawDate = dateEl.value.trim();
   const md = parseMD(rawDate);
   if(rawDate && !md){ toast("날짜는 MM/DD 형식으로 입력해 주세요"); dateEl.focus(); return; }
-  const text = textEl.value.trim().replace(/\s+/g, " ");
-  if(!text){ toast("할 일 항목을 입력해 주세요"); textEl.focus(); return; }
+  const fit = todoFitText(todoState.addProject, textEl.value, TODO_MAX_LEN);
+  if(!fit.body){ toast("할 일 항목을 입력해 주세요"); textEl.focus(); return; }
+  const text = fit.text;
   const memo = String(memoEl ? memoEl.value : "").trim().replace(/\s+/g, " ").slice(0, TODO_MEMO_MAX_LEN);
 
   const now = nowIso();
@@ -2167,7 +2424,7 @@ async function todoAddItem(ev){
     id: todoNewId(),
     kind: $("#todoKind").value === "업무" ? "업무" : "개인",
     date: md || todayMD(),
-    text: text.slice(0, TODO_MAX_LEN),
+    text: text,
     done: done,
     createdAt: now,
     updatedAt: now,
@@ -2181,6 +2438,8 @@ async function todoAddItem(ev){
   dateEl.value = item.date;
   textEl.value = "";
   if(memoEl) memoEl.value = "";
+  todoState.addProject = null;
+  todoSyncChips($("#todoProjChips"), null);
   $("#todoDone").checked = false;
   todoSaveLocal();
   todoRender();
@@ -2355,6 +2614,32 @@ async function todoInit(){
 }
 
 $("#todoForm").addEventListener("submit", todoAddItem);
+/* 프로젝트 선택 버튼 — 같은 버튼을 다시 누르면 해제(태그 제거), 다른 버튼은 교체 */
+todoBuildChips($("#todoProjChips"), () => todoState.addProject, (p) => {
+  const textEl = $("#todoText");
+  if(todoState.addProject === p){
+    todoState.addProject = null;
+    const cur = todoParseText(textEl.value);
+    if(cur.hasTag && cur.isProject) textEl.value = cur.body;
+  }else{
+    todoState.addProject = p;
+    const cur = todoParseText(textEl.value);
+    if(cur.hasTag) textEl.value = todoApplyTag(cur.body, p);
+    else if(textEl.value.trim()) textEl.value = todoApplyTag(textEl.value, p);
+    else textEl.value = "[" + p + "] ";      /* 빈 칸이면 제목 앞 태그를 바로 보여 준다 */
+  }
+  todoSyncChips($("#todoProjChips"), todoState.addProject);
+  textEl.focus();
+});
+/* 제목칸에 직접 [청라] ... 처럼 쳐도 버튼 선택과 동기화된다 */
+$("#todoText").addEventListener("input", () => {
+  const p = todoParseText($("#todoText").value);
+  if(p.hasTag && p.isProject){ todoState.addProject = p.tag; todoSyncChips($("#todoProjChips"), p.tag); }
+  else if(p.hasTag && !p.isProject){ todoState.addProject = null; todoSyncChips($("#todoProjChips"), null); }
+});
+for(const b of document.querySelectorAll(".todo-view button")){
+  b.addEventListener("click", () => { todoState.groupMode = b.dataset.group === "project" ? "project" : "date"; todoRender(); });
+}
 $("#todoDoneBadge").addEventListener("click", () => {
   if($("#todoDoneBadge").hidden) return;
   todoState.doneOpen = !todoState.doneOpen;
