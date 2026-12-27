@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T16:37:50+00:00",
- "generatedAtKst": "2026-12-28T01:37:50+09:00",
+ "generatedAt": "2026-12-27T17:27:22+00:00",
+ "generatedAtKst": "2026-12-28T02:27:22+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -16,8 +16,8 @@
    "change": 22.9901,
    "changePercent": 0.44,
    "marketTime": 1798110340,
-   "dayHigh": 5297.6,
-   "dayLow": 5230.48,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     5006.0298,
     4697.5098,
@@ -54,8 +54,8 @@
    "change": -3.3,
    "changePercent": -0.446,
    "marketTime": 1798110340,
-   "dayHigh": 748.84,
-   "dayLow": 733.91,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     665.88,
     650.64,
@@ -199,7 +199,7 @@
    "prevClose": 1336.25,
    "change": -3.47,
    "changePercent": -0.26,
-   "marketTime": 1798387973,
+   "marketTime": 1798392345,
    "dayHigh": 1332.78,
    "dayLow": 1332.78,
    "spark": [
@@ -238,8 +238,8 @@
    "change": 2900.0,
    "changePercent": 1.604,
    "marketTime": 1798093803,
-   "dayHigh": 185000.0,
-   "dayLow": 181600.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     189400.0,
     170700.0,
@@ -276,8 +276,8 @@
    "change": 1000.0,
    "changePercent": 0.085,
    "marketTime": 1798093803,
-   "dayHigh": 1208000.0,
-   "dayLow": 1171000.0,
+   "dayHigh": 0.0,
+   "dayLow": 0.0,
    "spark": [
     1158000.0,
     1030000.0,
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49873.56,
+   "price": 49923.06,
    "prevClose": 49297.6445,
-   "change": 575.9155,
-   "changePercent": 1.168,
-   "marketTime": 1798389469,
+   "change": 625.4155,
+   "changePercent": 1.269,
+   "marketTime": 1798392441,
    "dayHigh": 50029.508,
    "dayLow": 49126.22,
    "spark": [
@@ -664,7 +664,7 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    49873.5586
+    49923.0586
    ],
    "provider": "yahoo"
   }
@@ -695,12 +695,6 @@
    "published": "2026-12-25T06:04:00+00:00"
   },
   {
-   "title": "올해 증시 폐장까지 나흘…주식 투자자가 놓치면 안 될 절세 막차",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sT21jLVNndDZjZXBEWURjRzY1UkI4ckFGX29PUXNULVhSbXZpUkdKNlRLdEMyMThsRlNBbTBoNk4ydnJhUFFLUm5sSXFzdWpXcmliOUZfUU1ndw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-24T02:14:59+00:00"
-  },
-  {
    "title": "美 주식 시장에 다시 복귀하는 中 투자자들…4년 만에 자금 유입 최대",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZWJaRVZXZk81QXpfeWpVMXlvZklFRlF2cnItMkljQ3RZUGFReE1VeDl4dEZUaWtNRno1bHlvSGlkaTc1R1JoWnB0TkoyaDlpZ0E?oc=5",
    "source": "매일경제",
@@ -717,6 +711,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3QkZORVlLYWFGWW9zXzVfTl8tdHRtMXhxM09iM1FQUFZ2b3VvT1NfQmZnaEswMHkxQnZvNFBNcko0LUk3ekROVzMzdks1V2haM1V5dlhZaWtRcjNKRmhXbElOckh2aTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
