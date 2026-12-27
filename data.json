@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T15:00:10+00:00",
- "generatedAtKst": "2026-12-28T00:00:10+09:00",
+ "generatedAt": "2026-12-27T16:00:07+00:00",
+ "generatedAtKst": "2026-12-28T01:00:07+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,11 +633,11 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49806.03,
+   "price": 49906.47,
    "prevClose": 49297.6445,
-   "change": 508.3855,
-   "changePercent": 1.031,
-   "marketTime": 1798383609,
+   "change": 608.8255,
+   "changePercent": 1.235,
+   "marketTime": 1798387203,
    "dayHigh": 50029.508,
    "dayLow": 49126.22,
    "spark": [
@@ -664,7 +664,7 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    49806.0312
+    49906.4688
    ],
    "provider": "yahoo"
   }
