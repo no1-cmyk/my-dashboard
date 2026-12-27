@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T20:28:26+00:00",
- "generatedAtKst": "2026-12-28T05:28:26+09:00",
+ "generatedAt": "2026-12-27T21:05:38+00:00",
+ "generatedAtKst": "2026-12-28T06:05:38+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -633,12 +633,12 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 50166.32,
+   "price": 49758.41,
    "prevClose": 49297.6445,
-   "change": 868.6755,
-   "changePercent": 1.762,
-   "marketTime": 1798403295,
-   "dayHigh": 50240.777,
+   "change": 460.7655,
+   "changePercent": 0.935,
+   "marketTime": 1798405539,
+   "dayHigh": 50261.99,
    "dayLow": 49126.22,
    "spark": [
     45358.2891,
@@ -664,7 +664,7 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    50166.3203
+    49758.4102
    ],
    "provider": "yahoo"
   }
@@ -716,7 +716,7 @@
    "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
    "source": "아시아경제",
-   "published": "2026-12-07T21:47:42+00:00"
+   "published": "2026-12-08T08:00:00+00:00"
   }
  ]
 }
