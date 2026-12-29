@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28T23:45:17+00:00",
- "generatedAtKst": "2026-12-29T08:45:17+09:00",
+ "generatedAt": "2026-12-29T06:27:19+00:00",
+ "generatedAtKst": "2026-12-29T15:27:19+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -11,13 +11,13 @@
    "symbol": "^KS11",
    "name": "코스피",
    "currency": "KRW",
-   "price": 5139.09,
-   "prevClose": 5223.4399,
-   "change": -84.3499,
-   "changePercent": -1.615,
-   "marketTime": 1798455940,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 5227.34,
+   "prevClose": 5139.0898,
+   "change": 88.2502,
+   "changePercent": 1.717,
+   "marketTime": 1798524430,
+   "dayHigh": 5239.77,
+   "dayLow": 5172.13,
    "spark": [
     5221.1699,
     5284.5801,
@@ -37,7 +37,9 @@
     5290.3398,
     5173.4102,
     5223.4399,
-    5246.4302
+    5246.4302,
+    5139.0898,
+    5227.3398
    ],
    "provider": "yahoo"
   },
@@ -45,13 +47,13 @@
    "symbol": "^KQ11",
    "name": "코스닥",
    "currency": "KRW",
-   "price": 737.7,
-   "prevClose": 740.53,
-   "change": -2.83,
-   "changePercent": -0.382,
-   "marketTime": 1798455940,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 759.41,
+   "prevClose": 737.7,
+   "change": 21.71,
+   "changePercent": 2.943,
+   "marketTime": 1798524430,
+   "dayHigh": 760.32,
+   "dayLow": 741.34,
    "spark": [
     736.55,
     731.72,
@@ -71,7 +73,9 @@
     759.19,
     744.27,
     740.53,
-    737.23
+    737.23,
+    737.7,
+    759.41
    ],
    "provider": "yahoo"
   },
@@ -184,13 +188,13 @@
    "symbol": "KRW=X",
    "name": "원/달러",
    "currency": "KRW",
-   "price": 1337.92,
-   "prevClose": 1336.25,
-   "change": 1.67,
-   "changePercent": 0.125,
-   "marketTime": 1798501516,
+   "price": 1330.73,
+   "prevClose": 1333.25,
+   "change": -2.52,
+   "changePercent": -0.189,
+   "marketTime": 1798525630,
    "dayHigh": 1338.81,
-   "dayLow": 1337.66,
+   "dayLow": 1328.28,
    "spark": [
     1331.47,
     1323.98,
@@ -211,7 +215,8 @@
     1331.51,
     1336.33,
     1336.25,
-    1337.92
+    1333.25,
+    1330.73
    ],
    "provider": "yahoo"
   },
@@ -219,13 +224,13 @@
    "symbol": "005930.KS",
    "name": "삼성전자",
    "currency": "KRW",
-   "price": 178700.0,
-   "prevClose": 183700.0,
-   "change": -5000.0,
-   "changePercent": -2.722,
-   "marketTime": 1798439414,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 180300.0,
+   "prevClose": 178700.0,
+   "change": 1600.0,
+   "changePercent": 0.895,
+   "marketTime": 1798524439,
+   "dayHigh": 181800.0,
+   "dayLow": 178300.0,
    "spark": [
     191700.0,
     193200.0,
@@ -246,7 +251,8 @@
     178900.0,
     180800.0,
     183700.0,
-    178700.0
+    178700.0,
+    180300.0
    ],
    "provider": "yahoo"
   },
@@ -254,13 +260,13 @@
    "symbol": "000660.KS",
    "name": "SK하이닉스",
    "currency": "KRW",
-   "price": 1134000.0,
-   "prevClose": 1178000.0,
-   "change": -44000.0,
-   "changePercent": -3.735,
-   "marketTime": 1798439417,
-   "dayHigh": 0.0,
-   "dayLow": 0.0,
+   "price": 1158000.0,
+   "prevClose": 1134000.0,
+   "change": 24000.0,
+   "changePercent": 2.116,
+   "marketTime": 1798524440,
+   "dayHigh": 1183000.0,
+   "dayLow": 1151000.0,
    "spark": [
     1237000.0,
     1260000.0,
@@ -281,7 +287,8 @@
     1182000.0,
     1177000.0,
     1178000.0,
-    1134000.0
+    1134000.0,
+    1158000.0
    ],
    "provider": "yahoo"
   },
@@ -604,13 +611,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49012.38,
+   "price": 48935.49,
    "prevClose": 49236.9883,
-   "change": -224.6083,
-   "changePercent": -0.456,
-   "marketTime": 1798501512,
-   "dayHigh": 49326.066,
-   "dayLow": 47721.895,
+   "change": -301.4983,
+   "changePercent": -0.612,
+   "marketTime": 1798525638,
+   "dayHigh": 49195.637,
+   "dayLow": 48678.3,
    "spark": [
     43018.3359,
     46408.9492,
@@ -635,12 +642,24 @@
     49856.1289,
     49297.6445,
     49236.9883,
-    49012.3789
+    48935.4883
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "美증시 내년 AI불확실성·금리인상·실적둔화 직면",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QWDA1RTBiZkFhbEczNkV0U3VxanlBM2llejhZRXVqeFBvR1hyUFlHY1l0bzFHalpnNXdPdklmS000RWJfbVZsdnJfdk82emFNdEZLbm82dkJkUlM4YVJUMFBSQ2JNdUt4Um9mOXF0YTNUaDlW?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "published": "2026-12-29T01:20:55+00:00"
+  },
+  {
+   "title": "코스피, 저가매수에 1%대 상승…코스닥도 강세(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rNXVacEVVOGVCcnZpQVdHWi1GZWFxRWowRXZXbjdxZWlQUHRLUjd1UmZSRW9GYzQ1Q3FWMFUyb2hHSHNLZ2xpWUQ1TkpzMk9HUmc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-29T00:48:11+00:00"
+  },
   {
    "title": "CXMT 中군사기업 명단서 제외, 쿠바 공습…반도체주 약세[월가 업&다운]",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRXk1b00zbVZ5ZnlyQ0x0aU45enJKdmVCZWlmenRDZHFaUmhEQ2tqdlZpdVVEVEFlTVBSMjZ1MGNlV2dodGdXeXFfYTJQVEZ5RzI4U0pJRGwzQQ?oc=5",
@@ -672,21 +691,9 @@
    "published": "2026-12-09T08:00:00+00:00"
   },
   {
-   "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUtIBeEFVX3lxTE5EOGt3NXJwRXNCblNJWlNjVTRieVRHR0pkYXZnQ25PakpyVzVDNUYzNWxkVTV1MkZsT1VTT3lTRDBqRkRFTDdqdUFyalZla1dsOENqTnFDOGFVb3NzWmRGajd2Wm9CazhKSm5CQjV2Q2dwOUZ4ajRCSQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "title": "“미국 주식 올랐는데 환율이 깎아먹네요”…서학개미 수익률 셈법 ‘복잡’",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92aWNjeU9QeS0xR2NKRVFKQml5Mk5hcjhaVkR6X19SMnVuOGwxbVktR1FuVzJCblBORFpTV3lRcVY3dUUtWkIwYzJsRDlGcXJoVVE?oc=5",
-   "source": "매일경제 마켓",
+   "title": "'합병 무산' 테슬라 10% 폭락, 엔비디아도 5.7%↓…나스닥 1.5%↓[월스트리트in]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2xTeUZra3hjZWJXVmZNd0toSmRlQW5Za3NvMlAxeHFHRnY0Ymc0bFB2N3hjYWgwTF9fVTc3bndWX0VEOTlCTmd1OXFEUWNkVlZLWGdYN2FwdmlqVm5qbFZIbXMxT1RJR1ZnSzNoUlRLVmZRZWtIcFZTT1JDUHptcQ?oc=5",
+   "source": "이데일리",
    "published": "2026-12-08T08:00:00+00:00"
   }
  ]
