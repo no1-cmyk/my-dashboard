@@ -2071,19 +2071,69 @@ function todoNormalizeDoc(raw){
     items: items
   };
 }
-/* 항목 id별로 updatedAt이 더 최신인 쪽을 남긴다 */
+/* 항목 하나를 병합한다 — updatedAt이 더 최신인 쪽을 남긴다.
+   updatedAt이 같으면 remote를 기준으로 하되, remote에 memo가 없고 local에 memo가 있으면
+   memo만 local에서 살린다(같은 시각에 memo 없는 쪽이 덮어써 메모가 사라지던 문제 방지).
+   updatedAt이 더 최신인 쪽의 빈 memo는 그대로 비운다(메모 삭제가 반영되도록). */
+function todoMergeItem(l, r){
+  const lt = tsVal(l.updatedAt), rt = tsVal(r.updatedAt);
+  if(rt > lt) return r;
+  if(lt > rt) return l;
+  if(!r.memo && l.memo) return Object.assign({}, r, { memo: l.memo });
+  return r;
+}
+/* 로컬 문서와 원격 문서를 병합한다.
+   · remote.year > local.year (서버에서 연도 전환이 일어남): 원격을 기준 문서로 삼는다(year·notionPageId·updatedAt·items).
+     로컬에서 원격보다 확실히 나중에(updatedAt > remote.updatedAt) 새로 고친 항목만 얹고,
+     지난 연도의 완료·삭제 항목은 되살리지 않는다. 얹을 것이 없으면 원격을 그대로 돌려준다(불필요한 PUT 없음).
+   · remote.year < local.year (원격이 옛 연도): 연도를 되돌리지 않고 로컬을 그대로 둔다.
+     단, 아직 아무것도 없는 새 기본 문서(항목 0개·기본 페이지)라면 원격을 따른다.
+   · 같은 연도: 항목별로 todoMergeItem, 문서 notionPageId는 updatedAt이 더 최신인 쪽을 따른다(같으면 원격 우선). */
 function todoMergeDoc(remote){
-  const local = todoState.doc || { year: remote.year, notionPageId: "", updatedAt: "", items: [] };
+  if(!todoState.doc) return remote;
+  const local = todoState.doc;
+  const ly = Number(local.year) || 0, ry = Number(remote.year) || 0;
+  if(ry > ly){
+    const rt = tsVal(remote.updatedAt);
+    const rById = new Map();
+    for(const r of remote.items) rById.set(r.id, r);
+    const carried = [];
+    for(const l of local.items){
+      if(!(tsVal(l.updatedAt) > rt)) continue;          /* 연도 전환 시점 이전 항목은 버린다 */
+      const r = rById.get(l.id);
+      if(r && !(tsVal(l.updatedAt) > tsVal(r.updatedAt))) continue;
+      carried.push(l);
+    }
+    if(!carried.length) return remote;                  /* 원격 그대로 → todoCanon(merged) === todoCanon(remote) */
+    const items = remote.items.slice();
+    for(const l of carried){
+      const i = items.findIndex(x => x.id === l.id);
+      if(i >= 0) items[i] = l; else items.push(l);
+    }
+    return {
+      year: remote.year,
+      notionPageId: remote.notionPageId || "",
+      updatedAt: tsVal(local.updatedAt) > rt ? local.updatedAt : remote.updatedAt,
+      items: items
+    };
+  }
+  if(ry < ly){
+    if(!local.items.length && remote.items.length && (!local.notionPageId || local.notionPageId === TODO_PAGE_DEFAULT)) return remote;
+    return local;
+  }
   const map = new Map();
   for(const it of local.items) map.set(it.id, it);
   for(const r of remote.items){
     const l = map.get(r.id);
-    if(!l || tsVal(r.updatedAt) > tsVal(l.updatedAt)) map.set(r.id, r);
+    map.set(r.id, l ? todoMergeItem(l, r) : r);
   }
+  const lt = tsVal(local.updatedAt), rt = tsVal(remote.updatedAt);
+  const remoteNewer = rt > lt;
+  const remoteForPage = rt >= lt;      /* 같은 시각이면 원격 notionPageId 우선 */
   return {
-    year: local.year || remote.year,
-    notionPageId: local.notionPageId || remote.notionPageId || "",
-    updatedAt: tsVal(remote.updatedAt) > tsVal(local.updatedAt) ? remote.updatedAt : local.updatedAt,
+    year: local.year,
+    notionPageId: remoteForPage ? (remote.notionPageId || local.notionPageId || "") : (local.notionPageId || remote.notionPageId || ""),
+    updatedAt: remoteNewer ? remote.updatedAt : local.updatedAt,
     items: Array.from(map.values())
   };
 }
@@ -2838,7 +2888,24 @@ async function todoPush(reason){
   }catch(e){
     if(e.status === 409){
       try{
-        await todoWriteFile(reason, true);
+        /* 409 = 그사이 다른 곳에서 먼저 고쳤다. 서버 문서를 다시 받아 병합한 뒤 저장한다(덮어쓰기·연도 되돌림 방지) */
+        const latest = await todoFetchRemoteDoc();
+        if(latest){
+          const merged = todoMergeDoc(latest);
+          if(todoCanon(merged) !== todoCanon(todoState.doc)){
+            todoState.doc = merged;
+            todoSaveLocal();
+            todoRender();
+          }
+          if(todoCanon(todoState.doc) === todoCanon(latest)){
+            todoState.error = false;   /* 이미 서버와 같다 — 다시 쓰지 않는다 */
+            todoSetStatus("할 일 저장됨 · " + shortStamp(nowIso()), false, false);
+            return true;
+          }
+          await todoWriteFile(reason, false);
+        }else{
+          await todoWriteFile(reason, true);
+        }
         todoState.error = false;
         todoSetStatus("할 일 저장됨 · " + shortStamp(nowIso()), false, false);
         return true;
@@ -2870,16 +2937,20 @@ async function todoApplyRemote(remote){
   if(after !== todoCanon(remote)) await todoPush("동기화");
 }
 
+/* 저장소의 todos.json을 읽어 정규화한 문서와 sha를 가져온다 */
+async function todoFetchRemoteDoc(){
+  const j = await githubJson("/repos/" + TODO_REPO + "/contents/" + TODO_PATH + "?ref=" + TODO_BRANCH + "&_=" + Date.now());
+  if(!(j && typeof j.content === "string")) return null;
+  todoState.sha = j.sha || null;
+  return todoNormalizeDoc(JSON.parse(todoB64Decode(j.content)));
+}
+
 async function todoPull(){
   /* 개인 할 일은 비공개 저장소에서만 읽는다 */
   if(!hasToken()){ todoState.doc = null; todoRender(); return; }
   try{
-    const j = await githubJson("/repos/" + TODO_REPO + "/contents/" + TODO_PATH + "?ref=" + TODO_BRANCH + "&_=" + Date.now());
-    if(j && typeof j.content === "string"){
-      todoState.sha = j.sha || null;
-      const remote = todoNormalizeDoc(JSON.parse(todoB64Decode(j.content)));
-      if(remote) await todoApplyRemote(remote);
-    }
+    const remote = await todoFetchRemoteDoc();
+    if(remote) await todoApplyRemote(remote);
   }catch(e){
     if(e.status === 401) todoSetStatus("할 일 저장: 토큰이 올바르지 않습니다", true, false);
     else if(e.status === 403) todoSetStatus("할 일: 토큰에 repo 권한이 필요합니다", true, false);
