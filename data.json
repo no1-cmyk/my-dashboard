@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T08:48:18+00:00",
- "generatedAtKst": "2027-01-01T17:48:18+09:00",
+ "generatedAt": "2027-01-01T17:11:24+00:00",
+ "generatedAtKst": "2027-01-02T02:11:24+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -159,11 +159,11 @@
    "symbol": "^DJI",
    "name": "다우존스",
    "currency": "USD",
-   "price": 49520.8,
+   "price": 49520.78,
    "prevClose": 49962.5117,
-   "change": -441.7117,
+   "change": -441.7317,
    "changePercent": -0.884,
-   "marketTime": 1798750800,
+   "marketTime": 1798752641,
    "dayHigh": 49843.87,
    "dayLow": 49236.86,
    "spark": [
@@ -200,7 +200,7 @@
    "prevClose": 1333.61,
    "change": -6.81,
    "changePercent": -0.511,
-   "marketTime": 1798792253,
+   "marketTime": 1798799420,
    "dayHigh": 1331.4,
    "dayLow": 1326.8,
    "spark": [
@@ -641,13 +641,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 49344.6,
+   "price": 49214.68,
    "prevClose": 49323.1875,
-   "change": 21.4125,
-   "changePercent": 0.043,
-   "marketTime": 1798793295,
-   "dayHigh": 49405.066,
-   "dayLow": 49060.934,
+   "change": -108.5075,
+   "changePercent": -0.22,
+   "marketTime": 1798823480,
+   "dayHigh": 49581.598,
+   "dayLow": 48735.49,
    "spark": [
     50420.1289,
     46876.6289,
@@ -672,7 +672,7 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    49344.6016
+    49214.6797
    ],
    "provider": "yahoo"
   }
@@ -691,6 +691,12 @@
    "published": "2026-12-23T06:32:00+00:00"
   },
   {
+   "title": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jaDRJOVN6a0FpNFFZR3FERzRXSFdQcnRUZUc4ZTdrSVJ1UWFsd1NiWVlDblNhR0lNWXAwZURoVU5Td19ORjJ0ZG54X3VWTTZ2Q1E?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-21T08:00:00+00:00"
+  },
+  {
    "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ga0RmdHhRa1YySUw0WmRzMjhOV0Nta29WbVNqSW9WMWRyNXJRajJ4VjVLejQ4T3VFSjNOdGxZT1VrWk9PY0JUZlRnSkxPeHdHeFNyREFJc3RNWnNRWVB3QmpOOG5KeXlrY2hRZ0tpX0dWSmVv?oc=5",
    "source": "연합뉴스 한민족센터",
@@ -700,19 +706,13 @@
    "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZR29ua0VUZWxSdnFMVGgyMUJrNW9lRGxvY1Z1bFBWOEhIM21zV0g3UnZpRU15blVPZWdHVjdPMXZZODMwbWI2VDRNR3V5WUdlSXR6a1dfX1FCdy11QVhv?oc=5",
    "source": "MTN 머니투데이방송",
-   "published": "2026-12-16T08:38:52+00:00"
+   "published": "2026-12-16T08:00:00+00:00"
   },
   {
    "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-14T08:00:00+00:00"
-  },
-  {
-   "title": "“김과장, 점심 얼른 먹고 美 주식 사자” … 거래시간 확대에 나스닥 ‘진격’",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdVJ5dDdlV0FVaXJsS1ppLUk1cnd4cUFleHpTN2NZWUtxaVRuNDhfalJfV1RuWE5oYmY0eVRjOHVaNVhIVHk3MDFXTWd4dzBMWVE?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-11T08:00:00+00:00"
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
