@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T22:50:53+00:00",
- "generatedAtKst": "2027-01-02T07:50:53+09:00",
+ "generatedAt": "2027-01-02T03:11:38+00:00",
+ "generatedAtKst": "2027-01-02T12:11:38+09:00",
  "source": "Yahoo Finance / 네이버 금융 + Google News RSS",
  "providers": [
   "yahoo"
@@ -197,9 +197,9 @@
    "name": "원/달러",
    "currency": "KRW",
    "price": 1326.8,
-   "prevClose": 1333.61,
-   "change": -6.81,
-   "changePercent": -0.511,
+   "prevClose": 1330.55,
+   "change": -3.75,
+   "changePercent": -0.282,
    "marketTime": 1798799420,
    "dayHigh": 1331.4,
    "dayLow": 1326.8,
@@ -225,8 +225,7 @@
     1333.25,
     1337.14,
     1330.55,
-    1333.61,
-    1326.8
+    1333.61
    ],
    "provider": "yahoo"
   },
@@ -425,7 +424,7 @@
    "changePercent": -1.052,
    "marketTime": 1798750801,
    "dayHigh": 462.6,
-   "dayLow": 452.97,
+   "dayLow": 452.99,
    "spark": [
     475.46,
     476.54,
@@ -462,7 +461,7 @@
    "changePercent": -0.284,
    "marketTime": 1798750800,
    "dayHigh": 281.88,
-   "dayLow": 277.96,
+   "dayLow": 277.95,
    "spark": [
     299.98,
     291.63,
@@ -641,13 +640,13 @@
    "symbol": "BTC-USD",
    "name": "비트코인",
    "currency": "USD",
-   "price": 47517.53,
+   "price": 47286.39,
    "prevClose": 49323.1875,
-   "change": -1805.6575,
-   "changePercent": -3.661,
-   "marketTime": 1798843851,
-   "dayHigh": 49581.598,
-   "dayLow": 47388.965,
+   "change": -2036.7975,
+   "changePercent": -4.129,
+   "marketTime": 1798859498,
+   "dayHigh": 47337.44,
+   "dayLow": 46574.406,
    "spark": [
     50420.1289,
     46876.6289,
@@ -672,12 +671,18 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    47517.5312
+    47286.3906
    ],
    "provider": "yahoo"
   }
  },
  "news": [
+  {
+   "title": "亞 증시, 올해 마지막 날 혼조…美 금리 인상·반도체 규제 부담",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ON3VNZzdKdGR0cWVzNjB3LWNFbkdvWENQX3B1NHZZVHNMRFpsbUl0Q2g0NFhKeEp1bFlrZFBJQm5SRDB3YkdvMVdGRGhMYk5KZVRYbGw4dzI4VE00cWFvTtIBeEFVX3lxTE1QN2Y5NDdGU0dmSkFyeEVwNmliMHFGalN1Ti15cnJKRWVvNy1CVDYtSEFLYXI5M1lIWlkydHNNWTNHX0RzQk5RZVRMQjNBcWtHVG9kdnBkekRnTGx2T09KM2M4YTNmMUoteWZBM0V4SDFqVVRrWnUzeg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-31T04:06:43+00:00"
+  },
   {
    "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocjJiTWFkcUhjMDVmTXdrOTFKTS05LWlzWlhYNzZWQlhaTXZhN0JfNkJaS0djTGpNTjF6ZzZUSlZhS3JpMW1JMXU4WERGSVhRT1dYRHpGc2xsRU3SAWBBVV95cUxOX09MU2pWdE5CLWo4T3IxeVo0eTJBdlh0dVJ4TTNrYV9qUDNOZUw2d0NuLWRCdjRzbmhwQS02czR3Q1BjZ3FscWxQNTlrSFpBMnQxdDhQOXlMOXNTZU9TbjA?oc=5",
@@ -703,16 +708,10 @@
    "published": "2026-12-21T07:44:06+00:00"
   },
   {
-   "title": "잠들지 않는 美 주식시장…한국은 프리마켓도 난항 [거래시간 전쟁 ②]",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZR29ua0VUZWxSdnFMVGgyMUJrNW9lRGxvY1Z1bFBWOEhIM21zV0g3UnZpRU15blVPZWdHVjdPMXZZODMwbWI2VDRNR3V5WUdlSXR6a1dfX1FCdy11QVhv?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-12-16T08:00:00+00:00"
-  },
-  {
-   "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5",
+   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WUmNvM1BUZlZxOE1kblhTazZnenhrY0tGVnhESFdzRUlnazhfb2JRdFRjb0cydGZSLU9aZWhaM2tib09KeDFoTklDR2NnSmZmdEE?oc=5",
    "source": "매일경제 마켓",
-   "published": "2026-12-14T08:00:00+00:00"
+   "published": "2026-12-18T08:00:00+00:00"
   },
   {
    "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
